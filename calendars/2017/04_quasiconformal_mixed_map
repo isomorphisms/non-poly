@@ -1,0 +1,19 @@
+Title: Quasi-Conformal Maps — analytic and anti-analytic parts
+
+Function: The calendar describes a map made by combining an analytic term with an anti-analytic term, with the analytic term dominant inside the unit circle and the anti-analytic term dominant outside it. It does not print the two terms or their parameters. A standard implementation model is a solution of the Beltrami equation
+    partial_bar f = mu partial f,    ||mu||_infinity < 1,
+but this generic equation is not claimed to be the missing cover formula.
+
+Construction: Choose analytic and conjugate-analytic components whose relative sizes exchange near |z|=1, add them, and phase-plot the result. The domain inside the black boundary in the calendar is the region on which the displayed map is quasiconformal. The exact cover cannot be reconstructed from the page because its component formulas are omitted.
+
+Non-polynomial status: A nonconstant anti-analytic contribution depends on conjugate(z), so the featured map is not a holomorphic polynomial. On the marked domain it is quasiconformal.
+
+Calendar: April 2017; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=10 ; page title “Quasi-Conformal Maps”; featured thinker Herbert Grötzsch.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Reiner Kühnau, “Herbert Grötzsch zum Gedächtnis,” Jahresbericht der Deutschen Mathematiker-Vereinigung 99 (1997), 122–145; and Lars Ahlfors, “Extremalprobleme der Funktionentheorie,” Annales Academiae Scientiarum Fennicae A I 249 (1958). The page identifies Grötzsch’s 1928 distortion work but does not give a precise article title.
+
+Intellectual lineage: The calendar connects Grötzsch’s extremal methods with Oswald Teichmüller and Lars Ahlfors, who helped establish quasiconformal mapping as a field. No original cover-function source is identified.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

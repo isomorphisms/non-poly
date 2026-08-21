@@ -1,0 +1,19 @@
+Title: Complex Power Functions — the logarithmic spiral in Escher’s Print Gallery
+
+Function: On the principal logarithm branch,
+    z^a = exp(a Log z),
+with a = 1 - i log(256)/(2 pi) for the cover. Going once around zero multiplies the modulus by 256. An inset uses a = 1 - i log(16)/(2 pi), giving a factor 2 across each side of a square and 16 around one circuit.
+
+Construction: Evaluate exp(a Log z) on a slit complex plane and color its value by phase and magnitude. The phase matches continuously across the negative real axis, while the modulus changes by the prescribed scale factor; that monodromy models the self-similar “Droste effect” in Print Gallery.
+
+Non-polynomial status: A complex power with noninteger, nonreal exponent is transcendental and multivalued before a logarithm branch is chosen. It is not a polynomial.
+
+Calendar: January 2017; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=4 ; page title “Complex Power Functions”; featured thinker M. C. Escher.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Bart de Smit and Hendrik W. Lenstra Jr., “The Mathematical Structure of Escher’s Print Gallery,” Notices of the AMS 50 (2003), 446–451, [AMS PDF](https://www.ams.org/notices/200304/fea-escher.pdf). The calendar also points to the MacTutor biography of Escher and to the M. C. Escher Foundation website.
+
+Intellectual lineage: De Smit and Lenstra explicitly build on George Pólya’s classification of planar symmetry groups and H. S. M. Coxeter’s work on hyperbolic tilings; the calendar credits Escher’s lithograph as the visual source.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license, so this explanation is paraphrased. The CC BY-SA 3.0 mark on image PDF page 3 applies only to Hans Peters’s ANEFO portrait of Escher, held by the Nationaal Archief of the Netherlands; it does not license the calendar text or function artwork.

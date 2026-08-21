@@ -1,0 +1,19 @@
+Title: Almost Periodic Functions — sin(z)+sin(sqrt(2)z)
+
+Function:
+    f(z) = sin(z) + sin(sqrt(2) z).
+For every epsilon>0, an almost period tau satisfies |f(x+tau)-f(x)|<epsilon for all real x. The page uses the rational approximation sqrt(2) approximately 99/70 and, for epsilon=0.035, tau=2 pi·70.
+
+Construction: Evaluate f on a long horizontal strip containing the real axis. Cut a finite part of the strip into ten equal horizontal segments and stack them like lines of text, preserving complex coordinates for evaluation. Mark two positions separated by the approximate period to expose the near repetition.
+
+Non-polynomial status: Entire transcendental, being a sum of two sine functions with incommensurate real periods.
+
+Calendar: October 2016; image PDF page 21; explanation PDF page 22; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=22 ; page title “Almost Periodic Functions (von Jörn Steuding)”; featured thinker Harald Bohr.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest article by Jörn Steuding.
+
+Sources cited by the calendar: No formal bibliography is printed. The definition is attributed to Harald Bohr’s work of 1924–1925, arising from his 1921–1922 attempt on the Riemann hypothesis.
+
+Intellectual lineage: The page begins with Fourier trigonometric polynomials, then names Hermann Weyl, John von Neumann, and Abram Besicovitch as authors of later generalizations of Bohr almost periodicity.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

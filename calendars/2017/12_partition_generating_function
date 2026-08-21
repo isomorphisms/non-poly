@@ -1,0 +1,21 @@
+Title: Theta Functions — the partition generating function
+
+Function: With p(n) the number of integer partitions of n, the calendar writes
+    g(q) = sum_(n=0 to infinity) p(n) q^n
+         = 1 + sum_(n=1 to infinity)
+             q^(n^2) / [(1-q)^2 (1-q^2)^2 ... (1-q^n)^2],
+for |q|<1. The cover phase-plots g.
+
+Construction: For each q inside the unit disk, evaluate a truncated q-series or the equivalent Euler product with a tail bound, then color by phase and magnitude. Increase the truncation sharply near |q|=1, where the boundary singularity structure becomes visually dense.
+
+Non-polynomial status: g has infinitely many nonzero Taylor coefficients and singular behavior at roots of unity on the boundary; it is not a polynomial.
+
+Calendar: December 2017; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=26 ; page title “Theta Functions”; featured thinker G. H. Hardy.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: G. H. Hardy and S. Ramanujan, “Asymptotic Formulae in Combinatory Analysis,” Proceedings of the London Mathematical Society 17 (1918), 75–115, [DOI](https://doi.org/10.1112/plms/s2-17.1.75); and William Duke, “Almost a Century of Answering the Question: What Is a Mock Theta Function?”, [AMS Notices PDF](https://www.ams.org/journals/notices/201411/rnoti-p1314.pdf). The page also points back to Complex Beauties, December 2016.
+
+Intellectual lineage: Hardy and Ramanujan used Cauchy’s integral formula and theta/modular transformations to create the circle method; the calendar notes Hardy’s later collaboration with John Littlewood.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

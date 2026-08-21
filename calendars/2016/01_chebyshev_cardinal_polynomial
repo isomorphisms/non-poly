@@ -1,0 +1,19 @@
+Title: Chebyshev Polynomials — cardinal interpolation at Chebyshev nodes
+
+Function: T_n is characterized by T_n(cos(theta)) = cos(n theta). Let x_1,...,x_16 be the zeros of T_16, ordered as on the calendar’s real-axis diagram, and let x_10 be the selected node. The pictured degree-15 cardinal polynomial is
+    L_10(z) = product over j != 10 of (z-x_j)/(x_10-x_j),
+so L_10(x_10)=1 and L_10(x_j)=0 for j != 10.
+
+Construction: Generate the sixteen Chebyshev nodes x_j = cos((2j-1)pi/32), choose the node corresponding to the tenth plotted point, build its Lagrange cardinal polynomial, and extend it from the real interval to complex z. The calendar contrasts this with the same interpolation condition at sixteen equally spaced nodes, which exhibits large Runge oscillations.
+
+Non-polynomial status: This entry is a polynomial. It is included because the calendar deliberately compares two node constructions and numerical conditioning.
+
+Calendar: January 2016; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=4 ; page title “Chebyshev Polynomials”; featured thinker Pafnuty Chebyshev.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: P. L. Chebyshev, “Théorie des mécanismes connus sous le nom de parallélogrammes,” Mémoires de l’Académie de Saint-Pétersbourg 7 (1854), pp. 539–568; Complex Beauties, January 2014, for Lagrange interpolation; MathWorld’s Prime Number Theorem page and a MacTutor biography.
+
+Intellectual lineage: The page places this construction between Lagrange interpolation, Runge’s counterexample to equidistant high-degree interpolation, and Chebyshev’s minimax/approximation work. Chebyshev’s mathematical descendants named on the page include Lyapunov and Markov.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

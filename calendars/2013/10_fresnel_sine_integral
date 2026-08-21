@@ -1,0 +1,17 @@
+Title: Fresnel sine integral
+
+Function: F(z)=integral_0^z sin(t^2) dt = sum_{k=0}^{infinity} (-1)^k*z^(4*k+3)/[(2*k+1)!*(4*k+3)].
+
+Construction: Sum the entire power series for moderate |z|, or integrate sin(t^2) along any convenient path from 0 to z. Path independence follows because sin(z^2) is entire. The symmetries F(conj(z))=conj(F(z)) and F(i*z)=i*F(z) can be used as checks.
+
+Non-polynomial status: Entire transcendental, with infinitely many nonzero series coefficients.
+
+Calendar: October 2013; image PDF page 21; explanation PDF page 22; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=22 ; page title “Fresnel Integrals”; featured thinker Augustin-Jean Fresnel.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: It says Fresnel used the integrals in diffraction calculations and that the improper real integral values follow from results already known to Euler. No primary memoir is identified. The companion G(z)=integral_0^z cos(t^2)dt is also displayed.
+
+Intellectual lineage: Euler is named as a mathematical precursor; Thomas Young as Fresnel’s correspondent on wave optics; Kirchhoff is not named on this page.
+
+License note: Copyright notice only; no general reuse license. This is paraphrased and no item-specific CC mark appears.

@@ -1,0 +1,31 @@
+Title
+Icosahedral automorphic orbit sum
+
+Function
+Let G be the 60-element group of orientation-preserving icosahedral symmetries acting by Möbius transformations on the Riemann sphere. With h(z) = (z-0.05)^(-5), define
+f(z) = sum_(g in G) h(g(z)).
+
+Construction
+Represent every rotational symmetry of the icosahedron as a Möbius map, evaluate the seed pole function after each group element, and add the sixty values. Reindexing the finite group proves f(g_0(z)) = f(z).
+
+Non-polynomial status
+Rational and non-polynomial, with poles along the group orbit of the seed pole.
+
+Calendar
+- Month: December 2023
+- Featured mathematician: H. S. M. Coxeter
+- Image: Calendar 2023, PDF page 25: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=25
+- Explanation: Calendar 2023, PDF page 26: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=26
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- H. S. M. Coxeter's work on regular polytopes and symmetry groups supplies the principal historical source; the page gives no single original-paper citation. Book record for Regular Polytopes: https://books.google.com/books/about/Regular_Polytopes.html?id=iWvXsVInpgMC
+
+Intellectual lineage
+Coxeter's geometry drew on Ludwig Schläfli's higher-dimensional polytopes and H. F. Baker's algebraic geometry; Felix Klein's icosahedral function is a classical predecessor of the orbit-sum construction.
+
+License note
+No calendar-wide reuse license was found. This is an independent paraphrase.

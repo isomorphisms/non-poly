@@ -1,0 +1,22 @@
+Title: Barnes G-Function — a superfactorial analogue of Gamma
+
+Function: The Barnes G-function is fixed by
+    G(1)=1,    G(z+1)=Gamma(z)G(z),
+and has the product
+    G(z+1) = (2 pi)^(z/2) exp(-(z+(1+gamma)z^2)/2)
+               product_(k=1 to infinity) [(1+z/k)^k exp(z^2/(2k)-z)],
+where gamma is Euler’s constant. The cover plots G(z).
+
+Construction: Evaluate the canonical product with enough factors for the desired window, preferably accumulating logarithms and controlling the tail, then color G(z) by argument and modulus. The recurrence supplies a consistency check and stable continuation between strips.
+
+Non-polynomial status: G is an entire transcendental function. Its increasing zero multiplicities and functional equation are incompatible with a polynomial.
+
+Calendar: July 2017; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=16 ; page title “The Barnes G-function”; featured thinker Ernest William Barnes.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Victor S. Adamchik, “On the Barnes Function,” ISSAC 2001, [DOI](https://doi.org/10.1145/384101.384104); and E. W. Barnes, “The Asymptotic Expansion of Integral Functions of Finite Non-Zero Order,” Proceedings of the London Mathematical Society, [DOI](https://doi.org/10.1112/plms/s2-3.1.273). The calendar also cites a Quodlibet article as a secondary exposition.
+
+Intellectual lineage: Barnes’s product extends Euler’s gamma function and Weierstrass canonical products. The calendar notes later appearances in the Fisher–Hartwig conjecture and work of Harold Widom, Estelle Basor, Albrecht Böttcher, Bernd Silbermann, and Torsten Ehrhardt.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

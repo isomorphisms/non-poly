@@ -1,0 +1,17 @@
+Title: Finite Blaschke product with fifty zeros
+
+Function: B(z) = c * product_{j=1}^{50} (z-a_j)/(1-conj(a_j)*z), with |a_j| < 1 and |c| = 1. The calendar says the fifty zeros form the displayed regular pattern but does not print their coordinates or c.
+
+Construction: Choose the fifty points a_j in the unit disk, form one Blaschke factor for each, and multiply. Each factor maps the unit disk to itself, has a zero at a_j, and a reflected pole at 1/conj(a_j). A unit-modulus c rotates all output phases.
+
+Non-polynomial status: Rational inner function, not polynomial unless every a_j=0 and the denominators become constant.
+
+Calendar: March 2012; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=8 ; page title “Blaschke Products”; featured thinker Wilhelm Johann Eugen Blaschke.
+
+Attribution: Elias Wegert and Gunter Semmler; English help by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The page names Blaschke’s Lectures on Differential Geometry but gives no publication details and does not claim it as the source of the displayed product. Calendar-wide references: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: The biography lists Wilhelm Wirtinger, Luigi Bianchi, Felix Klein, David Hilbert, Carl Runge, and Eduard Study as mathematicians with whom Blaschke studied. No primary-source citation chain for the product is printed.
+
+License note: Copyright notice only; no general reuse license. This explanation is paraphrased and no item-specific CC mark appears.

@@ -1,0 +1,21 @@
+Title: Sierpiński Curves and Julia Sets — a fifth rational iterate
+
+Function: The cover plots the fifth iterate of
+    f(z)=z^2-1/(16z^2).
+For large |z|, f^5 behaves like z^32. The page also gives another family,
+    g(z)=z^2+lambda/z,    lambda approximately -0.593,
+whose Julia set is a Sierpiński triangle/gasket.
+
+Construction: Compose f with itself five times and phase-plot f^5. Independently classify pixel orbits to approximate the Julia boundary; its complementary Fatou components form the carpet-like pattern. Use escape-time or inverse-iteration refinement near the boundary.
+
+Non-polynomial status: f is rational with a pole at zero, and every positive iterate remains rational rather than polynomial. The comparison map g is rational as well.
+
+Calendar: September 2018; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=20 ; page title “Sierpiński Curves and Julia Sets”; featured thinker Wacław Sierpiński.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Robert L. Devaney, “Cantor and Sierpiński, Julia and Fatou: Complex Topology Meets Complex Dynamics,” Notices of the AMS 51 (January 2004), 9–15, [AMS PDF](https://www.ams.org/notices/200401/fea-devaney.pdf). The page also points to Complex Beauties, July 2012.
+
+Intellectual lineage: Devaney’s article and the calendar join Wacław Sierpiński’s planar continua to the Fatou–Julia theory of iteration; the calendar also names Sierpiński’s collaborators Zygmunt Janiszewski and Stefan Mazurkiewicz in founding Fundamenta Mathematicae.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

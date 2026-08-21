@@ -1,0 +1,22 @@
+Title: Sophie Germain Identity — z^4 plus an exponential
+
+Function: Germain’s algebraic identity is
+    a^4 + 4b^4 = (a^2-2ab+2b^2)(a^2+2ab+2b^2)
+                = ((a-b)^2+b^2)((a+b)^2+b^2).
+The cover does not substitute a polynomial for b; it plots the entire function
+    f(z) = z^4 + 4^z
+on -9<Re(z)<17 and -13<Im(z)<13.
+
+Construction: Evaluate 4^z as exp(z log 4), add z^4, and phase-plot the result on the stated rectangle. Zeros are the points at which every hue meets; unlike the algebraic identity, the cover function does not factor by setting a=z and b to a polynomial expression.
+
+Non-polynomial status: The term 4^z is exponential, so the plotted entire function is transcendental and non-polynomial. The displayed Sophie Germain identity itself is a polynomial factorization used as historical context.
+
+Calendar: February 2018; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=6 ; page title “Sophie Germain’s Identity”; featured thinker Sophie Germain.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: The page gives no formal bibliography or original-paper citation. It discusses Germain’s work on Fermat’s Last Theorem and elastic plates, but the precise original source of the identity is not identified and therefore is not guessed here.
+
+Intellectual lineage: The calendar names Joseph-Louis Lagrange, Carl Friedrich Gauss, Pierre de Fermat, Andrew Wiles, Richard Taylor, and Ernst Chladni in connection with Germain’s number theory, correspondence, and elasticity work.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

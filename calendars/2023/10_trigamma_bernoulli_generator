@@ -1,0 +1,35 @@
+Title
+Trigamma realization of the Bernoulli asymptotic series
+
+Function
+F(z) = z^(-1) psi_1(z^(-1)),
+where psi_1(w) = d^2/dw^2 Log(Gamma(w)).
+
+As z approaches 0 in suitable sectors,
+F(z) ~ sum_(m=0)^infinity B_m z^m.
+
+Construction
+Invert z, evaluate the trigamma function there, and multiply by 1/z. This analytic function realizes the ordinary Bernoulli-number expansion asymptotically even though the formal series has zero radius of convergence.
+
+Non-polynomial status
+Transcendental and meromorphic through the gamma/trigamma functions.
+
+Calendar
+- Month: October 2023
+- Featured mathematician: Ada Lovelace
+- Image: Calendar 2023, PDF page 21: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=21
+- Explanation: Calendar 2023, PDF page 22: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=22
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- Luigi Federico Menabrea, Sketch of the Analytical Engine, translated and annotated by Ada Lovelace: https://www.fourmilab.ch/babbage/sketch.html
+- Jakob Bernoulli's Ars Conjectandi is the source of the number sequence discussed.
+
+Intellectual lineage
+Charles Babbage designed the Analytical Engine; Menabrea described it; Lovelace translated that account and added Note G's Bernoulli-number program. Augustus De Morgan advised Lovelace mathematically.
+
+License note
+No calendar-wide reuse license was found. The description is a new paraphrase.

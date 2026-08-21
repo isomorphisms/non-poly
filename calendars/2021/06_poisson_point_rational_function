@@ -1,0 +1,17 @@
+Title: Poisson Point Process Rational Function
+
+Function: Draw zero locations {a_j} and pole locations {b_k} in the unit square from Poisson point processes, then form R(z)=C prod_j(z-a_j)/prod_k(z-b_k), with multiplicities inherited from repeated points.
+
+Construction: Sample independent Poisson counts and uniform locations for a homogeneous process (or use a specified intensity measure), independently for zeros and poles, choose a nonzero normalization C, and evaluate the rational product. The calendar gives no intensity, realization seed, counts, or C, so the cover is a nonrepeatable sample.
+
+Non-polynomial status: With at least one pole, R is rational and non-polynomial.
+
+Calendar: June 2021; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=14 ; page title “The Poisson Point Process”; featured thinker Ernst Abbe.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Peter Guttorp and Thordis L. Thorarinsdottir, “What Happened to Discrete Chaos, the Quenouille Process, and the Sharp Markov Property?,” International Statistical Review 80 (2012), 253–268, https://doi.org/10.1111/j.1751-5823.2012.00181.x ; Paul Keeler, Notes on the Poisson Point Process (2018), https://hpaulkeeler.com/wp-content/uploads/2018/08/PoissonPointProcess.pdf .
+
+Intellectual lineage: The calendar credits Abbe's 1879 blood-cell counting problem, then Kolmogorov, Wiener, Feller, Khinchin, and Lévy in the process's development. Those names are explicit in the cited historical account.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. The explanation is paraphrased and the stochastic algorithm is restated for implementation; no item-specific CC mark appears.

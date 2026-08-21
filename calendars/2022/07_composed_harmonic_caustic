@@ -1,0 +1,33 @@
+Title
+Exponential pullback of a harmonic caustic
+
+Function
+phi(z) = exp(2z^3+1),
+f(z) = (1/2) phi(z)^2 + conjugate(phi(z)) - eta,
+with eta = 0.5.
+
+Construction
+Begin with the harmonic map h(w) = w^2/2 + conjugate(w), whose critical-value curve is a caustic. Pull it back through the entire map phi and shift its target by eta. Phase-color f; its zeros correspond to preimages of the shifted caustic problem.
+
+Non-polynomial status
+Non-polynomial and non-holomorphic: it combines an exponential composition with complex conjugation.
+
+Calendar
+- Month: July 2022
+- Featured mathematician: Hassler Whitney
+- Image: Calendar 2022, PDF page 15: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=15
+- Explanation: Calendar 2022, PDF page 16: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=16
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Monthly contribution: Olivier Sète and Jan Zur.
+
+Sources cited by the calendar
+- Hassler Whitney, On Singularities of Mappings of Euclidean Spaces I: https://doi.org/10.2307/1970070
+- René Thom's catastrophe-theory development is also discussed.
+
+Intellectual lineage
+The fold and cusp singularities in the image of the critical set follow Whitney's classification; Thom developed these ideas into catastrophe theory.
+
+License note
+No calendar-wide reuse license was found. The explanation is paraphrased and the formula has been transcribed as mathematical data.

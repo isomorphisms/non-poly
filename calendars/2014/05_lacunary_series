@@ -1,0 +1,17 @@
+Title: Hadamard gap series with powers 2^j
+
+Function: f(z)=sum_{j=0}^infinity z^(2^j), for |z|<1. The calendar renders the partial sum f_10(z)=sum_{j=0}^{10} z^(2^j), containing eleven nonzero terms.
+
+Construction: Begin with exponents 1,2,4,8,... and add z raised to each exponent. Eleven terms are enough for the plotted approximation away from the unit circle. The infinite series has radius one, and its exponent gaps satisfy the Ostrowski-Hadamard hypothesis k_{j+1}>q*k_j with q=3/2.
+
+Non-polynomial status: The mathematical subject is the infinite analytic, non-polynomial function f, whose unit circle is a natural boundary. The finite eleven-term rendering is a polynomial auxiliary of degree 1024.
+
+Calendar: May 2014; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=12 ; page title "Lacunary Series"; featured thinker Jacques Salomon Hadamard.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The explanation names the Ostrowski-Hadamard gap theorem but gives no original paper or book citation; a primary source cannot be recovered from the page without choosing among historical formulations. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Alexander Ostrowski and Jacques Hadamard are named in the theorem. The biography also credits Charles-Jean de la Vallee Poussin with an independent concurrent proof of the prime number theorem and names Camille Jordan and Henri Poincare in Hadamard's academic succession; those facts are not sources for the gap-series formula.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

@@ -1,0 +1,38 @@
+Title
+Riemann-Papperitz solution quotient composed with modular lambda
+
+Function
+For independent solutions w_1,w_2 of the hypergeometric equation
+z(1-z)w'' + [c-(a+b+1)z]w' - abw = 0,
+define s(alpha,beta,gamma;z) = w_1(z)/w_2(z), with
+alpha = 1-c, beta = b-a, gamma = c-a-b.
+
+The calendar portrays
+F(tau) = s(alpha,beta,gamma;lambda(tau)),
+where lambda is the modular lambda function. The illustrated triangle data m=7, n=2, p=3 correspond to alpha=1/2, beta=1/7, gamma=1/3.
+
+Construction
+Choose hypergeometric parameters with the stated exponent differences, take a quotient of two independent solutions, analytically continue by Schwarz reflection across the circular-triangle sides, and compose with modular lambda to obtain a single-valued function on the upper half-plane.
+
+Non-polynomial status
+Transcendental automorphic function with the real axis as a natural boundary.
+
+Calendar
+- Month: November 2024
+- Featured mathematician: Johannes Erwin Papperitz
+- Image: Calendar 2024, PDF page 23: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=23
+- Explanation: Calendar 2024, PDF page 24: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=24
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- Johannes Erwin Papperitz, Ueber die Darstellung der hypergeometrischen Transcendenten durch eindeutige Functionen: https://doi.org/10.1007/BF01453437
+- NIST DLMF, Riemann's Differential Equation: https://dlmf.nist.gov/15.11
+
+Intellectual lineage
+Bernhard Riemann analyzed the three-singularity equation; Papperitz wrote its general form explicitly and studied single-valued representations; Felix Klein advised Papperitz and developed the triangle-group viewpoint.
+
+License note
+No calendar-wide reuse license was found. This explanation is independently paraphrased.

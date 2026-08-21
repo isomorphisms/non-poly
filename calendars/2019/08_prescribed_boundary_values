@@ -1,0 +1,17 @@
+Title: Analytic Functions with Prescribed Boundary Modulus
+
+Function: f(z) = c prod_{k=1}^{n} ((a_k-z)/(a_k+z))^(s_k), where |a_k|=1, s_k is real, and analytic branches are chosen in D.
+
+Construction: Implement the powers as c exp(sum_k s_k Log((a_k-z)/(a_k+z))) using branches analytic in the disk. The calendar extends the outside display by holding values constant along radii. Its exact c, boundary points a_k, exponents s_k, and n are omitted, so the cover parameters are unavailable.
+
+Non-polynomial status: With noninteger s_k the factors are branch powers; with integer exponents they are rational. Except for degenerate cancellations, the result is non-polynomial.
+
+Calendar: August 2019; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=18 ; page title “Prescribed Boundary Values”; featured thinker Paul Halmos.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Complex Beauties August 2014 on the Schwarz integral; John Ewing and Frederick Gehring, Paul Halmos: Celebrating 50 Years of Mathematics, Springer, especially p. 155, https://doi.org/10.1007/978-1-4612-0967-6 .
+
+Intellectual lineage: The construction is tied explicitly to the Schwarz integral and the argument principle. Halmos is the featured biographical thinker; the calendar cites no original research paper for this particular product.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This explanation is paraphrased and the formula is transcribed for implementation; no item-specific CC mark appears.

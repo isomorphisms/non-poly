@@ -1,0 +1,23 @@
+Title: Critical Points of Polynomials — Walsh’s two-circle theorem
+
+Function: The model polynomial is
+    f(z)=(z-a)^n(z-b)^m,
+whose additional simple critical point is
+    c=(m a+n b)/(m+n).
+For a degree-(m+n) perturbation with n zeros in the disk K_a(a,r_a) and m zeros in K_b(b,r_b), Walsh’s theorem uses
+    r_c=(m r_a+n r_b)/(m+n)
+for the third disk K_c(c,r_c). The cover uses total degree 100, n=60, m=40, but its individual roots and coefficients are not printed.
+
+Construction: Choose 60 roots in K_a and 40 in K_b, multiply the corresponding linear factors, differentiate, and locate the 99 critical points. With the three disks disjoint, check that 59 critical points lie in K_a, 39 in K_b, and one in K_c; then phase-plot the polynomial and mark disks and critical points. Exact cover reproduction requires the omitted root list.
+
+Non-polynomial status: The featured construction is explicitly polynomial. This record preserves it as a calendar example and identifies it as an exception to the repository’s non-polynomial theme.
+
+Calendar: August 2018; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=18 ; page title “Critical Points of Polynomials”; featured thinker Joseph Leonard Walsh.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: The page states Walsh’s two-circle theorem but supplies no article, book, or bibliography. An original theorem source could not be verified from the information printed there, so none is invented.
+
+Intellectual lineage: The biography explicitly names Walsh’s doctoral advisers Maxime Bôcher and George Birkhoff and his later work with Paul Montel and Constantin Carathéodory; these are biographical connections, not claimed sources of the theorem.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

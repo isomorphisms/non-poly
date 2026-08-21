@@ -1,0 +1,17 @@
+Title: Special solution of the second Painleve equation
+
+Function: u''(z)=2*u(z)^3+z*u(z)+alpha. The calendar displays a special meromorphic solution but does not give alpha, initial values, boundary conditions, or a named solution family; those omissions make the exact plotted function underdetermined.
+
+Construction: Fix alpha and two initial conditions (or equivalent boundary data), then solve the nonlinear ODE. The numerical method associated with the entry advances through regular regions with Taylor or boundary-value methods and represents neighborhoods of poles with Pade approximants. Without the omitted parameters, one can implement the equation and method but cannot reproduce this particular portrait exactly.
+
+Non-polynomial status: A Painleve-II transcendent is meromorphic and non-polynomial in the generic and pictured pole-field case. The ODE contains polynomial expressions in z and u, but its featured solution is not itself a polynomial.
+
+Calendar: November 2014; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=24 ; page title "The Painleve Equations (by Bengt Fornberg)"; featured thinker Paul Painleve.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp. Guest author Bengt Fornberg designed and wrote this month.
+
+Sources cited by the calendar: The page says the first effective numerical algorithm for these pole fields appeared in 2011 but does not give a citation. The matching primary publication is Bengt Fornberg and J. A. C. Weideman, "A numerical methodology for the Painleve equations," Journal of Computational Physics 230 (2011), 5957-5973, https://doi.org/10.1016/j.jcp.2011.04.007. Their Painleve-II study is Bengt Fornberg and J. A. C. Weideman, "A Computational Exploration of the Second Painleve Equation," Foundations of Computational Mathematics 14 (2014), 985-1016, https://doi.org/10.1007/s10208-013-9156-x. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: The verified papers make J. A. C. Weideman the coauthor of the numerical work behind the page. The 2011 paper explicitly places the six equations in the Painleve tradition and cites Paul Gambier; the follow-up explicitly discusses the Hastings-McLeod and Ablowitz-Segur solution families. The calendar itself names Bessel, Airy, and hypergeometric functions as linear-ODE predecessors.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

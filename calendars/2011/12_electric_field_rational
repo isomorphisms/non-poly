@@ -1,0 +1,19 @@
+Title: Rational phase field of planar point charges
+
+Function: For positive unit charges at z1,...,zm and negative unit charges at z_{m+1},...,z_n,
+f(z) = product_{j=1}^{m}(z-z_j) / product_{j=m+1}^{n}(z-z_j),
+and the potential is V(z) = log|f(z)|. The featured image modifies the field-line picture for 100 positive and 100 negative charges placed randomly in a square; the 200 coordinates and exact modification are not printed.
+
+Construction: Generate or supply the charge positions, form the numerator and denominator products, and phase-color f. Isochromatic lines are electric field lines because they are orthogonal to the level curves of V=log|f|. Use logarithms of factor magnitudes to avoid overflow for 200 factors.
+
+Non-polynomial status: Rational and meromorphic. Both numerator and denominator are polynomials, but negative charges create denominator factors and poles.
+
+Calendar: December 2011; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=26 ; page title “Analytic functions and potential theory”; featured thinker James Clerk Maxwell.
+
+Attribution: Elias Wegert and Gunter Semmler.
+
+Sources cited by the calendar: Maxwell’s A Treatise on Electricity and Magnetism (1873) is explicitly named; a primary scan is at https://archive.org/details/electricandmagne01maxwrich. The page quotes Maxwell’s conjectured spatial bound but says it remained unverified. General references: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Maxwell is the explicit historical source. The planar complex-function argument is presented by the calendar authors; no earlier source for that derivation is named.
+
+License note: Copyright notice only; no calendar-wide reuse license. This is a paraphrase and no item-specific CC mark appears.

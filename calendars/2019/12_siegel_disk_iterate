@@ -1,0 +1,17 @@
+Title: Quadratic Map with a Siegel Disk
+
+Function: f(z)=z^2+cz, with c=exp(π(√5-1)i). The cover depicts f iterated 200 times, f^∘200(z), after deleting values judged too large; an inset also uses f^∘200(z)-z.
+
+Construction: Iterate z_{k+1}=z_k^2+c z_k for k=0,…,199 in high precision, optionally compute z_200-z_0, and mask escaped values. The calendar does not state its escape threshold or exact display window, so its masking cannot be duplicated exactly.
+
+Non-polynomial status: Another explicit exception: every finite iterate is a polynomial, and f^∘200 has degree 2^200. The associated linearizing map on the Siegel disk is generally non-polynomial, but that map is not the cover's displayed function.
+
+Calendar: December 2019; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=26 ; page title “Siegel Disks”; featured thinker Carl Ludwig Siegel.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Earlier Complex Beauties months July 2012, February 2014, February 2016, and December 2018; Schröder's functional equation; Siegel, “Iteration of Analytic Functions,” Annals of Mathematics 43 (1942), 607–612, https://doi.org/10.2307/1968952 .
+
+Intellectual lineage: The calendar explicitly links Siegel's linearization to Ernst Schröder's functional equation. The full bibliography of Siegel's paper was not exhaustively inspected.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This file paraphrases the explanation and transcribes the function and iteration count; no item-specific CC mark appears.

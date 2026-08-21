@@ -1,0 +1,17 @@
+Title: Singular Inner Function from Cantor Measure
+
+Function: φ(z) = exp( integral_{∂D} (z+w)/(z-w) dμ(w) ), for z in the unit disk and μ a positive measure singular with respect to arclength.
+
+Construction: Approximate a nonatomic Cantor-supported singular measure by its finite-stage Cantor masses, numerically integrate the displayed kernel (or sum it over the approximating atoms), and exponentiate. Refine the Cantor stage for the calendar's limiting behavior.
+
+Non-polynomial status: φ is an analytic transcendental function on the disk; the exponential of the singular-measure integral is not a polynomial.
+
+Calendar: June 2019; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=14 ; page title “Singular Inner Functions”; featured thinker Donald Sarason.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest author Sheldon Axler wrote this month.
+
+Sources cited by the calendar: Sarason, “Generalized interpolation in H∞,” Transactions of the AMS 127 (1967), https://doi.org/10.1090/S0002-9947-1967-0208383-8 ; Complex Beauties March 2012 (finite Blaschke products), June 2014 (atomic singular inner functions), and July 2019 (infinite Blaschke products).
+
+Intellectual lineage: Sarason's cited paper supplies the operator-theoretic setting, while the calendar relates the atomic factor to the Volterra operator and contrasts it with the nonatomic Cantor measure. Its complete bibliography was not checked further.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. Sheldon Axler's explanation is paraphrased and only the defining formula is transcribed; no item-specific CC mark appears.

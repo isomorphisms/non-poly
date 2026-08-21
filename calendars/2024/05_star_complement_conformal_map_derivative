@@ -1,0 +1,35 @@
+Title
+Derivative of an algebraic conformal map of a star complement
+
+Function
+P(z) = z^n/2 + 3/4,
+R(w) = w + sqrt(w-1)sqrt(w+1),
+f(z) = z (R(P(z))/z^n)^(1/n).
+
+The calendar uses n = 5 and portrays f'(z), with branches chosen consistently on the complement of the star.
+
+Construction
+The preimage under P of [-1,1] is a 2n-rayed star. Apply the Joukowski-type inverse R to P(z), divide by z^n to remove the principal growth, take a compatible n-th root, and multiply by z. Differentiate the resulting conformal map for the cover.
+
+Non-polynomial status
+Algebraic and non-polynomial because of the square and n-th roots.
+
+Calendar
+- Month: May 2024
+- Featured mathematician: Constantin Carathéodory
+- Image: Calendar 2024, PDF page 11: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=11
+- Explanation: Calendar 2024, PDF page 12: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=12
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Monthly contribution: Olivier Sète.
+
+Sources cited by the calendar
+- Constantin Carathéodory, Über die Begrenzung einfach zusammenhängender Gebiete: https://eudml.org/doc/158608
+- The Riemann mapping theorem and the Carathéodory-Osgood boundary-extension theorem are the preceding results named on the page.
+
+Intellectual lineage
+Bernhard Riemann established conformal equivalence for simply connected domains; William Osgood and Carathéodory analyzed boundary extension; Carathéodory's prime ends handle non-Jordan boundaries such as the slit star.
+
+License note
+No calendar-wide reuse license was found. This is a paraphrase; the radical placement was checked visually in the PDF.

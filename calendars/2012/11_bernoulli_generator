@@ -1,0 +1,17 @@
+Title: Generating function of the Bernoulli numbers
+
+Function: f(z) = z/(exp(z)-1) = sum_{k=0}^infinity B_k*z^k/k! near z=0, with the removable value f(0)=1.
+
+Construction: Evaluate exp(z)-1 accurately, using expm1 when available, and divide z by it; explicitly return 1 at z=0. The meromorphic continuation has poles at nonzero points 2*pi*i*k.
+
+Non-polynomial status: Meromorphic transcendental. It is a quotient involving exp and has infinitely many poles, even though its Taylor coefficients generate the Bernoulli numbers.
+
+Calendar: November 2012; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=24 ; page title “The Bernoulli Numbers”; featured thinker Jakob I Bernoulli.
+
+Attribution: Elias Wegert and Gunter Semmler; English help by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The explanation credits Jakob Bernoulli with the power-sum formula and discusses Leibniz’s differential calculus, but it gives no original book or paper citation. It refers back to September 2012 for generating functions.
+
+Intellectual lineage: Gauss’s schoolroom summation story supplies the opening example; Jakob Bernoulli generalizes power sums; Johann Bernoulli and Leibniz appear in the calculus context; Euler later names e. These are calendar-explicit links.
+
+License note: Copyright notice only; no general reuse license. This is paraphrased and no item-specific CC mark appears.

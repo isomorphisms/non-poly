@@ -1,0 +1,21 @@
+Title: Moment Function of a Four-Step Planar Random Walk
+
+Function: Let p_n(x) be the probability density of the distance x after n independent unit steps with uniformly random directions. Define
+    W_n(s) = integral from 0 to infinity of p_n(x) x^s dx.
+The cover plots the meromorphic continuation of W_4(s). For Re(s)>-2 the displayed closed form is
+    W_4(s) = [2^s Gamma(1+s/2)/(pi Gamma(-s/2))]
+             G_2,2^(4,4)(1,(1-s)/2,1,1; 1/2,-s/2,-s/2,-s/2 | 1).
+
+Construction: Compute p_4 from the four-step radial convolution or its hypergeometric formula, integrate its Mellin moment where convergent, then continue with the functional equations/Meijer-G expression. The phase portrait shows double poles continuing leftward at negative even integers.
+
+Non-polynomial status: W_4 is a meromorphic special function defined by a probability-density Mellin transform and analytic continuation.
+
+Calendar: August 2016; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=18 ; page title “Moment function of a 4-step planar random walk”; featured thinker Karl Pearson.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest article by Jonathan M. Borwein and Armin Straub.
+
+Sources cited by the calendar: Jonathan M. Borwein, Armin Straub, James Wan, and Wadim Zudilin, with an appendix by Don Zagier, “Densities of Short Uniform Random Walks,” [arXiv](https://arxiv.org/abs/1103.2995), [DOI](https://doi.org/10.4153/CJM-2011-079-2); Karl Pearson, “The Problem of the Random Walk,” Nature 72 (1905), p. 294, [DOI](https://doi.org/10.1038/072294b0); UCL’s Pearson page.
+
+Intellectual lineage: Pearson posed the walk and Lord Rayleigh supplied the immediate large-n asymptotic. Borwein–Straub–Wan–Zudilin connect short-walk moments to abelian squares, multinomial sums, hypergeometric functions, Mellin inversion, and Zagier’s appendix.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

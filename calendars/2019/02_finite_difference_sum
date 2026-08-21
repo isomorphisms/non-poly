@@ -1,0 +1,17 @@
+Title: Newton Finite-Difference Approximation
+
+Function: S_20(z) = [z/(1+z^2)] sum_{j=0}^{19} { [prod_{m=1}^{j} 2m/(2m+1)] [z^2/(1+z^2)]^j }, with the empty product for j=0 equal to 1.
+
+Construction: Start from Newton's finite-difference treatment of a series, use the substitution t=z/(1-z) described by the calendar, and truncate after twenty terms. Evaluate the product coefficient recursively and then the rational powers; avoid z=±i or treat poles explicitly.
+
+Non-polynomial status: S_20 is rational, not polynomial, because powers of 1+z^2 remain in its denominator.
+
+Calendar: February 2019; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=6 ; page title “Finite Differences”; featured thinker Isaac Newton.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Ranjan Roy, Sources in the Development of Mathematics, Cambridge University Press (2011), especially p. 176 ff., https://doi.org/10.1017/CBO9780511991473 ; Newton's manuscript “De Computo Serierum” is named, but the exact manuscript record was not verified. The Newton Project is the stable primary archive: https://www.newtonproject.ox.ac.uk/ .
+
+Intellectual lineage: The calendar explicitly traces the transformation to Newton's work on infinite series and finite differences. Roy's cited discussion was verified bibliographically, but its full reference trail was not inspected.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This explanation is paraphrased and the formula is transcribed for implementation; no item-specific CC mark appears.

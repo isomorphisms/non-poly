@@ -1,0 +1,17 @@
+Title: Truncated Lambert series for the divisor function
+
+Function: F_10(z) = sum_{k=1}^{10} z^k/(1-z^k). The infinite series F(z)=sum_{k=1}^infinity z^k/(1-z^k)=sum_{n=1}^infinity d(n)z^n for |z|<1, where d(n) counts positive divisors.
+
+Construction: For the calendar picture, evaluate and add the first ten rational summands. For the infinite generating function inside the unit disk, either continue summing until convergence or compute divisor counts d(n) and evaluate the resulting power series.
+
+Non-polynomial status: F_10 is rational, with roots of unity as poles. The infinite Lambert series is analytic only in the unit disk and is non-polynomial.
+
+Calendar: September 2012; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=20 ; page title “Power Series and Generating Functions”; featured thinker Johann Heinrich Lambert.
+
+Attribution: Elias Wegert and Gunter Semmler; English help by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: It refers to Complex Beauties March 2011 for geometric-series convergence. No original Lambert publication is identified. Calendar-wide sources: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Lambert is the named thinker; the page also mentions his proof that pi is irrational but does not cite its source.
+
+License note: Copyright notice only; no general reuse license. This is a paraphrase and no item-specific CC mark appears.

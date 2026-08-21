@@ -1,0 +1,17 @@
+Title: Complex tangent
+
+Function: tan(z) = sin(z)/cos(z), where sin(z) = [exp(i*z)-exp(-i*z)]/(2*i) and cos(z) = [exp(i*z)+exp(-i*z)]/2.
+
+Construction: Evaluate complex sine and cosine through their exponential definitions and divide. Zeros lie at k*pi and simple poles at pi/2+k*pi. As Im(z) tends to positive or negative infinity, tan(z) tends rapidly to i or -i.
+
+Non-polynomial status: Meromorphic transcendental with infinitely many zeros and poles.
+
+Calendar: May 2012; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=12 ; page title “The Trigonometric Tangent Function”; featured thinker Thomas Fincke.
+
+Attribution: Elias Wegert and Gunter Semmler; English help by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: It refers to April 2011 for complex sine and cosine. Fincke’s 1583 Geometriae rotundi libri XIIII is named as the work that introduced the term tangent. The explanation says the definition goes back to Muhammad ibn Muhammad ibn Yahya Abu al-Wafa al-Buzjani.
+
+Intellectual lineage: Abu al-Wafa is explicitly credited with the earlier definition; Fincke with the term. The complex extension is derived from Euler’s exponential identity through the April 2011 entry.
+
+License note: Copyright notice only; no general reuse license. This is a paraphrase and no item-specific CC mark appears.

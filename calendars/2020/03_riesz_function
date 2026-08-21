@@ -1,0 +1,17 @@
+Title: The Riesz Function
+
+Function: R(z)=sum_{k=1}^{∞} (-1)^(k+1) z^k/((k-1)! ζ(2k)). The cover uses the equivalent form R(z)=z[6/π^2 + sum_{n=1}^{∞} μ(n)/n^2 (exp(-z/n^2)-1)].
+
+Construction: Either sum the factorially convergent Taylor series using zeta values, or truncate the Möbius-function representation while controlling its tail. The latter is the representation printed for the portrait.
+
+Non-polynomial status: R is entire and transcendental; infinitely many nonzero Taylor coefficients remain.
+
+Calendar: March 2020; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=8 ; page title “The Riesz Function”; featured thinker Marcel Riesz.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Marcel Riesz, “Sur l'hypothèse de Riemann,” Acta Mathematica 40 (1916), 185–190, https://doi.org/10.1007/BF02418544 ; plus the MacTutor biography and a general web reference.
+
+Intellectual lineage: Riesz's criterion explicitly involves Bernhard Riemann's zeta function, and the alternative series uses August Ferdinand Möbius's arithmetic function. No deeper original-paper bibliography was verified.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but supplies no calendar-wide reuse license. This file paraphrases the page and transcribes the two mathematical representations; no item-specific CC mark appears.

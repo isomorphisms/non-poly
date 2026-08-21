@@ -1,0 +1,17 @@
+Title: Quintic z^5-z+1
+
+Function: p(z) = z^5 - z + 1.
+
+Construction: Raise z to the fifth power, subtract z, and add 1. The five roots are the points at which all phase colors meet. The calendar uses the portrait to discuss a property the image cannot reveal: whether roots can be written by radicals.
+
+Non-polynomial status: Polynomial, degree five. It is included as the calendar’s algebraic counterpoint to later non-polynomial functions.
+
+Calendar: January 2013; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=4 ; page title “Solvability of Polynomial Equations by Radicals”; featured thinker Niels Henrik Abel.
+
+Attribution: Calendar credited to Elias Wegert and Gunter Semmler. Pamela Gorkin and Ulrich Daepp are credited for the English translation.
+
+Sources cited by the calendar: It names the cubic formulas of Scipione del Ferro and Niccolò Tartaglia as published by Cardano, Lodovico Ferrari’s quartic solution, Abel’s impossibility proof for the general quintic, and Galois’s later unified theory, but gives no primary-paper titles. The calendar-wide source is Wegert, Visual Complex Functions, https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Del Ferro, Tartaglia, Cardano, Ferrari, Abel, and Évariste Galois are the explicit lineage. Bernt Michael Holmboe, Constantin August Naumann, and August Leopold Crelle appear in Abel’s biography, not as sources for the theorem.
+
+License note: Copyright notice for Wegert and Semmler; no calendar-wide reuse license. This is a paraphrase; no item-specific CC mark appears.

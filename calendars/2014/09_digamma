@@ -1,0 +1,17 @@
+Title: Logarithmic derivative of the gamma function
+
+Function: F(z)=Gamma'(z)/Gamma(z), the digamma function (usually denoted psi(z)).
+
+Construction: Evaluate Gamma and its derivative at z and divide, or use a standard digamma implementation. The quotient has simple poles at 0,-1,-2,... and a simple real zero between successive poles.
+
+Non-polynomial status: Meromorphic transcendental. Its infinite sequence of poles alone rules out a polynomial.
+
+Calendar: September 2014; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=20 ; page title "Digamma Function"; featured thinker Moritz Abraham Stern.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The page points to Complex Beauties May 2011 for the multivalued logarithm and August 2012 for Gamma. It gives no original digamma paper. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: The construction is Gamma's logarithmic derivative. The biography explicitly identifies Carl Friedrich Gauss as Stern's teacher, Felix Klein as his successor, and Bernhard Riemann as someone who learned through Stern's lectures; it does not claim that Stern originated the digamma function.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

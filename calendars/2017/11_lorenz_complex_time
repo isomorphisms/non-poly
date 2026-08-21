@@ -1,0 +1,21 @@
+Title: Lorenz Equations — singularities in complex time
+
+Function: The Lorenz system is
+    dx/dt = sigma(y-x),
+    dy/dt = x(rho-z)-y,
+    dz/dt = xy-beta z,
+with sigma=10, beta=8/3, and rho=28. The cover phase-plots the analytic continuation of x(t) for a real Lorenz trajectory into a strip of complex time.
+
+Construction: Choose a real initial state, numerically continue the coupled ODE solution from the real axis into complex t, and phase-plot x(t). The cover arranges adjacent strips of length 2 from bottom to top. The initial state and continuation details are not printed, so the exact pictured solution is underdetermined.
+
+Non-polynomial status: Although the vector field is polynomial in x,y,z, the plotted time-dependent solution x(t) is a meromorphic/analytically continued ODE solution with complex singularities, not a polynomial in t.
+
+Calendar: November 2017; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=24 ; page title “The Lorenz Equations: Chaotic Solutions”; featured thinker Edward Lorenz.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. The calendar notes that Chebfun, begun by Zachary Battles and Lloyd N. Trefethen, supported many computations in the 2017 edition.
+
+Sources cited by the calendar: Edward N. Lorenz, “Deterministic Nonperiodic Flow,” Journal of the Atmospheric Sciences 20 (1963), 130–141, [DOI](https://doi.org/10.1175/1520-0469%281963%29020%3C0130%3ADNF%3E2.0.CO%3B2); Divakar Viswanath and Sönmez Şahutoğlu, “Complex Singularities and the Lorenz Attractor,” [arXiv](https://arxiv.org/abs/0901.4968), [DOI](https://doi.org/10.1137/090753474); and Marcus Webb, “Computing Complex Singularities of Differential Equations with Chebfun,” [DOI](https://doi.org/10.1137/12S011520). The calendar’s citation line joins Webb and Lloyd N. Trefethen; SIAM’s record lists Webb as author and Trefethen as project advisor.
+
+Intellectual lineage: Lorenz derived the three-mode system from Barry Saltzman’s convection model. The two cited numerical studies examine its complex-time singularities, with Webb using Chebfun.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

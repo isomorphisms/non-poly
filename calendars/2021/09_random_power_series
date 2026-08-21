@@ -1,0 +1,17 @@
+Title: Random Gaussian Power Series
+
+Function: F(z)=sum_{n=0}^{∞}Z_na_nz^n, with independent standard complex-normal Z_n and positive a_n satisfying limsup a_n^(1/n)=1. The cover uses the first 1000 nonconstant terms with a_n=1/√n: F_1000(z)=sum_{n=1}^{1000}Z_nz^n/√n.
+
+Construction: Draw independent complex normals with density (2π)^-1 exp(-|z|^2/2), choose and record a random seed, form the 1000-term polynomial, and color phase with brightness for modulus. The calendar gives no seed, so its particular realization cannot be repeated.
+
+Non-polynomial status: The underlying almost-sure limit is a non-polynomial analytic function in D with natural boundary T. The rendered 1000-term realization is a polynomial auxiliary of degree at most 1000.
+
+Calendar: September 2021; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=20 ; page title “Random Power Series”; featured thinker Jean-Pierre Kahane.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Jean-Pierre Kahane, Some Random Series of Functions, 2nd ed., Cambridge University Press (1985), bibliographic record https://books.google.com/books?id=mquwmHIdT3UC ; Julien Barral, Jacques Peyrière, and Hervé Queffélec, “The Mathematical Legacy of Jean-Pierre Kahane,” EMS Newsletter 108 (2018), 43–47, https://doi.org/10.4171/NEWS/108/12 .
+
+Intellectual lineage: The calendar names Kahane's advisor Szolem Mandelbrojt, collaborators in the Kahane-Katznelson-de Leeuw and Gleason-Kahane-Żelazko theorems, Mandelbrot martingales, and the Bateman-Diamond conjecture. These belong to the cited biography, not all to this series theorem.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. The prose is paraphrased and the random seed omission is explicit; no item-specific CC mark appears.

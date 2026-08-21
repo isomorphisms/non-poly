@@ -1,0 +1,17 @@
+Title: Trapezoidal approximation to Schwarz's integral
+
+Function: f(z)=(1/(2*pi*i))*integral_{|ζ|=1} h(ζ)*(ζ+z)/(ζ-z)*dζ/ζ + i*Im(f(0)). The portrait uses a trapezoidal approximation with h=1 on five boundary arcs, h=0 on the complementary arcs, and ten grid points on each h=1 arc. In generic finite form it is a weighted sum A(z)=sum_k w_k*h(ζ_k)*(ζ_k+z)/(ζ_k-z)+i*c.
+
+Construction: Choose boundary nodes ζ_k on the unit circle and trapezoidal weights w_k normalized to the integral, retain the nodes on the five arcs where h=1, and sum their rational kernels. Each retained node is a pole. The explanation omits the five arc endpoints, the complete node list, the numerical weights, and c=Im(f(0)), so the exact monthly approximation is not reconstructible from that page alone.
+
+Non-polynomial status: The finite trapezoidal approximation is rational with poles on the unit circle. The exact Schwarz integral defines an analytic function in the disk and is generally non-polynomial for non-polynomial boundary data.
+
+Calendar: August 2014; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=18 ; page title "Schwarz's Integral Formula"; featured thinker Hermann Amandus Schwarz.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The page states Dirichlet's boundary-value problem, Poisson's integral formula, and Schwarz's integral formula but supplies no paper or book titles, so no original source is assigned. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Peter Gustav Lejeune Dirichlet and Simeon Denis Poisson are the named mathematical predecessors. The biography names Karl Weierstrass and Ernst Kummer as Schwarz's thesis mentors and Christoffel, Riemann, Cauchy, Bunyakovsky, Koebe, Fejer, Muntz, and Zermelo in related results or students; these are not all sources for the displayed formula.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

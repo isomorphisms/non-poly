@@ -1,0 +1,20 @@
+Title: Complex Numbers and Elementary Geometry — prescribed boundary colors
+
+Function: For an arc T_k = (a_k,b_k) of the unit circle, choose
+    f_k(z) = c_k ((z - a_k)/(z - b_k))^(alpha_k),
+with real alpha_k and an analytic branch in the disk. The plotted function has the form
+    F(z) = product over k of f_k(z).
+
+Construction: The argument of (z-a)/(z-b) is the directed angle under which z sees the segment ba; its constant-phase curves are circular arcs, while constant-modulus curves are Apollonian circles. Choose c_k and alpha_k so f_k has the requested phase on its selected boundary arc and red phase elsewhere. Multiplying the factors combines the requests. The calendar extends the boundary colors radially outside the unit disk.
+
+Non-polynomial status: F is generally an algebraic, multivalued construction made single-valued by branch choices. Even before taking noninteger powers, each factor is rational rather than polynomial.
+
+Calendar: February 2015; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=6 ; page title “Complex Numbers and Elementary Geometry”; featured thinker Euclid.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: No separate bibliography is printed for this month. The page names Euclid’s Elements; a public-domain English edition is available from [Project Gutenberg](https://www.gutenberg.org/ebooks/21076).
+
+Intellectual lineage: The construction joins the inscribed-angle theorem traditionally associated with Euclid to the distance-ratio circles named for Apollonius. The page cautiously says Euclid was likely educated in Plato’s Academy; it does not provide a primary historical source for that claim.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

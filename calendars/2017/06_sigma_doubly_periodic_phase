@@ -1,0 +1,22 @@
+Title: Weierstrass Sigma Function — doubly periodic phase
+
+Function: For a lattice Omega={n omega_1+m omega_2 : n,m in Z}, with omega_1/omega_2 not real,
+    sigma(z) = z product_(omega in Omega, omega != 0)
+                 (1-z/omega) exp(z/omega + z^2/(2 omega^2)).
+An elliptic quotient has the form
+    f(z) = product_j sigma(z-a_j) / product_j sigma(z-b_j),
+when sum_j(a_j-b_j) belongs to Omega. The cover plots g(z)=exp(alpha z)f(z), with alpha chosen so its phase is doubly periodic; the page does not list the lattice, points, or alpha used for the image.
+
+Construction: Truncate the symmetrically ordered lattice product for sigma, form equal-length products over prescribed zeros and poles, multiply by the correcting exponential, and phase-plot several fundamental cells. The omitted numerical data prevent exact reproduction of the cover.
+
+Non-polynomial status: Sigma is transcendental entire; its quotient is meromorphic, and the exponential correction remains transcendental/meromorphic rather than polynomial.
+
+Calendar: June 2017; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=14 ; page title “Weierstrass Sigma Function”; featured thinker Karl Weierstrass.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Marius B. Stefan, “On Doubly Periodic Phases,” Proceedings of the American Mathematical Society 142 (2014), 3149–3152, [arXiv](https://arxiv.org/abs/1110.4886), [DOI](https://doi.org/10.1090/S0002-9939-2014-12047-8).
+
+Intellectual lineage: Stefan’s paper uses Weierstrass sigma products to characterize meromorphic functions with doubly periodic phase and credits Gunter Semmler with suggesting the characterization problem.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

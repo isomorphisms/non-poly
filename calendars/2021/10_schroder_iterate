@@ -1,0 +1,17 @@
+Title: Schröder Functional Equation and a Rational Iterate
+
+Function: f∘φ=sf with φ(z)=2z/(1+z^2), f(z)=arctan(iz), and s=2 on compatible branches. Thus φ=f^-1∘(2f), and the cover is φ^∘3=f^-1∘(8f).
+
+Construction: For robust evaluation, compose the rational map φ three times directly; the arctangent conjugacy explains the closed form but requires consistent inverse branches. Phase-color the resulting rational function.
+
+Non-polynomial status: φ and φ^∘3 are rational and non-polynomial. The conjugating arctangent is also transcendental and branch-dependent.
+
+Calendar: October 2021; image PDF page 21; explanation PDF page 22; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=22 ; page title “Schröder's Functional Equation”; featured thinker Ernst Schröder.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Schröder, “Ueber iterirte Functionen,” Mathematische Annalen 3 (1870), 296–322, https://doi.org/10.1007/BF01443992 and https://eudml.org/doc/156489 ; Cowen and MacCluer, Composition Operators on Spaces of Analytic Functions (CRC Press, 1995); MacTutor biography.
+
+Intellectual lineage: Schröder introduced the functional equation while studying explicit iteration. The calendar links it to composition operators, the original proof of the Bieberbach conjecture, and dynamical systems without claiming those as sources of his example.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This file paraphrases the discussion and transcribes the exact example; no item-specific CC mark appears.

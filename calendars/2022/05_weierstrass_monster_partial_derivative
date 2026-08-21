@@ -1,0 +1,34 @@
+Title
+Derivative of a split Weierstrass-series partial sum
+
+Function
+W(x) = sum_(n=0)^infinity a^n cos(b^n*pi*x), with a = 1/2 and b = 3.
+
+Using cos(z) = (e^(iz)+e^(-iz))/2, split a finite complex partial sum into its positive- and negative-frequency exponential parts. The calendar portrays the derivative of the tenth split partial sum.
+
+Construction
+Build ten frequency scales b^n, weight them by a^n, express each cosine through exponentials, differentiate term by term, and phase-color the resulting entire exponential sum. The infinite real series is the classical continuous nowhere-differentiable example under appropriate parameter conditions.
+
+Non-polynomial status
+The infinite series is transcendental. The pictured finite exponential sum is also non-polynomial, despite being a finite approximation.
+
+Calendar
+- Month: May 2022
+- Featured mathematician: Grace Chisholm Young
+- Image: Calendar 2022, PDF page 11: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=11
+- Explanation: Calendar 2022, PDF page 12: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=12
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- G. H. Hardy, Weierstrass's Non-Differentiable Function: https://doi.org/10.2307/1989005
+- Grace Chisholm Young, On the Derivates of a Function: https://doi.org/10.1112/plms/s2-15.1.360
+- Karl Weierstrass's 1872 example is the underlying construction.
+
+Intellectual lineage
+The calendar links Weierstrass's example with later sharper analysis by Hardy and independent differentiability work by Grace Chisholm Young and William Henry Young.
+
+License note
+No calendar-wide reuse license was found. This file paraphrases the exposition and records the formula separately.

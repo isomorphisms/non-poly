@@ -1,0 +1,20 @@
+Title: Graphs and Functions — a Belyi map for a planar graph
+
+Function: Construct a rational function R such that
+    R^(-1)(0) = the graph’s vertices,
+    R^(-1)([0,1]) = the graph’s edges,
+and every critical value of R is 0 or 1. Each face contains one pole, including the exterior face whose pole is infinity. The calendar does not print coefficients for its pictured R, so that particular map cannot be reconstructed exactly from the page alone.
+
+Construction: Encode the planar embedding and its vertex valences, solve the corresponding dessin/Belyi ramification problem for a rational map, normalize three target values to 0, 1, and infinity, then plot R. The preimage of [0,1] should reproduce the graph, with equal angles at vertices and orthogonal pole-to-edge lines.
+
+Non-polynomial status: The pictured map is rational. For a tree the construction can specialize to a Shabat polynomial, but the featured graph has faces and poles.
+
+Calendar: March 2016; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=8 ; page title “Graphs and Functions (in collaboration with Donald Marshall)”; featured thinker Gennadii Belyi.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp, in collaboration with Donald Marshall, who suggested the Belyi function and enabled the numerical calculation.
+
+Sources cited by the calendar: The page names Belyi’s 1979 theorem but prints no bibliography. The originating paper is G. V. Belyi, “On Galois Extensions of a Maximal Cyclotomic Field,” [Math-Net record and English PDF](https://www.mathnet.ru/eng/im1682), [DOI](https://doi.org/10.1070/IM1980v014n02ABEH001096).
+
+Intellectual lineage: Belyi proved a conjecture of Alexander Grothendieck; the calendar explicitly places the result in Grothendieck’s dessins d’enfants program. Shabat polynomials and Chebyshev polynomials are identified as polynomial subfamilies.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

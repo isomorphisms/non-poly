@@ -1,0 +1,17 @@
+Title: The 0.1-values of the complex Gaussian
+
+Function: g(z) = exp(-z^2) - 0.1, plotted on |Re(z)| <= 5 and |Im(z)| <= 5. Its zeros are the solutions of exp(-z^2)=0.1.
+
+Construction: Square z, negate, exponentiate, and subtract 0.1. Solving -z^2 = log(0.1)+2*pi*i*k produces the infinite zero set; the portrait shows those within the square, visually arranged along two hyperbola-like branches.
+
+Non-polynomial status: Entire transcendental. Subtracting a constant from exp(-z^2) does not make it polynomial.
+
+Calendar: June 2012; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=14 ; page title “Zeros and a-Values”; featured thinker Carl Friedrich Gauss.
+
+Attribution: Elias Wegert and Gunter Semmler; English help by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: It refers to Complex Beauties January 2011 for Gauss and the Fundamental Theorem of Algebra and names Disquisitiones Arithmeticae. Gauss’s circa-1835 statement about complex arguments is quoted without a source location, so it is not traced further here.
+
+Intellectual lineage: Gauss is connected to the bell curve, error propagation, and complex analytic insight. The page names the Gauss-Markov theorem but does not identify Markov’s original work.
+
+License note: Copyright notice only; no calendar-wide reuse license. Paraphrase; no item-specific CC mark.

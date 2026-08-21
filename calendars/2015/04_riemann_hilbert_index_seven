@@ -1,0 +1,22 @@
+Title: Riemann–Hilbert Problems and the Index — index-seven solution
+
+Function: Seek an analytic f in the unit disk satisfying on the unit circle
+    Im(conjugate(psi) f) = c.
+For index zero, when psi = exp(i phi), the displayed solution is
+    w = exp(H phi + i phi),
+    f = w (H(c/|w|) + i(c/|w|)) + d w,  d real.
+The picture uses psi(t) = t^7, c = 0, and chooses seven zeros in the first quadrant.
+
+Construction: Compute the winding number of the nonvanishing boundary symbol psi. In the homogeneous index-seven case, use the 2n+1 real degrees of freedom to place seven zeros, construct the corresponding analytic solution, then render its phase in the disk. The general zero-index formula uses the previous month’s Hilbert operator.
+
+Non-polynomial status: This is a boundary-value construction of an analytic function through a Hilbert transform and exponential; it is not generally polynomial, although the chosen homogeneous solution may contain finite zero factors.
+
+Calendar: April 2015; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=10 ; page title “Riemann-Hilbert Problems and the Index”; featured thinker Fritz Noether.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Fritz Noether, “Über eine Klasse singulärer Integralgleichungen,” Mathematische Annalen 82 (1921), pp. 42–63, [EuDML scan and record](https://eudml.org/doc/158833), [DOI](https://doi.org/10.1007/BF01457974). The page also refers back to Hilbert’s 1904 paper and the March 2015 calendar entry.
+
+Intellectual lineage: Noether corrected a missing topological ingredient in Hilbert’s treatment: the winding number of the symbol controls algebraic solvability and the dimension of the solution space. The page identifies this as an origin of modern operator index theory.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

@@ -1,0 +1,17 @@
+Title: Fifth Ruscheweyh Derivative of tan z
+
+Function: If f(z)=sum a_kz^k and g(z)=sum b_kz^k, then (f*g)(z)=sum a_kb_kz^k. For α>-1, D^αf=[z/(1-z)^(α+1)]*f. For integer n, D^n f(z)=z/n! d^n/dz^n[z^(n-1)f(z)]. The cover is D^5(tan z)=z/120 d^5/dz^5[z^4 tan z].
+
+Construction: Symbolically or automatically differentiate z^4 tan z five times, multiply by z/120, simplify if desired, and phase-color in |Re z|<7, |Im z|<7 while preserving poles.
+
+Non-polynomial status: D^5(tan z) is meromorphic and transcendental, not polynomial.
+
+Calendar: August 2021; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=18 ; page title “Ruscheweyh Derivatives”; featured thinker Stephan Ruscheweyh.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Ruscheweyh and T. Sheil-Small, “Hadamard products of Schlicht functions and the Pólya-Schoenberg conjecture,” Commentarii Mathematici Helvetici 48 (1973), 119–135, https://doi.org/10.1007/BF02566116 ; Roger Barnard, Walter Bergweiler, and Ilpo Laine, “Stephan Ruscheweyh 1944–2019,” https://doi.org/10.1007/s40315-019-00292-x .
+
+Intellectual lineage: The named operator grows from Hadamard's coefficientwise product and the Pólya-Schoenberg conjecture, proved by Ruscheweyh and Sheil-Small. Those are the explicit mathematical lines on the page.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This file paraphrases the explanation and transcribes the operator definitions; no item-specific CC mark appears.

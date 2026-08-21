@@ -1,0 +1,17 @@
+Title: Cyclotomic polynomial z^17 - 1
+
+Function: f(z) = z^17 - 1, shown on -1 <= Re(z) <= 1 and -1 <= Im(z) <= 1.
+
+Construction: Raise each complex input to the seventeenth power and subtract 1. Its seventeen simple zeros are exp(2*pi*i*k/17), k = 0,...,16. They lie at the vertices of a regular 17-gon; phase coloring makes every color meet once at every zero.
+
+Non-polynomial status: This entry is polynomial, degree 17. It is retained because the calendar uses it as the baseline for the analytic and meromorphic functions in later months.
+
+Calendar: January 2011; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=4 ; page title “Polynomials and analytic functions”; featured thinker Carl Friedrich Gauss.
+
+Attribution: Calendar and artwork credited on page 2 to Elias Wegert and Gunter Semmler, TU Bergakademie Freiberg.
+
+Sources cited by the calendar: Page 2 cites Wegert and Semmler, “Phase Plots of Complex Functions: A Journey in Illustration,” https://arxiv.org/abs/1007.2295, and Wegert, “Phase Diagrams of Meromorphic Functions,” https://doi.org/10.1007/BF03321784. The month names Gauss’s 1801 Disquisitiones Arithmeticae and his 1799 doctoral proof of the Fundamental Theorem of Algebra, but supplies no edition or paper citation.
+
+Intellectual lineage: The month explicitly connects the regular 17-gon construction and the Fundamental Theorem of Algebra to Gauss. No citation chain from Gauss’s original works is printed, so none is inferred here.
+
+License note: The PDF carries a copyright notice for Wegert and Semmler but no calendar-wide reuse license. This explanation is a new paraphrase. No item-specific Creative Commons mark appears on these pages.

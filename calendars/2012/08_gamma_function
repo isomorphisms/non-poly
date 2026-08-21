@@ -1,0 +1,17 @@
+Title: Euler gamma function
+
+Function: Gamma(z) is the meromorphic continuation of Gamma(z)=integral_0^infinity t^(z-1)*exp(-t) dt for Re(z)>0, satisfying Gamma(z+1)=z*Gamma(z) and Gamma(n+1)=n!. The picture covers -7 <= Re(z),Im(z) <= 7.
+
+Construction: In the right half-plane use numerical quadrature of the integral; elsewhere apply the recurrence or a standard Lanczos/Spouge implementation while retaining simple poles at 0,-1,-2,... .
+
+Non-polynomial status: Meromorphic transcendental, with infinitely many poles and factorial growth.
+
+Calendar: August 2012; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=18 ; page title “Euler’s Gamma Function”; featured thinker Leonhard Euler.
+
+Attribution: Elias Wegert and Gunter Semmler; English help by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The explanation names a 1729 letter from Euler to Christian Goldbach proposing the infinite-product interpolation of n!, and later Euler’s integral representation. It credits Adrien-Marie Legendre with the Gamma notation and Gauss with the first study of the complex function, but gives no editions or archival identifiers.
+
+Intellectual lineage: Daniel Bernoulli and Goldbach pose the interpolation problem; Euler supplies product and integral constructions; Legendre shifts the notation to Gamma(n)=(n-1)!; Gauss studies the complex extension.
+
+License note: Copyright notice only; no calendar-wide license. Paraphrase, with no item-specific CC mark.

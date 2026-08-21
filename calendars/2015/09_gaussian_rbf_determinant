@@ -1,0 +1,21 @@
+Title: Radial Basis Functions — Gaussian RBF-GA determinant
+
+Function: At data site (x_k,y_k), use the Gaussian radial basis function
+    phi_k(x,y; epsilon) = exp(-epsilon^2 ((x-x_k)^2 + (y-y_k)^2)).
+For 21 distinct nodes form the 21 by 21 interpolation matrix A(epsilon) with
+    A_jk(epsilon) = phi_k(x_j,y_j;epsilon).
+The plotted complex function is det(A(epsilon)) after stable RBF-GA reformulation, in the first quadrant of the complex epsilon-plane.
+
+Construction: Place one Gaussian at every node. Solve A(epsilon)c=data to obtain the interpolant sum_k c_k phi_k. To make the determinant meaningful near the removable singularity epsilon=0, evaluate the equivalent well-conditioned RBF-GA basis rather than the naively flat Gaussian matrix, then color det(A) by phase.
+
+Non-polynomial status: Matrix entries are exponentials in epsilon^2 and the determinant is an entire/transcendental combination of them, although a finite determinant expansion is used.
+
+Calendar: September 2015; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=20 ; page title “Radial Basis Functions (Bengt Fornberg)”; featured thinker Isaac Jacob Schoenberg.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest contribution by Bengt Fornberg.
+
+Sources cited by the calendar: No formal bibliography is printed on the month page. The algorithmic background is documented by Bengt Fornberg, Elisabeth Larsson, and Natasha Flyer, “Stable Computations with Gaussian Radial Basis Functions,” SIAM Journal on Scientific Computing 33 (2011), pp. 869–892, [DOI](https://doi.org/10.1137/09076756X). The page names Schoenberg’s 1930s work on completely monotone functions and his 1946 work on cubic splines.
+
+Intellectual lineage: Fornberg’s account makes Schoenberg’s positive-definiteness theorem the guarantee that the Gaussian interpolation matrix is nonsingular at distinct real nodes; modern stable algorithms remove the apparent flat-basis numerical breakdown.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

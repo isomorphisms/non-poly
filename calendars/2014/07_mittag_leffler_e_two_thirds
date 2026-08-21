@@ -1,0 +1,17 @@
+Title: Mittag-Leffler function E_{2/3}
+
+Function: E_alpha(z)=sum_{k=0}^infinity z^k/Gamma(alpha*k+1). The monthly portrait uses alpha=2/3.
+
+Construction: For each k, divide z^k by Gamma(2k/3+1) and accumulate until the terms are below the desired error tolerance. The gamma denominator grows rapidly, so the series converges for every complex z; the calendar plots -18<Re(z)<12 and -15<Im(z)<15.
+
+Non-polynomial status: Entire transcendental. Infinitely many coefficients are nonzero, so E_{2/3} is not a polynomial.
+
+Calendar: July 2014; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=16 ; page title "Mittag-Leffler Functions"; featured thinker Magnus Gosta Mittag-Leffler.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The page refers to the August 2012 Complex Beauties entry for Euler's gamma function but gives no original Mittag-Leffler paper. It states the defining series directly. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Euler supplies Gamma; the biography explicitly names Charles Hermite and Karl Weierstrass as Mittag-Leffler's lecturers, and Georg Cantor, Henri Poincare, and Sofia Kovalevskaya in connection with Acta Mathematica. No particular one of their works is claimed as the source of the displayed series.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

@@ -1,0 +1,17 @@
+Title: Sixtieth Taylor section of the exponential and the Szegő curve
+
+Function: P_60(z) = sum_{k=0}^{60} z^k/k!. The comparison function is exp(z) = sum_{k=0}^infinity z^k/k!; the limiting scaled-zero curve is |z*exp(1-z)|=1 with Re(z)<=1.
+
+Construction: Sum the first sixty-one exponential-series terms. The calendar text prints P_n(z/n), while the standard Szego zero-scaling is P_n(n*z); the printed scaling therefore appears reversed. Its pictures are scaled in proportion to n. This entry preserves that discrepancy instead of silently replacing the displayed text.
+
+Non-polynomial status: The plotted P_60 is polynomial. Its target exp(z) is entire transcendental; the entry is about how polynomial sections approximate that non-polynomial function nonuniformly.
+
+Calendar: April 2012; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=10 ; page title “The Exponential Function and the Szegő Curve”; featured thinker Gábor Szegő.
+
+Attribution: Elias Wegert and Gunter Semmler; English help by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The month attributes the scaled-zero theorem to Szegő in 1924 but does not give the paper title. It names Szegő’s Orthogonal Polynomials and the Pólya-Szegő Problems and Theorems in Analysis. General references: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: George Pólya is explicitly named as Szegő’s coauthor; John von Neumann as his pupil. No unverified original-paper link is supplied.
+
+License note: Copyright notice only; no calendar-wide license. Paraphrase; no item-specific CC mark.

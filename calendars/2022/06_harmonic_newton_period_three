@@ -1,0 +1,38 @@
+Title
+Period-three points of a harmonic Newton map
+
+Function
+f(z) = z - conjugate(z^2/(z^3-0.6^3)).
+
+For a harmonic map f, define
+N(z) = z - (conjugate(partial_z f(z))*f(z) - partial_conjugate_z f(z)*conjugate(f(z))) / J(z),
+where J(z) = |partial_z f(z)|^2 - |partial_conjugate_z f(z)|^2.
+
+The calendar portrays N composed three times, minus z.
+
+Construction
+Compute the two Wirtinger derivatives of f, form the real Jacobian determinant J, apply the harmonic Newton update, compose the update three times, then subtract the starting point. Zeros include points whose Newton orbit has period dividing three.
+
+Non-polynomial status
+Non-polynomial: f is rational-antiholomorphic and N is a rational expression involving conjugation.
+
+Calendar
+- Month: June 2022
+- Featured mathematician: Leonid Kantorovich
+- Image: Calendar 2022, PDF page 13: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=13
+- Explanation: Calendar 2022, PDF page 14: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=14
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Monthly contribution: Olivier Sète and Jan Zur.
+
+Sources cited by the calendar
+- Leonid Kantorovich's 1948 analysis of Newton's method is cited as the first semi-local convergence result.
+- The calendar relates the construction to harmonic Newton iteration and gravitational-lensing maps.
+- Modern historical survey of Kantorovich's result: https://doi.org/10.1007/S10958-006-0066-1
+
+Intellectual lineage
+Newton's root iteration is extended from analytic functions to harmonic maps through the real two-dimensional Jacobian; Kantorovich supplied foundational convergence theory.
+
+License note
+No calendar-wide reuse license was found. This is an independent paraphrase; the conjugation in the displayed formula was checked against the rendered PDF.

@@ -1,0 +1,33 @@
+Title
+Kapteyn-Bessel solution series for Kepler's equation
+
+Function
+E = M + sum_(n=1)^infinity (2 J_n(n epsilon)/n) sin(nM).
+
+The calendar renders the first 50 terms after omitting the constant M, with M = 0.1, as a function of complex epsilon.
+
+Construction
+For each n, evaluate the first-kind Bessel function J_n at n*epsilon, multiply by 2 sin(nM)/n, and sum. The resulting Kapteyn series solves M = E-epsilon*sin(E) for the eccentric anomaly E in its convergence region.
+
+Non-polynomial status
+Non-polynomial: even a finite pictured sum is built from transcendental Bessel functions; the underlying construction is an infinite series.
+
+Calendar
+- Month: May 2023
+- Featured mathematician: Willem Kapteyn
+- Image: Calendar 2023, PDF page 11: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=11
+- Explanation: Calendar 2023, PDF page 12: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=12
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Folkmar Bornemann suggested this month.
+
+Sources cited by the calendar
+- Willem Kapteyn, Recherches sur les fonctions de Fourier-Bessel: https://doi.org/10.24033/asens.385
+- Folkmar Bornemann, A Jentzsch-Theorem for Kapteyn, Neumann, and General Dirichlet Series: https://arxiv.org/abs/2107.07207
+
+Intellectual lineage
+Johannes Kepler supplied the orbital equation; Friedrich Bessel derived its Fourier-Bessel inversion; Kapteyn systematized series whose order and argument grow together.
+
+License note
+No calendar-wide reuse license was found. The explanation is independently paraphrased.

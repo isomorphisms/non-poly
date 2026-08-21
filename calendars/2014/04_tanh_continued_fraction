@@ -1,0 +1,17 @@
+Title: Tenth continued-fraction approximant to tanh
+
+Function: tanh(z)=(exp(z)-exp(-z))/(exp(z)+exp(-z)) = z/(1+z^2/(3+z^2/(5+z^2/(7+...)))). The plotted C_10 is the finite convergent obtained from the first ten odd denominators: set D_10(z)=19 and D_k(z)=(2k-1)+z^2/D_{k+1}(z) for k=9,...,2, then C_10(z)=z/(1+z^2/D_2(z)).
+
+Construction: Evaluate the continued fraction from its deepest denominator upward. The page compares C_10 with tanh on -8<Re(z)<8 and -1<Im(z)<15; increasing the truncation depth adds the next odd denominator.
+
+Non-polynomial status: C_10 is rational, hence non-polynomial because its denominator is nonconstant. The limiting target tanh is meromorphic transcendental.
+
+Calendar: April 2014; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=10 ; page title "Gauss's Continued Fractions"; featured thinker Carl Friedrich Gauss.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The page points back to Complex Beauties March 2013 and July 2013 for continued fractions and says Johann Heinrich Lambert already knew the tanh fraction in 1768, but gives no title for Lambert's work. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Gauss supplies the general quotient recurrence presented on the page; Lambert is explicitly credited with the particular tanh fraction. Wilhelm Weber is named as Gauss's collaborator in magnetism, not as a source for the continued fraction.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

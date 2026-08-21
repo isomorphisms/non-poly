@@ -1,0 +1,23 @@
+Title: Hypergeometric Functions — Tricomi U(2,11,z)
+
+Function: With (a)_n the rising factorial,
+    pFq(a_1,...,a_p; b_1,...,b_q; z)
+      = sum from n=0 to infinity of ((a_1)_n···(a_p)_n/((b_1)_n···(b_q)_n n!)) z^n.
+Let M(a,b,z)=1F1(a;b;z). For nonintegral b the displayed connection formula is
+    U(a,b,z) = pi/sin(pi b) [ M(a,b,z)/(Gamma(1+a-b)Gamma(b))
+                 - z^(1-b) M(1+a-b,2-b,z)/(Gamma(a)Gamma(2-b)) ].
+The picture is U(2,11,z), understood by continuation/limit at integral b.
+
+Construction: Evaluate U with a confluent-hypergeometric routine or take the analytic limit of the connection formula as b tends to 11, with a fixed branch for z^(1-b). The calendar records a pole of order twelve at the origin.
+
+Non-polynomial status: U is a confluent hypergeometric special function; for these parameters it is meromorphic, not polynomial.
+
+Calendar: May 2016; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=12 ; page title “Hypergeometric Functions”; featured thinker Francesco Giacomo Tricomi.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: No formal bibliography is printed. It credits John Wallis with the term hypergeometric, Gauss with 2F1, Kummer with the first confluent solution in 1837, and Tricomi with U in 1947. It also names Harry Bateman’s Manuscript Project, completed under Arthur Erdélyi.
+
+Intellectual lineage: Tricomi’s U is the second standard solution of Kummer’s confluent equation, itself obtained when two regular singularities of Gauss’s hypergeometric equation coalesce.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

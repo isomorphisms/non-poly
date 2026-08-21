@@ -1,0 +1,32 @@
+Title
+Twentieth quadratic iterate relative to its attracting fixed point
+
+Function
+f(z) = z^2 + 3/16,
+F(z) = f^20(z) - 1/4,
+where f^20 denotes twenty-fold composition.
+
+Construction
+Start at z, apply the quadratic map twenty times, and subtract its attracting fixed point 1/4. Phase-coloring F displays the many preimages and basin structure around that fixed point.
+
+Non-polynomial status
+Polynomial-only. F has degree 2^20. It is cataloged because it is an explicit calendar function, but it is not a non-polynomial example.
+
+Calendar
+- Month: November 2023
+- Featured mathematician: Pekka Myrberg
+- Image: Calendar 2023, PDF page 23: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=23
+- Explanation: Calendar 2023, PDF page 24: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=24
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Walter Bergweiler suggested this month.
+
+Sources cited by the calendar
+- Pekka Myrberg's papers from the 1950s and 1960s on iteration of quadratic polynomials are cited as the direct source family; the page does not identify a single paper title. A collection of scans and bibliographic pointers is available at https://inaesp.org/Legacy/myrberg_and_legacy.html.
+
+Intellectual lineage
+The calendar places Myrberg after the foundational rational-iteration work of Gaston Julia and Pierre Fatou and before the modern period-doubling description.
+
+License note
+No calendar-wide reuse license was found. The text is paraphrased.

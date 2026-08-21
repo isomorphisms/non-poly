@@ -1,0 +1,17 @@
+Title: Rational function with twenty nearby zero-pole pairs
+
+Function: The calendar specifies a rational function with twenty pairs of zeros and poles placed along the pictured curve. In general it has the form f(z) = C * product_{j=1}^{20} (z-a_j)/(z-b_j). The PDF does not print C or the forty coordinates a_j,b_j, so the exact artwork cannot be reconstructed numerically from the explanation alone.
+
+Construction: Choose twenty zero locations a_j and nearby pole locations b_j along a curve, then multiply the corresponding linear factors. A nearby zero and pole nearly cancel away from their small neighborhood, which confines each pair’s visible phase disturbance to the curve.
+
+Non-polynomial status: Rational and meromorphic, not polynomial; the denominator supplies twenty poles unless cancellations occur.
+
+Calendar: February 2011; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=6 ; page title “Rational and meromorphic functions”; featured thinker Magnus Gösta Mittag-Leffler.
+
+Attribution: Calendar and artwork credited to Elias Wegert and Gunter Semmler.
+
+Sources cited by the calendar: The month invokes the Mittag-Leffler theorem but gives no original-paper citation. The calendar-wide phase-plot sources are https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: The explanation names Charles Hermite and Karl Weierstrass as teachers whose lectures Mittag-Leffler attended, and Acta Mathematica as the journal he founded. It does not identify a particular source used for the pictured rational function.
+
+License note: Copyright is asserted on page 2, with no calendar-wide reuse license. This text paraphrases the explanation; no item-specific CC mark appears.

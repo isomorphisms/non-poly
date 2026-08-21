@@ -1,0 +1,33 @@
+Title
+Jentzsch power series and its twentieth partial sum
+
+Function
+f(z) = sum_(k=1)^infinity k^2 z^(k(k-1)/2).
+
+The portrait is the partial sum through k = 20.
+
+Construction
+For each positive integer k, use coefficient k^2 and the triangular-number exponent k(k-1)/2. Add the first twenty terms for the pictured function. To study the limiting series, continue indefinitely inside its disk of convergence.
+
+Non-polynomial status
+The infinite power series is non-polynomial. Its twentieth partial sum, which is what the calendar renders, is a polynomial.
+
+Calendar
+- Month: March 2022
+- Featured mathematician: Robert Jentzsch
+- Image: Calendar 2022, PDF page 7: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=7
+- Explanation: Calendar 2022, PDF page 8: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=8
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- Robert Jentzsch, Untersuchungen zur Theorie der Folgen analytischer Funktionen, doctoral thesis, Berlin, 1914.
+- Peter Duren, Anne-Katrin Herbig, and Dmitry Khavinson, Robert Jentzsch, mathematician and poet: https://doi.org/10.1007/BF02985374
+
+Intellectual lineage
+Jentzsch's theorem concerns zeros of partial sums near the boundary of a power series' disk of convergence; the calendar also places Jentzsch in the analytic-function tradition of Edmund Landau.
+
+License note
+No calendar-wide reuse license was found. This is a paraphrase, not a transcription of the calendar paragraph.

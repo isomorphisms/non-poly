@@ -1,0 +1,21 @@
+Title: The Polygamma Function — psi_6
+
+Function: Let psi_0(z) = Gamma'(z)/Gamma(z). For integer n >= 1,
+    psi_n(z) = d^n/dz^n psi_0(z)
+             = (-1)^(n+1) n! sum from m=0 to infinity of 1/(m+z)^(n+1).
+The calendar plots n=6:
+    psi_6(z) = -720 sum from m=0 to infinity of 1/(m+z)^7.
+
+Construction: Away from nonpositive integers, sum the tail with an error bound or use a Hurwitz-zeta implementation via psi_n(z)=(-1)^(n+1)n! zeta(n+1,z). Mark poles of order seven at 0,-1,-2,... and color by phase.
+
+Non-polynomial status: Meromorphic transcendental, with infinitely many poles.
+
+Calendar: June 2016; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=14 ; page title “The Polygamma Function (by Jörn Steuding)”; featured thinker Adolf Hurwitz.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest article by Jörn Steuding.
+
+Sources cited by the calendar: Complex Beauties, August 2012 (gamma), September 2014 (digamma), and November 2011 (Riemann zeta). The page gives the equivalent generalized-hypergeometric representation and identifies the series as the Hurwitz zeta function.
+
+Intellectual lineage: Euler’s gamma function leads by logarithmic differentiation to digamma and then polygamma; Hurwitz’s parameterized zeta series generalizes Riemann’s zeta. The page places Hurwitz’s early work in Felix Klein’s school and Dirichlet’s arithmetic-progression tradition.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

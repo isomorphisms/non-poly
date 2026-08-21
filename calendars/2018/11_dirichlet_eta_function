@@ -1,0 +1,22 @@
+Title: Dirichlet Eta Function — zeta zeros plus an arithmetic vertical line
+
+Function: For Re(s)>0,
+    eta(s)=sum_(n=1 to infinity) (-1)^(n-1)/n^s
+          =(1-2^(1-s)) zeta(s).
+Besides zeros inherited from zeta, the elementary factor vanishes at
+    s_n=1+2n pi i/log 2,    n in Z, n != 0.
+The cover displays the analytic continuation and its zeros.
+
+Construction: Evaluate eta using an accelerated alternating series or through the zeta relation with cancellation handled near s=1, then phase-plot it. Mark zeros where all hues meet: the trivial zeta zeros on the negative real axis, nontrivial zeta zeros in the critical strip, and the extra arithmetic progression on Re(s)=1.
+
+Non-polynomial status: Eta extends to an entire transcendental function and has infinitely many zeros; it is not a polynomial.
+
+Calendar: November 2018; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=24 ; page title “The Dirichlet η Function”; featured thinker Peter Gustav Lejeune Dirichlet.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Pamela Gorkin and Joshua Smith, “Dirichlet: His Life, His Principle, and His Problem,” Mathematics Magazine 78 (2005), 283–296, [DOI](https://doi.org/10.1080/0025570X.2005.11953357). The page also points to Complex Beauties, November 2011, for the zeta function.
+
+Intellectual lineage: The calendar explicitly invokes Bernhard Riemann’s work on zeta zeros and the independent 1896 zero-free-line proofs of Jacques Hadamard and Charles-Jean de la Vallée-Poussin. Dirichlet’s students named on the page include Ferdinand Eisenstein, Leopold Kronecker, Riemann, and Richard Dedekind.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

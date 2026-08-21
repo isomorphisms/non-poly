@@ -1,0 +1,24 @@
+Title: Riccati Differential Equation — a Bessel-function solution
+
+Function: A Riccati equation has the form
+    y' = f(x)y^2 + g(x)y + h(x).
+For y'=y^2+x^2, the calendar gives
+    y(x) = x [C J_(-3/4)(x^2/2) + J_(3/4)(x^2/2)]
+             / [J_(-1/4)(x^2/2) - C J_(1/4)(x^2/2)].
+For y(0)=1,
+    C = Gamma(1/4) / [2 Gamma(3/4)].
+The cover is the analytic continuation of this solution.
+
+Construction: Evaluate the four Bessel J functions at x^2/2, combine them with the stated constant, divide, and phase-plot the resulting meromorphic function. Verify numerically that it satisfies y'=y^2+x^2 away from its poles and tends to 1 at zero.
+
+Non-polynomial status: The solution is a meromorphic quotient of Bessel functions and has poles; it is not a polynomial. The differential equation’s x^2 term is merely a polynomial coefficient.
+
+Calendar: October 2017; image PDF page 21; explanation PDF page 22; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=22 ; page title “Riccati Differential Equation”; featured thinker Jacopo Riccati.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: The page points to Complex Beauties, October and November 2012, for Bessel and Gamma functions, but prints no formal bibliography and gives no title for an original Riccati paper. An original-paper identification could not be verified from the calendar page, so none is asserted.
+
+Intellectual lineage: The calendar traces the equation through Johann Bernoulli, Jakob Bernoulli, Jacopo Riccati, Nikolaus II Bernoulli, Giuseppe Suzzi, Daniel Bernoulli, Leonhard Euler, and Joseph Liouville, and notes its entry in Diderot and d’Alembert’s Encyclopédie.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

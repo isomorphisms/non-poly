@@ -1,0 +1,35 @@
+Title
+Adams-Moulton generating quotient minus the logarithm
+
+Function
+rho(z) = z^4-z^3,
+sigma(z) = (251z^4+646z^3-264z^2+106z-19)/720,
+F(z) = rho(z)/sigma(z) - Log(z).
+
+Construction
+The coefficients come from the implicit four-step Adams-Moulton rule
+y_(n+4) = y_(n+3) + h(251f_(n+4)+646f_(n+3)-264f_(n+2)+106f_(n+1)-19f_n)/720.
+Encode the left and right coefficient lists as rho and sigma, divide them, then compare the quotient with the principal logarithm.
+
+Non-polynomial status
+Non-polynomial because it is a rational function minus a logarithm.
+
+Calendar
+- Month: August 2022
+- Featured mathematician: Germund Dahlquist
+- Image: Calendar 2022, PDF page 17: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=17
+- Explanation: Calendar 2022, PDF page 18: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=18
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Folkmar Bornemann suggested this month.
+
+Sources cited by the calendar
+- Germund Dahlquist, Convergence and stability in the numerical integration of ordinary differential equations: https://doi.org/10.7146/math.scand.a-10454
+- John Couch Adams and Forest Ray Moulton are credited for the multistep family.
+
+Intellectual lineage
+Dahlquist put linear multistep methods into a general convergence-and-stability framework; the displayed method belongs to the Adams-Moulton line of formulas.
+
+License note
+No calendar-wide reuse license was found. The construction is paraphrased.

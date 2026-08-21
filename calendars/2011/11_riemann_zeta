@@ -1,0 +1,17 @@
+Title: Riemann zeta function
+
+Function: For Re(s) > 1, zeta(s) = sum_{n=1}^infinity n^(-s) = product_{p prime} (1-p^(-s))^(-1), then analytically continued to the complex plane except for a simple pole at s=1. The picture covers -40 <= Re(s) <= 10 and -2 <= Im(s) <= 48.
+
+Construction: Evaluate the Dirichlet series or Euler product only in their convergence half-plane; elsewhere use a continuation formula or a trusted special-function implementation. Preserve the pole at 1 and the trivial zeros at negative even integers.
+
+Non-polynomial status: Meromorphic transcendental, with one pole and infinitely many zeros.
+
+Calendar: November 2011; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=24 ; page title “The Riemann Zeta function”; featured thinker Georg Friedrich Bernhard Riemann.
+
+Attribution: Elias Wegert and Gunter Semmler.
+
+Sources cited by the calendar: The month explicitly names Riemann’s 1859 “On the Number of Primes Less Than a Given Magnitude,” https://doi.org/10.1007/BF01449201, and Euler’s 1737 prime-product discovery, though it does not identify Euler’s paper. General phase-plot sources: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Euler supplies the series/product connection; Riemann extends the function to complex arguments and formulates the hypothesis. The calendar also names the Clay Mathematics Institute’s Millennium Prize, not as a source for the function.
+
+License note: Copyright notice only; no calendar-wide reuse license. The description is paraphrased and no item-specific CC mark appears.

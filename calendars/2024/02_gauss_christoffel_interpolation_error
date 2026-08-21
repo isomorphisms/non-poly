@@ -1,0 +1,34 @@
+Title
+Gauss-Christoffel interpolation error for exp(-z cubed)
+
+Function
+f(z) = exp(-z^3).
+
+Let x_1,...,x_6 be the roots of the first-kind Chebyshev polynomial T_6 on [-1,1], and let p be the unique polynomial of degree at most 5 satisfying p(x_j) = f(x_j). The pictured function is
+F(z) = exp(-z^3)-p(z).
+
+Construction
+Use the Gauss-Christoffel nodes for the weight d omega(x) = dx/sqrt(1-x^2), interpolate f at those six nodes, and subtract the interpolant over the complex plane. The six real nodes become zeros of the error.
+
+Non-polynomial status
+Entire transcendental minus a polynomial, therefore non-polynomial.
+
+Calendar
+- Month: February 2024
+- Featured mathematician: Elwin Bruno Christoffel
+- Image: Calendar 2024, PDF page 5: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=5
+- Explanation: Calendar 2024, PDF page 6: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=6
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Monthly contribution: Jan Zur.
+
+Sources cited by the calendar
+- Carl Friedrich Gauss, Methodus nova integralium valores per approximationem inveniendi (1814).
+- Walter Gautschi, Construction of Gauss-Christoffel quadrature formulas: https://doi.org/10.1090/S0025-5718-1968-0228171-0
+
+Intellectual lineage
+Gauss maximized quadrature exactness; Carl Jacobi connected the nodes with orthogonal polynomials; Christoffel extended the theory to weighted integrals. The Chebyshev choice also avoids the interpolation pathology associated with Carl Runge.
+
+License note
+No calendar-wide reuse license was found. The explanation here is independently paraphrased.

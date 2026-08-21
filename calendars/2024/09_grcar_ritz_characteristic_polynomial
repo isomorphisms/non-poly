@@ -1,0 +1,35 @@
+Title
+Characteristic polynomial of a projected Grcar matrix
+
+Function
+p(z) = det(z I_50-U_50^* A U_50),
+where A is the 500-by-500 Grcar matrix and the columns of U_50 are an orthonormal basis of a 50-dimensional projection subspace.
+
+Construction
+Build A with ones on the main and first three superdiagonals, minus ones on the first subdiagonal, and zeros elsewhere. Generate a 50-dimensional Krylov-type subspace, orthonormalize its basis, project A to U_50^*AU_50, and form the projected matrix's characteristic polynomial. Its zeros are Ritz values.
+
+Non-polynomial status
+Polynomial-only, of degree 50.
+
+Reproduction gap
+The calendar specifies the matrix and dimension but not the starting vector or exact subspace-generation choices that determine U_50.
+
+Calendar
+- Month: September 2024
+- Featured mathematician: Walter Ritz
+- Image: Calendar 2024, PDF page 19: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=19
+- Explanation: Calendar 2024, PDF page 20: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=20
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Monthly contribution: Jörg Liesen.
+
+Sources cited by the calendar
+- Walter Ritz, Über eine neue Methode zur Lösung gewisser Variationsprobleme der mathematischen Physik: https://doi.org/10.1515/crll.1909.135.1
+- Alexei Krylov and Boris Galerkin are credited for the subspace and projection ideas.
+
+Intellectual lineage
+The method combines Lord Rayleigh's quotients, Ritz's variational approximations, Galerkin projection, and Krylov subspaces. The calendar also notes Ritz's sole coauthored paper, with Albert Einstein.
+
+License note
+No calendar-wide reuse license was found. This is a paraphrase.

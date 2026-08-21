@@ -1,0 +1,20 @@
+Title: Cauchy–Kovalevskaya — analytic evolution into complex values
+
+Function: The cover displays the numerical solution at t=1 of
+    partial u/partial t = u - Delta u + (1+i u)|u|^2,
+    u(0,x,y) = cos(pi x/50) - i cos(pi x/150),
+on |x|<150 and |y|<150. The formula is reproduced as printed; notably, both cosine terms use x.
+
+Construction: Discretize the two-dimensional spatial domain, impose the stated initial values, advance the nonlinear PDE to t=1 with a stable spectral or finite-difference method, and phase-plot the complex field u(1,x,y). Boundary conditions and numerical tolerances are not printed, so exact pixel-for-pixel reconstruction is not possible.
+
+Non-polynomial status: The featured object is a numerically evolved complex field, not a polynomial in z. Its initial data already contain cosine, and the PDE contains conjugation implicitly through |u|^2.
+
+Calendar: August 2017; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=18 ; page title “The Cauchy-Kovalevskaya Theorem”; featured thinker Sofya Kovalevskaya.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Sofya Kovalevskaya, “Zur Theorie der partiellen Differentialgleichung,” Journal für die reine und angewandte Mathematik 80 (1875), 1–32, [EuDML record](https://eudml.org/doc/148281). The page also cites MacTutor and Encyclopedia.com biographies.
+
+Intellectual lineage: Kovalevskaya’s theorem refines Augustin-Louis Cauchy’s majorant method; the calendar also names Gaston Darboux’s 1875 independent formulation and Henri Poincaré’s assessment of the theorem. Karl Weierstrass supervised Kovalevskaya’s work.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

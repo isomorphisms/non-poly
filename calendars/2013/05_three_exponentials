@@ -1,0 +1,17 @@
+Title: Sum of three directed exponential functions
+
+Function: f(z)=c1*exp(d1*z)+c2*exp(d2*z)+c3*exp(d3*z). The PDF does not print numerical values for c1,c2,c3,d1,d2,d3, so the exact calendar image is not reproducible from its explanation alone.
+
+Construction: Choose three complex directions d_j and complex weights c_j, evaluate the three exponentials, and add them. Each d_j rotates and rescales the strip pattern and its complex period. Far from the origin, one summand tends to dominate within sectors; zeros collect near sector boundaries where dominant terms balance.
+
+Non-polynomial status: Entire transcendental unless degenerate choices make all d_j zero.
+
+Calendar: May 2013; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=12 ; page title “Periodic Functions and Fourier Series”; featured thinker Jean-Baptiste-Joseph Fourier.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: It cites Complex Beauties April 2011 for Euler’s formula and names Fourier’s 1822 Théorie analytique de la chaleur. No constants for the featured exponential sum or original source for that example are supplied. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Euler’s exponential identity makes the complex Fourier form possible; Fourier develops trigonometric-series analysis and heat conduction; Lagrange appears as Fourier’s predecessor at the École Polytechnique.
+
+License note: Copyright notice only; no calendar-wide reuse license. Paraphrased here; no item-specific CC mark.

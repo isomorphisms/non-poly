@@ -1,0 +1,17 @@
+Title: Magnetic Vortices: Solitons and Merons
+
+Function: m_x+i m_y = 2w(z,z̄)/(1+w(z,z̄) overline{w(z,z̄)}), and m_z = [1-w(z,z̄) overline{w(z,z̄)}]/[1+w(z,z̄) overline{w(z,z̄)}]. The Euler-Lagrange equation displayed is ∂_z(∂_{z̄}w) = [2 overline{w}/(1+w overline{w})](∂_z w)(∂_{z̄}w). Solitons use w=f(z); merons use w=f(z)/|f(z)|.
+
+Construction: Choose the meromorphic f encoding a vortex lattice, form either the analytic soliton field or the modulus-normalized meron field, then stereographically convert w into the three magnetization components above. The calendar does not give the cover's doubly periodic f, lattice, or numerical parameters, so the exact cover cannot be reconstructed from this page alone.
+
+Non-polynomial status: Meromorphic f and the rational stereographic conversion are generally non-polynomial; the meron also depends on |f| and is not holomorphic.
+
+Calendar: April 2019; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=10 ; page title “Magnetic Vortices”; featured thinkers Andrei B. Bogatyrëv and Konstantin L. Metlov.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; this month's guest authors are Andrei B. Bogatyrëv and Konstantin L. Metlov.
+
+Sources cited by the calendar: Bogatyrëv and Metlov, “Magnetic vortices and the Riemann theta function,” https://arxiv.org/abs/1711.07317 .
+
+Intellectual lineage: The calendar and paper connect vortex ideas to Democritus and Aristotle, Maxwell and Kelvin, Tony Skyrme, Gordon Woo, Belavin and Polyakov, and David Gross. These names are recorded because they are explicit in the cited account, not inferred.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. The guest explanation is paraphrased and only the defining equations are transcribed; no item-specific CC mark appears.

@@ -1,0 +1,19 @@
+Title: Eisenstein Series — weight ten
+
+Function: For an even integer k > 2 and Im(tau) > 0,
+    G_k(tau) = sum over (c,d) in Z^2 except (0,0) of 1/(c tau + d)^k.
+The picture uses k = 10 and transplants the upper half-plane to the unit disk with q = exp(2 pi i tau).
+
+Construction: Truncate the absolutely convergent lattice sum symmetrically in c and d, or use a q-series implementation, evaluate G_10 on the upper half-plane, then compose with the inverse of q = exp(2 pi i tau) to plot in the disk. The modular relation is G_k((a tau+b)/(c tau+d)) = (c tau+d)^k G_k(tau) for matrices in SL_2(Z).
+
+Non-polynomial status: G_10 is an infinite meromorphic/modular series; after the q transformation it is represented by an infinite power series, not a finite polynomial.
+
+Calendar: June 2015; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=14 ; page title “Eisenstein Series”; featured thinker Gotthold Eisenstein.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Complex Beauties, November 2011, for the Riemann zeta function. For biography it cites Kurt-R. Biermann, “Gotthold Eisenstein,” Journal für die reine und angewandte Mathematik 214/215 (1964), pp. 19–30, [DOI](https://doi.org/10.1515/crll.1964.214-215.19).
+
+Intellectual lineage: The page presents G_k as a two-dimensional relative of Riemann’s zeta series and identifies modular forms as a central ingredient in Andrew Wiles’s proof of Fermat’s last theorem. Eisenstein’s own mathematical formation is linked there to Euler, Lagrange, Gauss, and Dirichlet.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

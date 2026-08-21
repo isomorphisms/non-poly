@@ -1,0 +1,22 @@
+Title: Logarithmic Gamma Function — principal and holomorphic versions
+
+Function: The cover plots the principal composition
+    F(z) = Log(Gamma(z)),
+whose jumps occur where Gamma(z) lies on the negative real axis. The page contrasts it with a holomorphic logarithm of Gamma on a slit plane,
+    logGamma(z) = -Log z - gamma z
+                  + sum_(n=1 to infinity) [z/n - Log(1+z/n)],
+where gamma is Euler’s constant and compatible logarithm branches are used.
+
+Construction: For the cover, compute Gamma(z), apply the principal logarithm, and phase-plot the result; retain the branch discontinuities instead of unwrapping them. To implement the holomorphic alternative, sum the displayed convergent correction series on its slit domain.
+
+Non-polynomial status: Gamma and its logarithms are transcendental. The principal composition is branch-discontinuous, while the slit-plane logGamma is holomorphic there; neither is a polynomial.
+
+Calendar: March 2018; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=8 ; page title “The Logarithmic Gamma Function”; featured thinker Jacques Philippe Marie Binet.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: The page points to Complex Beauties, August 2012 (Gamma) and May 2011 (logarithms), and prints Binet integral formulas, but gives no formal paper or book citation for them. No original Binet source was verified from the page’s information.
+
+Intellectual lineage: The calendar connects Binet with Augustin-Louis Cauchy, Abraham de Moivre, Leonardo Fibonacci, and Karl Weierstrass; the series is a logarithmic form of the Weierstrass product for Gamma.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

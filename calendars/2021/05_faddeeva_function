@@ -1,0 +1,17 @@
+Title: Vera Faddeeva's w-Function
+
+Function: w(z)=exp(-z^2)erfc(-iz)=exp(-z^2)[1+(2i/√π) integral_0^z exp(t^2)dt], z∈C.
+
+Construction: Evaluate the complex complementary error function directly or integrate exp(t^2) along any path from 0 to z and use the displayed identity. The calendar's portrait uses |Re z|≤5 and -7.2≤Im z≤2.8.
+
+Non-polynomial status: w is an entire transcendental function.
+
+Calendar: May 2021; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=12 ; page title “Vera Faddeeva and the w-Function”; featured thinker Vera N. Faddeeva.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest author André Weideman wrote this month.
+
+Sources cited by the calendar: V. N. Faddeeva and N. M. Terent'ev, Tables of Values of the Function w(z) for Complex Argument (Russian 1954; Pergamon English translation 1961), verified in the NIST bibliography https://dlmf.nist.gov/bib/F ; Abramowitz and Stegun, Handbook of Mathematical Functions, NIST page https://www.nist.gov/mathematics-statistics/handbook-mathematical-functions-abramowitz-and-stegun ; Complex Beauties July 2014 and October 2013.
+
+Intellectual lineage: The calendar relates w to Mittag-Leffler's E_{1/2}, Gauss's error function, the Cauchy-Lorentz distribution, Gauss-Hermite quadrature, and Euler-Maclaurin summation, all explicitly named.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. André Weideman's prose is paraphrased. The page says an Abramowitz-Stegun illustration was recalculated because permission had not arrived; that note is not a license for the calendar prose, and no CC mark appears.

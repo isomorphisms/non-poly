@@ -1,0 +1,22 @@
+Title: Eichler Generating Function — point counts from a modular form
+
+Function: For the curve
+    y^2+y = x^3-x^2    (mod p),
+let a_p be its number of solutions modulo the prime p. The cover plots
+    f(q) = q product_(n=1 to infinity) (1-q^n)^2(1-q^(11n))^2
+         = sum_(n=1 to infinity) b_n q^n,
+beginning q-2q^2-q^3+2q^4+q^5+2q^6-2q^7-2q^9-2q^10+q^11-2q^12+... . Eichler’s relation is a_p=p-b_p.
+
+Construction: For |q|<1, truncate both infinite products at an index for which |q|^n is negligible, multiply by q, and phase-plot the result. Alternatively expand the product as a q-series; read b_p and verify the finite-field point count by enumerating all p^2 pairs (x,y).
+
+Non-polynomial status: The featured function is an infinite product/modular form with infinitely many q-series coefficients, so it is not a polynomial.
+
+Calendar: July 2018; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=16 ; page title “The Eichler Generating Function”; featured thinker Martin Eichler.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Richard Taylor, “Modular Arithmetic: Driven by Inherent Beauty and Human Curiosity,” The Letter of the Institute for Advanced Study (2012), [IAS article](https://www.ias.edu/ideas/2012/taylor-modular-arithmetic); and Edward Frenkel, Love and Math: The Heart of Hidden Reality (Basic Books, 2014), [publisher page](https://www.basicbooks.com/titles/edward-frenkel/love-and-math/9780465069958/). The calendar does not identify Eichler’s original 1954 paper, so no title is guessed.
+
+Intellectual lineage: The page connects Eichler’s result to Yutaka Taniyama and Goro Shimura’s modularity conjecture, then to Gerhard Frey, Jean-Pierre Serre, Kenneth Ribet, Andrew Wiles, and Richard Taylor in the route to Fermat’s Last Theorem.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

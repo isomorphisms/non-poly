@@ -1,0 +1,23 @@
+Title: The Struve Function — H_1
+
+Function: The Struve function displayed is
+    H_n(z) = sum from k=0 to infinity of [(-1)^k / (Gamma(k+3/2) Gamma(k+n+3/2))] (z/2)^(2k+n+1).
+It solves
+    z^2 y'' + z y' + (z^2-n^2)y = 4 (z/2)^(n+1)/(sqrt(pi) Gamma(n+1/2)).
+The calendar plots H_1(z) for -15 < Re(z), Im(z) < 15.
+
+Construction: Sum the series adaptively until the added term is below the desired error. For large |z| away from the negative real axis the calendar compares it with
+    g(z) = 2/pi - sqrt(2/(pi z)) cos(z-pi/4),
+using a consistent square-root branch.
+
+Non-polynomial status: H_1 is an entire transcendental function defined by an infinite gamma-weighted series. Its comparison function also contains a square root and cosine.
+
+Calendar: July 2015; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=16 ; page title “The Struve Function”; featured thinker Karl Hermann von Struve.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Complex Beauties, October 2012 and August 2013, for Bessel functions of the first and second kinds. The 1882 originating work is Hermann Struve, “Beitrag zur Theorie der Diffraction an Fernröhren,” Annalen der Physik und Chemie; the calendar gives no full bibliography for it.
+
+Intellectual lineage: Struve’s inhomogeneous equation is explicitly presented as the Bessel equation plus a forcing term; the general solution adds his particular solution to the two independent Bessel/Neumann solutions.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

@@ -1,0 +1,33 @@
+Title
+Auxiliary polynomial in Mirzakhani's volume recursion
+
+Function
+F_(2k+1)(t) = (2k+1)! sum_(i=0)^(k+1) zeta(2i)(2^(2i+1)-4) t^(2k+2-2i)/(2k+2-2i)!.
+
+The calendar uses k = 3. Equivalently,
+F_7(t) = t^8/8 + (14*pi^2/3)t^6 + (196*pi^4/3)t^4 + (992*pi^6/3)t^2 + 4064*pi^8/15.
+
+Construction
+Evaluate the even zeta values from zeta(0) through zeta(8), multiply by the indicated powers of two and factorial ratios, and sum the five even powers of t.
+
+Non-polynomial status
+Polynomial-only. The coefficients are transcendental constants, but the dependence on t is a finite degree-eight polynomial.
+
+Calendar
+- Month: June 2024
+- Featured mathematician: Maryam Mirzakhani
+- Image: Calendar 2024, PDF page 13: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=13
+- Explanation: Calendar 2024, PDF page 14: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=14
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- Maryam Mirzakhani, Simple geodesics and Weil-Petersson volumes of moduli spaces of bordered Riemann surfaces: https://doi.org/10.1007/s00222-006-0013-2
+
+Intellectual lineage
+The page names André Weil and Leonhard Euler through the Weil-Petersson symplectic volume and the Riemann zeta values, and notes Scott Wolpert's earlier result on the power of pi in these volumes.
+
+License note
+No calendar-wide reuse license was found. The text is paraphrased; the expanded polynomial follows algebraically from the printed formula.

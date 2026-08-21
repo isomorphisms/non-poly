@@ -1,0 +1,17 @@
+Title: Dirichlet Series of the Liouville Function
+
+Function: λ(n)=(-1)^Ω(n), where Ω counts prime factors with multiplicity, and F(z)=sum_{n=1}^{∞}λ(n)/n^z=ζ(2z)/ζ(z), initially for Re z>1 and elsewhere by meromorphic continuation.
+
+Construction: Compute λ(n) by prime factorization and sum the Dirichlet series in its half-plane of absolute convergence, or evaluate the quotient of zeta functions with explicit handling of zeros and poles for continuation.
+
+Non-polynomial status: F is meromorphic and non-polynomial; it is a quotient of transcendental zeta functions.
+
+Calendar: December 2020; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=26 ; page title “The Liouville Function”; featured thinker Joseph Liouville.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Complex Beauties November 2011 on the Riemann zeta function. The calendar gives no formal primary-paper citation for Liouville's arithmetic function; Liouville's unrelated 1832 fractional-calculus work should not be treated as its source.
+
+Intellectual lineage: The explicit mathematical line is Liouville's completely multiplicative arithmetic function and Riemann's zeta function. No original paper for the λ notation or identity was verified from the page.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This file paraphrases the explanation and transcribes the definition and Dirichlet-series identity; no item-specific CC mark appears.

@@ -1,0 +1,17 @@
+Title: Logarithmic derivative of the Airy Bi function
+
+Function: F(z)=Bi'(z)/Bi(z), where Bi is the standard solution of Airy’s equation y''(z)-z*y(z)=0 independent of Ai.
+
+Construction: Evaluate Bi(z) and its derivative with a trusted Airy implementation or the convergent power series specified by the ODE and conventional initial values, then divide. Zeros of Bi become simple poles of F; zeros of Bi' become zeros.
+
+Non-polynomial status: Meromorphic transcendental. Bi is entire and non-polynomial; its logarithmic derivative is meromorphic.
+
+Calendar: September 2013; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=20 ; page title “Airy Equation”; featured thinker George Biddell Airy.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The page gives the Airy equation and series forms for Ai and Bi but cites no original paper. It connects the equation to optics, radio-wave bending, and the Airy disk. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Airy is the explicit source. Isaac Newton is mentioned only as an earlier holder of the Lucasian chair; no claim of mathematical derivation from Newton is made.
+
+License note: Copyright notice only; no calendar-wide reuse license. Paraphrase; no item-specific CC mark.

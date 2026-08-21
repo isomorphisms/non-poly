@@ -1,0 +1,34 @@
+Title
+Order-17 Butterworth transfer function
+
+Function
+z_k = i omega_0 exp(pi*i*(2k-1)/(2n)), k = 1,...,n.
+
+One zero-free normalization is
+H(s) = product_(k=1)^n (-z_k)/(s-z_k),
+so H(0) = 1. The calendar uses n = 17 and omega_0 = 3.
+
+Construction
+Place the simple poles equally around the left-half-plane semicircle of radius omega_0, construct a rational function with those poles and no finite zeros, and choose a constant normalization. Phase-color H over the complex s-plane.
+
+Non-polynomial status
+Rational, hence non-polynomial.
+
+Calendar
+- Month: February 2023
+- Featured mathematician: Stephen Butterworth
+- Image: Calendar 2023, PDF page 5: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=5
+- Explanation: Calendar 2023, PDF page 6: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=6
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Stefan Güttel assisted the portrait research, as acknowledged by the calendar.
+
+Sources cited by the calendar
+- Stephen Butterworth, On the Theory of Filter Amplifiers, Wireless Engineer 7 (1930), 536-541: https://people.eecs.ku.edu/~demarest/212/Buttorworth%20Orig.%20Paper.pdf
+
+Intellectual lineage
+The transfer-function formulation uses Pierre-Simon Laplace's transform and Godfrey Hardy's analytic-function spaces; Butterworth supplied the maximally flat filter design.
+
+License note
+No calendar-wide reuse license was found. The construction here is independently reworded.

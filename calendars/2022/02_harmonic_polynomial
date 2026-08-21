@@ -1,0 +1,33 @@
+Title
+Harmonic polynomial built from two analytic powers
+
+Function
+P_n(z) = Im(e^(-i*pi/4) (z+1/2)^n) + i Im(e^(i*pi/4) (z-1/2)^n).
+
+The portrait uses n = 7.
+
+Construction
+Take the imaginary parts of two rotated powers centered at -1/2 and 1/2. Use the first real-valued harmonic polynomial as the real component and the second as the imaginary component. Because Im(w) = (w-conj(w))/(2i), the resulting map depends on both z and conj(z).
+
+Non-polynomial status
+Non-holomorphic harmonic polynomial: polynomial in x and y, but not a complex polynomial in z alone.
+
+Calendar
+- Month: February 2022
+- Featured mathematician: John Clunie
+- Image: Calendar 2022, PDF page 5: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=5
+- Explanation: Calendar 2022, PDF page 6: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=6
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- A. S. Wilmshurst, The valence of harmonic polynomials: https://doi.org/10.1090/S0002-9939-98-04315-9
+- Work of John Clunie and Walter Hayman on zeros of harmonic polynomials is discussed on the calendar page.
+
+Intellectual lineage
+The calendar connects the example to Wilmshurst's conjecture and to the harmonic-polynomial work of Clunie and Hayman.
+
+License note
+No calendar-wide reuse license was found. The explanation here is independently paraphrased.

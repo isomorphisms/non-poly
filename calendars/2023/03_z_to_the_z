@@ -1,0 +1,33 @@
+Title
+The complex power z to the z
+
+Function
+f(z) = z^z = exp(z Log(z)).
+
+The main portrait uses the principal logarithm; the insets in the calendar compare other branches.
+
+Construction
+Choose a branch of the complex logarithm on a slit domain, multiply it by z, then apply the complex exponential. Changing Log(z) by 2*pi*i*k changes the resulting branch by exp(2*pi*i*k*z).
+
+Non-polynomial status
+Transcendental and intrinsically multivalued before a logarithm branch is selected.
+
+Calendar
+- Month: March 2023
+- Featured mathematician: Johann Bernoulli
+- Image: Calendar 2023, PDF page 7: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=7
+- Explanation: Calendar 2023, PDF page 8: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=8
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- Johann Bernoulli's two 1697 papers on y = x^x are identified as the original investigations.
+- Elias Wegert, Visual Complex Functions: https://link.springer.com/book/10.1007/978-3-0348-0180-5
+
+Intellectual lineage
+Bernoulli studied the minimum and integral of x^x before exponential notation was a standard tool; the modern complex construction uses the logarithm and exponential.
+
+License note
+No calendar-wide reuse license was found. The text is paraphrased.

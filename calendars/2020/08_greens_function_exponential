@@ -1,0 +1,17 @@
+Title: Green's Function on a Four-Hole Domain
+
+Function: Solve for a Green potential U on the plane with four grounded disks removed; take a harmonic conjugate V so W=U+iV, then display w(z)=exp(iW(z))=exp(-V(z))exp(iU(z)).
+
+Construction: Impose zero Dirichlet data on the four circular boundaries, place the logarithmic source, solve Laplace's equation, recover V locally by the Cauchy-Riemann equations, and exponentiate iW. The disk centers/radii, source location, and branch-cut choices are absent, so the cover is not exactly reproducible.
+
+Non-polynomial status: W is analytic only on the appropriate cut/covered multiply connected domain, and exp(iW) is transcendental; it is not a polynomial.
+
+Calendar: August 2020; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=18 ; page title “Green's Function”; featured thinker George Green.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Lloyd N. Trefethen, “Series solution of Laplace problems,” https://arxiv.org/abs/1803.00973 and https://doi.org/10.1017/S1446181118000093 ; George Green, An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism (1828), https://archive.org/details/essayonapplicati00gree and https://arxiv.org/abs/0807.0088 .
+
+Intellectual lineage: Green's potential theory is the original line; Trefethen provides the modern series solution used for such circular domains. Green's essay itself discusses antecedents, but that citation list was not exhaustively verified here.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This is a paraphrase and records the missing geometric data; no item-specific CC mark appears.

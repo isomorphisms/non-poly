@@ -1,0 +1,17 @@
+Title: Laguerre Polynomial with Exponential Factor
+
+Function: f(z)=exp(-z/2)L_8(z), where L_n(z)=sum_{k=0}^{n} binom(n,k)(-z)^k/k!.
+
+Construction: Generate the eighth ordinary Laguerre polynomial from the finite sum (or its recurrence), multiply by exp(-z/2), and phase-color the product.
+
+Non-polynomial status: L_8 is a polynomial auxiliary, but f is entire transcendental because of the exponential factor.
+
+Calendar: January 2021; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=4 ; page title “Laguerre Polynomials”; featured thinker Edmond Laguerre.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Eugen Merzbacher, Quantum Mechanics, 2nd ed., Wiley (1970); A. Nicolas et al., “A quantum memory for orbital angular momentum photonic qubits,” New Journal of Physics 17 (2015) 033037, https://arxiv.org/abs/1410.3105 and https://doi.org/10.1088/1367-2630/17/3/033037 ; MacTutor biography.
+
+Intellectual lineage: Laguerre's 1879 polynomial work is connected by the calendar to quantum mechanics and Laguerre-Gaussian optical modes. The cited physics paper names the experimental coauthors; no further mathematical lineage is inferred.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but gives no calendar-wide reuse license. This file paraphrases the explanation and transcribes the defining formula; no item-specific CC mark appears.

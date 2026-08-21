@@ -1,0 +1,19 @@
+Title: Rational Harmonic Functions — Rhie’s maximal lens
+
+Function: The class is
+    f(z) = r(z) - conjugate(z),
+where r is rational. The calendar visualizes Sun Hong Rhie’s degree-8 point-lens construction, which has 5(8)-5 = 35 zeros; the eight poles of r represent the point masses. The calendar does not print the individual masses and pole coordinates, so the exact degree-8 r cannot be reconstructed from this page alone.
+
+Construction: Build Rhie’s symmetric point-mass lens and small central perturbation as specified in her paper, form its rational deflection r, subtract conjugate(z), and evaluate on a complex grid. Use a color scheme that also distinguishes orientation-preserving regions (bright) from orientation-reversing regions (dark), because f is harmonic rather than meromorphic.
+
+Non-polynomial status: r is rational and conjugate(z) is anti-holomorphic; their difference is a non-meromorphic rational harmonic function.
+
+Calendar: November 2015; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=24 ; page title “Rational Harmonic Functions (Jörg Liesen)”; featured thinker Sun Hong Rhie.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest contribution by Jörg Liesen.
+
+Sources cited by the calendar: D. Khavinson and G. Świątek, “On the Number of Zeros of Certain Harmonic Polynomials,” [DOI](https://doi.org/10.1090/S0002-9939-02-06476-6); L. Geyer, “Sharp Bounds for the Valence of Certain Harmonic Polynomials,” [arXiv](https://arxiv.org/abs/math/0510539), [DOI](https://doi.org/10.1090/S0002-9939-07-08946-0); D. Khavinson and G. Neumann, “On the Number of Zeros of Certain Rational Harmonic Functions,” [arXiv](https://arxiv.org/abs/math/0401188); S. H. Rhie, “n-point Gravitational Lenses with 5(n-1) Images,” [arXiv](https://arxiv.org/abs/astro-ph/0305166). The biographical source is Bennett and Khavinson, [Physics Today](https://doi.org/10.1063/PT.3.2318).
+
+Intellectual lineage: Khavinson–Neumann extend Khavinson–Świątek’s polynomial bound and explicitly credit Rhie’s gravitational-lensing conjecture. Geyer’s proof uses Thurston’s characterization of postcritically finite rational maps, including polynomial results of Levy and Poirier.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase. The Rhie portrait is credited to David Bennett and Clara S. Bennett; that credit does not license the calendar.

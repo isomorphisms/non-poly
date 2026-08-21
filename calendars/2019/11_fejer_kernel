@@ -1,0 +1,17 @@
+Title: Fejér Kernel
+
+Function: F_5(z) = (1/5)[sin(5z/2)/sin(z/2)]^2, with the apparent singularities at z=2πm filled by their removable limits.
+
+Construction: Evaluate the sine quotient stably, using the limiting value 5 at each 2πm before squaring and dividing by 5. Phase-color the resulting entire continuation.
+
+Non-polynomial status: F_5 is a trigonometric polynomial, but not an algebraic polynomial in z; its entire continuation is periodic and transcendental.
+
+Calendar: November 2019; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=24 ; page title “The Fejér Kernel”; featured thinker Lipót Fejér.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Complex Beauties May 2019; Fejér, “Untersuchungen über Fouriersche Reihen,” Mathematische Annalen 58 (1904), 51–69, https://doi.org/10.1007/BF01447779 ; and the Weierstrass approximation theorem.
+
+Intellectual lineage: The calendar places Fejér's kernel in Fourier summability and approximation, names Karl Weierstrass's theorem, and notes the influence of H. A. Schwarz on Fejér.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. The prose is paraphrased and the defining expression transcribed; no item-specific CC mark appears.

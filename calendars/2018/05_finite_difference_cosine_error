@@ -1,0 +1,22 @@
+Title: Finite Difference Method — roundoff in the derivative of cosine
+
+Function: For f(z)=cos z, the centered difference is
+    f_h^(0)(z) = [f(z+h)-f(z-h)]/(2h).
+The cover plots its error
+    E_h(z) = f_h^(0)(z)-f'(z)
+with h=10^-7. In exact arithmetic E_h(z) is approximately h^2 sin(z)/6. The page also gives the fourth-order complex stencil
+    f_h^*(z) = [f(z+h)+i f(z+i h)-f(z-h)-i f(z-i h)]/(4h).
+
+Construction: Evaluate the centered difference in ordinary floating-point arithmetic at every complex pixel, subtract -sin z, and phase-plot the error. The cover’s irregular pattern exposes cancellation and rounding error; high-precision arithmetic recovers the smooth truncation-error prediction.
+
+Non-polynomial status: The derivative target, both finite-difference approximants, and the error all inherit the transcendental cosine/sine dependence, so the plotted error is not a polynomial.
+
+Calendar: May 2018; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=12 ; page title “Finite Difference Method”; featured thinker Richard Courant.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Richard Courant, Kurt Friedrichs, and Hans Lewy, “Über die partiellen Differenzengleichungen der mathematischen Physik,” Mathematische Annalen 100 (1928), 32–74, [EuDML record](https://eudml.org/doc/159283). The calendar calls it their seminal 1925 paper; 1925 was the work’s date, while the journal publication is dated 1928.
+
+Intellectual lineage: The cited paper is the source of the Courant–Friedrichs–Lewy stability condition. The calendar also situates Courant among David Hilbert’s Göttingen school and his collaborators Friedrichs and Lewy.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

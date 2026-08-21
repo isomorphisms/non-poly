@@ -1,0 +1,17 @@
+Title: Hayman's Counterexample to Wiman's Conjecture
+
+Function: The calendar calls Hayman's entire function f an infinite product whose factors are scaled powers of a special base function, with zeros on rays and multiplicities doubling from one factor to the next. The cover is the seven-factor product f_7, but no factor formula or scales are printed.
+
+Construction: Consult Hayman's cited 1952 paper for the base canonical product and scaling sequence, form its first seven factors with the stated power multiplicities, and phase-color f_7. The calendar page alone does not contain enough data to construct the cover exactly.
+
+Non-polynomial status: Hayman's full infinite product is an entire transcendental function. Whether the displayed finite f_7 is a polynomial or a product of non-polynomial entire base factors cannot be settled without the omitted definition.
+
+Calendar: July 2021; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=16 ; page title “The Growth of Entire Functions”; featured thinker Walter K. Hayman.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Hayman, “The Minimum Modulus of Large Integral Functions,” Proceedings of the London Mathematical Society s3-2 (1952), 469–512, https://doi.org/10.1112/plms/s3-2.1.469 . The page also states Anders Wiman's 1918 conjecture but gives no separate Wiman citation.
+
+Intellectual lineage: Wiman posed the minimum/maximum-modulus conjecture and Hayman supplied the counterexample. The calendar's biography names Hayman's teachers John Littlewood and Mary Cartwright and his Nevanlinna-theory work, but those are not additional construction sources.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This paraphrase deliberately does not invent the omitted base function or scales; no item-specific CC mark appears.
