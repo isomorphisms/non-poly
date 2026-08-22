@@ -1,0 +1,17 @@
+Title: d'Alembert's Wave Formula
+
+Function: For u_tt=c^2u_xx with initial displacement φ and initial velocity ψ=0, u(t,x)=[φ(x-ct)+φ(x+ct)]/2. The picture colors exp(iu(t,x)) using z=x+it.
+
+Construction: Choose the profile φ, speed c, and plotting window, evaluate the left- and right-traveling copies at every (x,t), average them, then exponentiate iu. The calendar does not print φ, c, or the exact window, so the cover is not reproducible pixel-for-pixel.
+
+Non-polynomial status: The status depends on the omitted φ, but the displayed exp(iu) is generally transcendental and, because u depends on x and t rather than z alone, generally not holomorphic.
+
+Calendar: February 2021; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=6 ; page title “d'Alembert's Formula”; featured thinker Jean le Rond d'Alembert.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Robert Launay, “D'Alembert et les équations aux dérivées partielles,” Recherches sur Diderot et sur l'Encyclopédie (2012), http://journals.openedition.org/rde/4949 ; d'Alembert's 1747 memoir on vibrating strings, primary scan https://webusers.imj-prg.fr/~david.aubin/cours/Textes/Dalembert-HAB-1747-cordes-vibrantes.pdf .
+
+Intellectual lineage: The calendar places the string debate among d'Alembert, Diderot, and Euler. Those names are explicit historical participants; the primary memoir's reference trail was not extended further.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This explanation is paraphrased and the missing inputs are identified; no item-specific CC mark appears.

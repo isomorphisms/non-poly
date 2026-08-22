@@ -1,0 +1,17 @@
+Title: Kolmogorov-Smirnov Distribution Sum
+
+Function: s_5(z)=1+2 sum_{k=1}^{5}(-1)^k exp(-2k^2z^2).
+
+Construction: Evaluate the five Gaussian-exponential terms and add them to 1. This is a complex extension of the alternating series used for the limiting Kolmogorov distribution; sector-dependent convergence matters for the infinite series, not this finite sum.
+
+Non-polynomial status: s_5 is a finite sum of exponentials of quadratics, hence entire transcendental and non-polynomial.
+
+Calendar: September 2020; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=20 ; page title “The Kolmogorov-Smirnov Test”; featured thinker Andrey Kolmogorov.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Kolmogorov, “Sulla determinazione empirica di una legge di distribuzione,” Giornale dell'Istituto Italiano degli Attuari 4 (1933), 83–91, primary volume viewer http://digitale.bnc.roma.sbn.it/tecadigitale/giornale/CFI0353791/1933/unico ; the calendar also names Nikolai Smirnov's later extension.
+
+Intellectual lineage: The test combines Kolmogorov's distribution-free statistic with Smirnov's developments. Luzin and Carleson occur in Kolmogorov's biography, not as sources for this formula.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This file paraphrases the page and transcribes the five-term sum; no item-specific CC mark appears.

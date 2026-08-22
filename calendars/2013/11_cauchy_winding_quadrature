@@ -1,0 +1,17 @@
+Title: Rational trapezoidal approximation to a winding-number integral
+
+Function: f(z)=(1/(2*pi*i))*integral_Gamma dw/(w-z), for z not on the closed curve Gamma. The featured image replaces Gamma by a polygon and each segment integral by the trapezoidal rule, producing a rational function. The PDF does not print the polygon vertices, so its exact rational coefficients are unavailable.
+
+Construction: Choose ordered polygon vertices w_j. On each edge, apply the trapezoidal rule to 1/(w-z) dw and sum; multiply by 1/(2*pi*i). The vertices appear as poles of the approximation. Refine the polygon or quadrature to approach the piecewise-integer winding number.
+
+Non-polynomial status: The exact function is locally constant off the curve; the plotted numerical approximation is rational and therefore non-polynomial.
+
+Calendar: November 2013; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=24 ; page title “Numerical Evaluation of Definite Integrals”; featured thinker Roger Cotes.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: It refers to Complex Beauties June 2011 for Cauchy’s integral formula and names the Newton-Cotes formulas. Newton’s Philosophiae Naturalis Principia Mathematica is named in Cotes’s biography; Cotes helped prepare its second edition.
+
+Intellectual lineage: Cauchy supplies the winding-number integral; Newton and Cotes supply interpolation-based quadrature. The calendar gives no original source for the particular polygonal artwork.
+
+License note: Copyright notice only; no calendar-wide reuse license. Paraphrase; no item-specific CC mark.

@@ -1,0 +1,17 @@
+Title: Phragmén-Lindelöf Example
+
+Function: f(z)=exp(exp(-iz)), displayed on |Re z|≤3π/4 and 2-3π/4≤Im z≤2+3π/4. The page compares it with g(z)=exp(5z) on a strip.
+
+Construction: Evaluate the nested exponential across the stated rectangle, using logarithmic scaling if needed to avoid overflow, and compare boundary and interior growth with exp(5z) as in the Phragmén-Lindelöf principle.
+
+Non-polynomial status: f is an entire doubly exponential transcendental function.
+
+Calendar: November 2020; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=24 ; page title “The Phragmén-Lindelöf Principle”; featured thinkers Edvard Phragmén and Ernst Lindelöf.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Phragmén and Lindelöf, “Sur une extension d'un principe classique de l'analyse et sur quelques propriétés des fonctions monogènes dans le voisinage d'un point singulier,” Acta Mathematica 31 (1908), https://doi.org/10.1007/BF02415450 ; MacTutor biographies.
+
+Intellectual lineage: The theorem extends the maximum-modulus principle. The calendar also places both authors in Mittag-Leffler's circle and recounts Poincaré's proofreading role; these are historical connections, not extra formula sources.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This page is paraphrased and its explicit function/window transcribed; no item-specific CC mark appears.

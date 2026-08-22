@@ -1,0 +1,35 @@
+Title
+Third iterate of a Belyi map
+
+Function
+f(z) = 2 z (z+9/16)^5 / (27 (z-3/128)^3 (z-1)^2).
+
+The portrait uses f(f(f(z))).
+
+Construction
+Evaluate the displayed rational map, feed its output back into the same map twice more, and phase-color the third iterate. Its critical values lie in the Belyi set, so preimages of suitable arcs encode a dessin d'enfant.
+
+Non-polynomial status
+Rational and therefore non-polynomial; iteration preserves rationality and greatly increases degree.
+
+Calendar
+- Month: November 2022
+- Featured mathematician: Alexander Grothendieck
+- Image: Calendar 2022, PDF page 23: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=23
+- Explanation: Calendar 2022, PDF page 24: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=24
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- Alexander Grothendieck, Esquisse d'un Programme, the source of dessins d'enfants.
+- Kenneth Stephenson, Introduction to Circle Packing, Cambridge University Press, 2005, chapter 23.
+- Philip Bowers and Kenneth Stephenson, Conformal tilings I: https://doi.org/10.1090/ecgd/304
+- Philip Bowers and Kenneth Stephenson, Conformal tilings II: https://doi.org/10.1090/ecgd/333
+
+Intellectual lineage
+The calendar connects Belyi maps and dessins to Grothendieck, then to the circle-packing and conformal-tiling constructions of Stephenson and Bowers.
+
+License note
+No calendar-wide reuse license was found. The description is paraphrased.

@@ -1,0 +1,17 @@
+Title: Eighth Mandelbrot recurrence polynomial
+
+Function: f_0(z)=z and f_n(z)=[f_{n-1}(z)]^2+z for n>=1. The featured function is f_8(z), a degree-256 polynomial.
+
+Construction: For each input z, initialize w=z and repeat w := w^2+z eight times. Phase-color the result. For the Mandelbrot set itself, continue the recurrence and mark parameters z whose sequence stays bounded.
+
+Non-polynomial status: The featured finite iterate is polynomial. The limiting boundedness indicator defining the Mandelbrot set is not an analytic polynomial function.
+
+Calendar: February 2013; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=6 ; page title “Iterated Polynomials and the Mandelbrot Set”; featured thinker Benoît B. Mandelbrot.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: It refers to Complex Beauties July 2012 for Julia sets and names Mandelbrot’s The Fractal Geometry of Nature. No original paper for the Mandelbrot set is cited. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Julia-set iteration is the direct predecessor; Mandelbrot is credited with popularizing the parameter set and coining “fractal.”
+
+License note: Copyright notice only; no general reuse license. Paraphrase, with no item-specific CC mark.

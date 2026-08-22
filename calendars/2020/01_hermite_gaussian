@@ -1,0 +1,17 @@
+Title: Hermite Polynomial with Gaussian Factor
+
+Function: w(z)=exp(-z^2/2) He_10(z), where He_n(z)=(-1)^n exp(z^2/2) d^n/dz^n [exp(-z^2/2)].
+
+Construction: Generate the probabilists' Hermite polynomial He_10 from Rodrigues' formula (or its recurrence) and multiply it by exp(-z^2/2). The portrait uses this weighted Hermite function, not He_10 alone.
+
+Non-polynomial status: He_10 is polynomial, but w is entire transcendental because of its Gaussian exponential factor.
+
+Calendar: January 2020; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=4 ; page title “Hermite Polynomials”; featured thinker Charles Hermite.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Historical web sources accessed in 2019 and Hermite's 1864 “Sur un nouveau développement en série de fonctions.” A stable collected-works edition is https://doi.org/10.1017/CBO9780511702761.022 .
+
+Intellectual lineage: The calendar explicitly notes antecedents in Laplace's 1810 work and Chebyshev's 1859 version before Hermite's treatment. Those links are historical rather than claims that all used this exact normalization.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but gives no calendar-wide reuse license. This file paraphrases the explanation and transcribes only the formula; no item-specific CC mark appears.

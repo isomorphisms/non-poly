@@ -1,0 +1,18 @@
+Title: Twenty-level rational continued fraction
+
+Function: The displayed fraction has twenty numerators z and twenty denominators 1-z:
+F_1(z)=z/(1-z), and F_n(z)=z/(1-z+F_{n-1}(z)); the featured function is F_20(z). The calendar states that its numerator and denominator are both degree 20.
+
+Construction: Start from the bottom value z/(1-z) and repeatedly replace v by z/(1-z+v) until twenty levels have been formed. Evaluate bottom-up to avoid symbolic expression swell, or maintain numerator/denominator recurrences.
+
+Non-polynomial status: Rational, not polynomial; it is a quotient of two degree-20 polynomials.
+
+Calendar: March 2013; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=8 ; page title “Real Numbers and Continued Fractions”; featured thinker Alfred Pringsheim.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: No primary publication is cited. Pringsheim is identified as a major scholar of series, products, and continued fractions and as author of a functional-analysis textbook. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: The classical continued fraction of sqrt(2) supplies the motivating construction; Pringsheim supplies the historical attribution. No earlier thinker is named for this particular complex fraction.
+
+License note: Copyright notice only; no calendar-wide reuse license. This is paraphrased and no item-specific CC mark appears.

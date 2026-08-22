@@ -1,0 +1,17 @@
+Title: Infinite Blaschke Product and the Corona Theorem
+
+Function: B(z) = prod_{j=1}^{∞} [(-overline{a_j}/|a_j|)(z-a_j)/(1-overline{a_j}z)], with a_j in D and sum_j(1-|a_j|)<∞.
+
+Construction: Choose a Blaschke sequence accumulating densely enough at the unit circle to make the boundary behavior discontinuous everywhere, multiply the normalized factors, and approximate with increasingly long finite products. The calendar does not list its particular sequence {a_j}, so the cover cannot be duplicated exactly.
+
+Non-polynomial status: A nonterminating Blaschke product is a bounded analytic, non-polynomial function on D.
+
+Calendar: July 2019; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=16 ; page title “The Corona Theorem”; featured thinker Lennart Carleson.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Carleson, “Interpolations by bounded analytic functions and the corona problem,” Annals of Mathematics 76 (1962), https://doi.org/10.2307/1970375 ; Theodore Gamelin, “Wolff's proof of the corona theorem,” Israel Journal of Mathematics 37 (1980), https://doi.org/10.1007/BF02762872 ; and the Notices of the AMS obituary for Thomas Wolff, vol. 48 no. 5 (2001), https://www.ams.org/notices/200105/ .
+
+Intellectual lineage: Carleson's theorem, Thomas Wolff's later proof, Gamelin's exposition, and Don Sarason are explicitly part of the calendar's account. Wolff's proof itself was unpublished.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This text is paraphrased and only the product definition is transcribed; no item-specific CC mark appears.

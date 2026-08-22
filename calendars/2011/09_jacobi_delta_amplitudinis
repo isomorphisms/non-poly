@@ -1,0 +1,17 @@
+Title: Jacobi delta amplitudinis
+
+Function: The featured function is Jacobi’s delta amplitudinis with modulus k = 0.2, conventionally dn(z,k). It is doubly periodic: f(z+p1) = f(z) and f(z+p2) = f(z) for two non-collinear complex periods. The PDF does not print a series or integral definition beyond identifying dn and k.
+
+Construction: Implement the standard Jacobi elliptic function dn(z,k), for example by numerically inverting the elliptic integral or through theta functions, with k=0.2. Tile a fundamental period parallelogram by its two periods.
+
+Non-polynomial status: Meromorphic elliptic function. Its repeated poles and double periodicity rule out a nonconstant polynomial.
+
+Calendar: September 2011; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=20 ; page title “Elliptic integrals and elliptic functions”; featured thinker Carl Gustav Jacob Jacobi.
+
+Attribution: Elias Wegert and Gunter Semmler.
+
+Sources cited by the calendar: The explanation states that Jacobi proved in 1843 that a meromorphic function has at most two essentially different periods; it supplies no paper title. General phase-plot sources: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Euler is named for the idea of studying inverse elliptic integrals; Jacobi for elliptic functions and the period theorem. No more specific source chain is printed.
+
+License note: Copyright notice only; no calendar-wide reuse license. Paraphrased here; no item-specific CC mark appears.

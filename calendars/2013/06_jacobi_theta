@@ -1,0 +1,17 @@
+Title: Jacobi theta function with q=(1+i)/4
+
+Function: First define f_q(w)=sum_{k=-infinity}^{infinity} q^(k^2)*w^k for |q|<1 and w!=0. Then theta_q(z)=f_q(exp(2*pi*i*z)). The featured parameter is q=(1+i)/4. The displayed functional equation is f_q(q*w)=q*w*f_q(q^2*w).
+
+Construction: For each z compute w=exp(2*pi*i*z), then sum symmetric terms k=-N,...,N. Increase N until |q|^(N^2) times the relevant powers of |w| are negligible; compensated or logarithmic evaluation may be needed far from the real axis.
+
+Non-polynomial status: Entire/periodic theta function in z, built from a doubly infinite series. It is not polynomial.
+
+Calendar: June 2013; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=14 ; page title “Jacobi Theta Functions”; featured thinker Carl Gustav Jacob Jacobi.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: No primary Jacobi paper is cited. The page supplies the series and transformation directly and notes the use of rapidly convergent theta series for computing other special functions. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Jacobi is the explicit namesake. The biography links his work to elliptic functions, differential geometry, partial differential equations, and the calculus of variations, without a paper-level citation chain.
+
+License note: Copyright notice only; no general reuse license. This text is paraphrased and no item-specific CC mark appears.

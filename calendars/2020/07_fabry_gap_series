@@ -1,0 +1,17 @@
+Title: Fabry Gap Series
+
+Function: f(z)=sum_{k=0}^{∞} z^(k^2).
+
+Construction: Approximate the lacunary series with f_N(z)=sum_{k=0}^{N}z^(k^2), increasing N near the unit circle. The calendar portrait is necessarily a numerical truncation, though it does not state N.
+
+Non-polynomial status: The infinite series is non-polynomial and has the unit circle as a natural boundary. Each computational truncation is a polynomial auxiliary.
+
+Calendar: July 2020; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=16 ; page title “The Fabry Gap Theorem”; featured thinker Eugène Fabry.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Fabry, “Sur les points singuliers d'une fonction donnée par son développement en série et l'impossibilité du prolongement analytique dans des cas très généraux,” Annales scientifiques de l'ENS 13 (1896), https://eudml.org/doc/81095 ; George Pólya's 1929 work on gaps and singularities is named, but a stable primary link was not verified.
+
+Intellectual lineage: Fabry's gap theorem is the direct source, with Pólya credited for a later strengthening. The calendar's footer otherwise points only to a general web article.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. The explanation is paraphrased and distinguishes the infinite function from its finite renderings; no item-specific CC mark appears.

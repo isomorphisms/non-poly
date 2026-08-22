@@ -1,0 +1,17 @@
+Title: Order-401 Rogers-Ramanujan continued-fraction convergent
+
+Function: C(z)=1 + z/(1 + z^2/(1 + z^3/(1 + ...))). The featured image truncates after the z^401 numerator. This is the reciprocal factor that appears in the conventional Rogers-Ramanujan continued fraction R(z)=z^(1/5)/C(z).
+
+Construction: Starting with v=1 at the bottom, run k from 401 down to 1 and set v := 1 + z^k/v. The final v is the displayed convergent. The infinite fraction converges for |z|<1; outside it, even and odd truncations approach different limits.
+
+Non-polynomial status: The finite order-401 convergent is rational. The limiting continued fraction is a non-polynomial analytic function in the unit disk.
+
+Calendar: July 2013; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=16 ; page title “Ramanujan’s Continued Fraction”; featured thinker Srinivasa Ramanujan.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: It says Leonard James Rogers introduced the fraction in 1894. Rogers’s primary “Second Memoir on the Expansion of Certain Infinite Products” is at https://doi.org/10.1112/plms/s1-25.1.318. The page says Ramanujan later studied it extensively and mentions his 1913 letter to G. H. Hardy.
+
+Intellectual lineage: Alfred Pringsheim’s continued-fraction notation is recalled from March; Rogers is the original publisher; Ramanujan develops the subject; Hardy recognizes and supports Ramanujan’s results.
+
+License note: Copyright notice only; no calendar-wide reuse license. Paraphrase; no item-specific CC mark.

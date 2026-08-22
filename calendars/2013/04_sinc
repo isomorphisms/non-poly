@@ -1,0 +1,17 @@
+Title: Cardinal sine
+
+Function: sinc(z)=sin(z)/z for z!=0, with the removable value sinc(0)=1.
+
+Construction: Evaluate complex sine and divide by z, using a series near zero to avoid cancellation: sinc(z)=1-z^2/3!+z^4/5!-... . The zeros are the nonzero integer multiples of pi.
+
+Non-polynomial status: Entire transcendental after filling the removable singularity; its Taylor series is infinite.
+
+Calendar: April 2013; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=10 ; page title “The Nyquist-Shannon Sampling Theorem”; featured thinker Claude Elwood Shannon.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The reconstruction formula is attributed jointly to Shannon, E. T. Whittaker, Vladimir Kotelnikov, and Hans Raabe. Shannon’s “Communication in the Presence of Noise” is at https://doi.org/10.1109/JRPROC.1949.232969; Whittaker’s 1915 interpolation paper is at https://doi.org/10.1017/S0370164600017806. The calendar itself gives neither title.
+
+Intellectual lineage: Whittaker, Kotelnikov, Raabe, and Shannon are all explicitly named, so the theorem is not attributed to Shannon alone here. Shannon’s Boolean-circuit thesis and information theory appear in the biography but are separate work.
+
+License note: Copyright notice only; no general reuse license. Paraphrase; no item-specific CC mark.

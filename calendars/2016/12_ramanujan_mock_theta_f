@@ -1,0 +1,19 @@
+Title: Ramanujan’s Mock Theta Function f
+
+Function: For |q|<1,
+    f(q) = sum from n=0 to infinity of a(n)q^n
+         = 1 + sum from n=1 to infinity of q^(n^2)/[(1+q)^2(1+q^2)^2···(1+q^n)^2].
+
+Construction: Accumulate the Eulerian q-series term by term inside the unit disk, updating the denominator product recursively. The coefficient a(n) equals the number of partitions of n having even rank minus those having odd rank. The boundary is a natural place of infinitely many root-of-unity singularities, so do not extend by naive summation beyond |q|=1.
+
+Non-polynomial status: A transcendental q-series with infinitely many terms and boundary singularities.
+
+Calendar: December 2016; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=26 ; page title “Ramanujan’s Mock Theta Functions”; featured thinker Srinivasa Ramanujan.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; Sharon Garthwaite is thanked for corrections and suggestions.
+
+Sources cited by the calendar: Ramanujan’s 1919 last letter to G. H. Hardy; Sander Zwegers, Mock Theta Functions (Utrecht PhD thesis, 2002), [university record](https://research-portal.uu.nl/en/publications/mock-theta-functions/), [arXiv edition](https://arxiv.org/abs/0807.4834); W. Duke, “Almost a Century of Answering the Question: What Is a Mock Theta Function?”, [AMS PDF](https://www.ams.org/journals/notices/201411/rnoti-p1314.pdf); G. H. Hardy, Ramanujan, third edition (1978); MacTutor biography.
+
+Intellectual lineage: Zwegers, advised by Don Zagier and Roelof Bruggeman, completed Ramanujan’s holomorphic q-series with nonholomorphic terms and placed them among weight-1/2 real-analytic modular/Maass forms. The calendar also traces Ramanujan’s early formation to G. S. Carr’s Synopsis and his later collaboration with Hardy and Littlewood.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

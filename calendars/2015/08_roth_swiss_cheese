@@ -1,0 +1,19 @@
+Title: Swiss Cheese — a compact set for rational approximation
+
+Function: This month does not specify a single complex-valued formula. The object is a compact set
+    S = closed unit disk minus the union of open disks D(a_j,r_j),
+where the closed holes are pairwise disjoint and sum_j r_j < 1; Roth’s construction is maximal in the sense that another disk cannot be removed while retaining the stated conditions. The calendar relaxes the radius bound for visibility.
+
+Construction: Begin with the closed unit disk. Select a countable sequence of nonoverlapping open subdisks whose radii have finite total less than one, remove them, and continue to the limiting compact remainder. Render membership of the remainder and holes rather than a phase portrait of one function.
+
+Non-polynomial status: This is a geometric set construction, not a polynomial or a function. Its mathematical role is to show limits on uniform approximation by rational functions.
+
+Calendar: August 2015; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=18 ; page title “Swiss Cheese”; featured thinker Alice Roth.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Ulrich Daepp, Paul M. Gauthier, Pamela Gorkin, and Gerald Schmieder, “Alice in Switzerland: The Life and Mathematics of Alice Roth,” The Mathematical Intelligencer 27 (2005), pp. 41–54, [DOI](https://doi.org/10.1007/BF02984813). The page also names the Weierstrass approximation theorem and work of Walsh (1926), Carleman, Hartogs–Rosenthal (1931), Roth (1938), and Mergelyan.
+
+Intellectual lineage: Roth’s dissertation, supervised by George Pólya, extended Weierstrass approximation. Her counterexample follows the approximation results of Walsh, Carleman, Hartogs, and Rosenthal and was later independently rediscovered by Mergelyan.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase. The portrait credit to A. Bollinger-Roth is an asset credit, not a license for the calendar.

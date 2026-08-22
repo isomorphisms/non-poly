@@ -1,0 +1,17 @@
+Title: Superposition of twenty-one alternating radial waves
+
+Function: A single undamped radial wave is w(t,z)=a*exp[i*(omega*t-k*|z-z0|)], with k=2*pi/lambda. The featured image sums twenty-one such waves with equally spaced centers on a vertical line, common frequency, amplitude decaying as 1/r, and alternating sign between neighbors. The spacing, wavelength, centers, and overall scale are not printed.
+
+Construction: Choose centers z_j=z_start+j*d*i. For each pixel and time, set r_j=|z-z_j| and add (-1)^j*a*exp[i*(omega*t-k*r_j)]/r_j, with a finite source-core regularization if evaluating at r_j=0. Phase-color the total.
+
+Non-polynomial status: Non-holomorphic oscillatory construction because it depends on |z-z_j|. It is neither polynomial nor a complex analytic function.
+
+Calendar: December 2013; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=26 ; page title “Complex Oscillations and Waves”; featured thinker Christiaan Huygens.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: Huygens’s principle is named; the page says Fresnel refined it in 1816 and Kirchhoff later derived the refined principle from the wave equation. It refers to the October 2013 Fresnel entry but gives no original paper titles.
+
+Intellectual lineage: Huygens, Fresnel, and Gustav Kirchhoff are the explicit wave-theory lineage. Euler-de Moivre supplies the complex representation of oscillation.
+
+License note: Copyright notice only; no general reuse license. This explanation is paraphrased and no item-specific CC mark appears.

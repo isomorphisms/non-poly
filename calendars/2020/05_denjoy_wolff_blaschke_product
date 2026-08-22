@@ -1,0 +1,17 @@
+Title: A Denjoy-Wolff Blaschke Product
+
+Function: Let a=e^(5πi/6)/√3 and b=e^(-πi/6)/√3. A normalization consistent with the stated boundary fixed point ω=e^(πi/3) is B(z)=e^(-iπ/3)(z-a)(z-b)/[(1-overline{a}z)(1-overline{b}z)]. The cover plots B^∘8; B(z)-z has a zero of order three at ω.
+
+Construction: Form the degree-two Blaschke product, check the unimodular factor by enforcing B(ω)=ω, iterate eight times, and phase-color. The factor is reconstructed from the calendar's stated zeros and fixed point because the page does not print B in full.
+
+Non-polynomial status: B and its iterates are rational, not polynomial, because of the Blaschke denominators.
+
+Calendar: May 2020; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=12 ; page title “The Denjoy-Wolff Theorem”; featured thinkers Arnaud Denjoy and Julius Wolff.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Carl Cowen and Barbara MacCluer, Composition Operators on Spaces of Analytic Functions (CRC Press, 1995); Denjoy, “Sur l'itération des fonctions analytiques,” C. R. Acad. Sci. Paris 182 (1926), 255–257; Wolff's 1926 notes at pp. 42–43, 200–201, and 918–920. No DOI for the original notes was verified.
+
+Intellectual lineage: Denjoy and Wolff independently established the disk-iteration principle; the calendar also uses Henri Cartan's biographical account. No further primary-source citation lineage was verified.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This paraphrase labels the reconstructed normalization explicitly; no item-specific CC mark appears.

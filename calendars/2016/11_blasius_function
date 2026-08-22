@@ -1,0 +1,22 @@
+Title: The Blasius Function — analytic continuation
+
+Function: Solve
+    2 f''' + f f'' = 0,
+    f(0)=0, f'(0)=0, and f'(+infinity)=1.
+Near zero,
+    f(z) = z^2 sum from k=0 to infinity of a_k z^(3k),
+with recursively determined coefficients. Its rotational symmetry is f(omega z)=omega^2 f(z), omega=exp(2 pi i/3).
+
+Construction: Convert the boundary condition at infinity to a scaled initial-value problem using invariance under f(z) -> lambda f(lambda z). Numerically integrate in a sector around the positive real axis, analytically continue along circular arcs and radial rays, and use the 120-degree symmetry to fill the plane. The black curves are chosen branch cuts joining numerically located branch points.
+
+Non-polynomial status: A nonlinear ODE special function with a finite Taylor radius and multivalued analytic continuation on a Riemann surface.
+
+Calendar: November 2016; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=24 ; page title “The Blasius Function (computation by Hrothgar)”; featured thinker Heinrich Blasius.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; numerical computation by Hrothgar.
+
+Sources cited by the calendar: J. P. Boyd, “The Blasius Function in the Complex Plane,” Experimental Mathematics 8 (1999), pp. 381–394, [Project Euclid](https://projecteuclid.org/journals/experimental-mathematics/volume-8/issue-4/The-Blasius-function-in-the-complex-plane/em/1047262359.full), [DOI](https://doi.org/10.1080/10586458.1999.10504626). The originating boundary-layer paper is H. Blasius, “Grenzschichten in Flüssigkeiten mit kleiner Reibung” (1908); the calendar provides no stable original-paper link.
+
+Intellectual lineage: Blasius applied Ludwig Prandtl’s boundary-layer theory to a reduction of Navier–Stokes. The calendar notes later investigations by Hermann Weyl and John von Neumann and uses modern numerical analytic continuation described by Boyd.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

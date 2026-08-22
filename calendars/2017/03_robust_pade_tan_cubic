@@ -1,0 +1,19 @@
+Title: Padé Approximation — a robust rational approximation to tan(z^3)
+
+Function: A type-(m,n) Padé approximant is
+    r_(m,n)(z) = p_m(z) / q_n(z),
+chosen so that as many derivatives of r_(m,n) and the target f agree at z=0 as possible. Here f(z)=tan(z^3). The cover plots the SVD-regularized r_(21,24), computed with tolerance 10^-14; the page compares it with the conventional r_(100,100).
+
+Construction: Form the Toeplitz linear system determined by the Taylor coefficients of tan(z^3). Use a singular-value decomposition to discard directions below 10^-14, solve for the denominator, recover the numerator, and phase-plot the resulting rational function. The printed page gives the algorithm and orders but not the resulting coefficients.
+
+Non-polynomial status: The target is transcendental and the plotted approximant is rational, with a nonconstant denominator. Neither is a polynomial.
+
+Calendar: March 2017; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=8 ; page title “Padé Approximation (by Stefan Güttel)”; featured thinker Henri Padé.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest contribution by Stefan Güttel.
+
+Sources cited by the calendar: Pedro Gonnet, Stefan Güttel, and Lloyd N. Trefethen, “Robust Padé Approximation via SVD,” SIAM Review 55 (2013), 101–117, [author manuscript](https://people.maths.ox.ac.uk/trefethen/gonnet_guettel_trefethen.pdf), [DOI](https://doi.org/10.1137/110853236). The page also identifies Padé’s 1892 dissertation as the source of his table and block theorem.
+
+Intellectual lineage: The cited paper develops Padé’s coefficient-matching construction using Toeplitz matrices and the singular value decomposition, and explains spurious pole-zero “Froissart doublets.”
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

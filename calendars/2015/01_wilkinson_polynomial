@@ -1,0 +1,19 @@
+Title: Zeros of Polynomials — perturbed Wilkinson polynomial
+
+Function: Let p(z) = (z - 1)(z - 2)···(z - 20). The plotted function is
+    f(z) = p(z) - 2^(-23) z^19,
+on -2 < Re(z) < 24 and |Im(z)| < 13.
+
+Construction: Multiply the twenty linear factors, then decrease the coefficient of z^19 from -210 by 2^(-23). Evaluate the resulting polynomial on the complex rectangle. Its phase portrait makes every zero a meeting point of all phase colors and shows how far the roots move after this tiny coefficient perturbation.
+
+Non-polynomial status: This entry is a polynomial. It is retained because the calendar uses it as a benchmark for numerical conditioning, not as a non-polynomial example.
+
+Calendar: January 2015; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=4 ; page title “Zeros of Polynomials”; featured thinker James H. Wilkinson.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: J. H. Wilkinson, “The Perfidious Polynomial,” in G. H. Golub (ed.), Studies in Numerical Analysis, MAA Studies in Mathematics 24 (1984), pp. 1–28, [MathSciNet record](https://mathscinet.ams.org/mathscinet/relay-station?mr=925210). The page also cites Wilkinson’s [Royal Society biographical memoir](https://doi.org/10.1098/rsbm.1987.0023) and a MacTutor biography.
+
+Intellectual lineage: The calendar relates Wilkinson’s numerical work to Alan Turing’s Pilot ACE, and Cleve Moler relates it to EISPACK and the first MATLAB. Wilkinson studied classical analysis with G. H. Hardy, J. E. Littlewood, and A. S. Besicovitch. These are biographical connections, not coauthors of the displayed construction.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

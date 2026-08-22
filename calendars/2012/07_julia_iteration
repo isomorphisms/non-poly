@@ -1,0 +1,17 @@
+Title: Eighth iterate of a quadratic polynomial
+
+Function: Let f(z)=z^2+c with c=0.3+0.4*i. Define f^1=f and f^{n+1}=f composed with f^n. The featured function is f^8(z), a degree-256 polynomial with 256 zeros.
+
+Construction: Starting at w=z, repeat w := w^2 + (0.3+0.4*i) eight times and phase-color the final w. To compute the associated filled Julia set, continue iterating and classify starting values by whether the orbit remains bounded.
+
+Non-polynomial status: The featured finite iterate is polynomial, although the limiting dynamical classification is not itself a polynomial function.
+
+Calendar: July 2012; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=16 ; page title “Julia Sets”; featured thinker Gaston Julia.
+
+Attribution: Elias Wegert and Gunter Semmler; English help by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The page identifies Julia’s 1918 memoir on iteration of rational functions; a primary archive copy is at http://www.numdam.org/item/JMPA_1918_8_1__47_0/. It names Pierre Fatou’s simultaneous work and Benoît Mandelbrot’s 1970s computer visualizations.
+
+Intellectual lineage: Émile Picard supervised Julia; Fatou independently developed the tame/wild decomposition; Mandelbrot later popularized its visual study. These connections are explicit in the calendar.
+
+License note: Copyright notice only; no general reuse license. This is paraphrased and no item-specific CC mark appears.

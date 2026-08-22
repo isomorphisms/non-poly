@@ -1,0 +1,20 @@
+Title: Fibonacci Generating Function — a rational encoding of the sequence
+
+Function: With F_0=0, F_1=1, and F_n=F_(n-1)+F_(n-2),
+    f(z) = sum_(n=0 to infinity) F_n z^n
+         = z / (1-z-z^2).
+Its poles are z=1/phi and z=-(1+1/phi), where phi=(1+sqrt(5))/2, and it has a zero at z=0.
+
+Construction: Either sum the power series inside its disk of convergence or evaluate the rational expression directly, then color by phase and modulus. The two poles are where the denominator vanishes; the nearer pole, 1/phi, fixes the series radius of convergence.
+
+Non-polynomial status: The generating function is rational with a nonconstant denominator and two poles, so it is not a polynomial even though its coefficients are integers.
+
+Calendar: January 2018; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=4 ; page title “A Generating Function for the Fibonacci Sequence”; featured thinker Leonardo Pisano, called Fibonacci.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Laurence E. Sigler, Fibonacci’s Liber Abaci: A Translation into Modern English of Leonardo Pisano’s Book of Calculation (Springer, 2002), [publisher record](https://link.springer.com/book/10.1007/978-1-4613-0079-3); and Keith Devlin, The Man of Numbers, [MAA excerpt/PDF](https://www.maa.org/external_archive/devlin/Fibonacci.pdf). The page also points back to Complex Beauties, September 2012.
+
+Intellectual lineage: The calendar begins with Fibonacci’s rabbit problem, then notes Leonhard Euler’s systematic use of power series to encode sequences and Pierre-Simon Laplace’s later term “generating function.”
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

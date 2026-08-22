@@ -1,0 +1,17 @@
+Title: Runge-style rational approximation of colored regions
+
+Function: For the unit-disk model, g(z)=c when |z|<1 and g(z)=1 when |z|>=1, where c=exp(0.625*2*pi*i). For 1<=k<=n set a_k=exp((k+0.625)*2*pi*i/n), b_k=exp(2*pi*i*k/n), and f_n(z)=product_{k=1}^n (a_k-z)/(b_k-z). The inset uses n=20.
+
+Construction: Place n poles b_k equally around a region boundary and interlace zeros a_k at 0.625 of each counterclockwise arc. Their quotient product has approximately phase c inside and phase 1 outside. For a multicolor image, repeat the boundary construction for each constant-color region and multiply the rational factors. The tree, star, and candle boundaries and their individual n values are not printed, so the exact composite portrait is unavailable.
+
+Non-polynomial status: Rational and non-polynomial: every factor has a boundary pole. The piecewise-constant target g is also not a polynomial or even analytic across the boundary.
+
+Calendar: December 2014; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=26 ; page title "Runge's Approximation Theorem"; featured thinker Carl David Tolme Runge.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: Carl Runge, "Zur Theorie der Eindeutigen Analytischen Functionen," Acta Mathematica 6 (1885), 229-244, https://doi.org/10.1007/BF02400416. Elias Wegert, "Complex Functions and Images," Computational Methods and Function Theory 13 (2013), 3-10, https://doi.org/10.1007/s40315-013-0007-1. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: The calendar names Karl Weierstrass and Ernst Kummer as Runge's doctoral mentors and Martin Wilhelm Kutta as his later collaborator. Wegert's cited article is sole-authored; the 2014 calendar itself credits Gunter Semmler, Pamela Gorkin, and Ulrich Daepp alongside Wegert.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

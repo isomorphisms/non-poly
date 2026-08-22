@@ -1,0 +1,21 @@
+Title: Cantor Bouquet — an exponential iterate
+
+Function: The exponential family is
+    f_lambda(z)=lambda exp(z).
+For 0<lambda<1/e its Julia set is a Cantor bouquet. The cover instead uses
+    lambda=1/e+1/50
+and plots the 22nd iterate f_lambda^22, rotated by 90 degrees.
+
+Construction: Starting at each complex pixel, apply z <- lambda exp(z) twenty-two times, color the final value by phase and modulus, and rotate the completed image by a quarter-turn. At the cover parameter the orbit of zero escapes and the Julia set is all of C, but finite iterates retain bouquet-like visual structure.
+
+Non-polynomial status: The base map is transcendental entire, and every positive iterate remains transcendental rather than polynomial.
+
+Calendar: December 2018; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=26 ; page title “Cantor Bouquet”; featured thinker Georg Cantor.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Robert L. Devaney, “Cantor and Sierpiński, Julia and Fatou: Complex Topology Meets Complex Dynamics,” Notices of the AMS 51 (January 2004), [AMS PDF](https://www.ams.org/notices/200401/fea-devaney.pdf); and Herbert Meschkowski, Georg Cantor: Leben, Werk und Wirkung (Bibliographisches Institut, 1983).
+
+Intellectual lineage: The calendar joins Cantor’s topology of totally disconnected sets to the Fatou–Julia theory of transcendental dynamics through Devaney’s exposition. Cantor’s own network named on the page includes Karl Weierstrass, Ernst Kummer, Richard Dedekind, Hermann Amandus Schwarz, Gösta Mittag-Leffler, and Leopold Kronecker.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

@@ -1,0 +1,33 @@
+Title
+Compositions of Nevanlinna functions
+
+Function
+Inset: f(z) = tan(i+exp(i z)).
+
+Cover: g(z) = exp(i*pi/3) + exp(i*tan(z)).
+
+Construction
+Compose standard maps of the upper half-plane whose imaginary parts remain nonnegative, then analytically continue the resulting formulas where possible. The cover adds a fixed point in the upper half-plane to an exponential of i times tan(z).
+
+Non-polynomial status
+Transcendental meromorphic compositions.
+
+Calendar
+- Month: August 2024
+- Featured mathematician: Rolf Nevanlinna
+- Image: Calendar 2024, PDF page 17: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=17
+- Explanation: Calendar 2024, PDF page 18: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=18
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- Lars Ahlfors, Rolf Nevanlinna in memoriam: https://doi.org/10.1007/BF02392347
+- Nevanlinna's value-distribution theory and integral representation of Herglotz-Nevanlinna functions are the mathematical sources described.
+
+Intellectual lineage
+Rolf Nevanlinna worked under Ernst Lindelöf; Lars Ahlfors was Nevanlinna's student and memorialist. The function class is also associated with Gustav Herglotz.
+
+License note
+No calendar-wide reuse license was found. The prose is independently paraphrased.

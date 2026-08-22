@@ -1,0 +1,17 @@
+Title: Fejér-Jackson-Grönwall Trigonometric Sum
+
+Function: s_10(z) = sum_{k=1}^{10} sin(kz)/k.
+
+Construction: For each complex z, sum the first ten harmonics with reciprocal-frequency weights. The portrait extends the familiar real trigonometric sum to the complex plane.
+
+Non-polynomial status: This is a finite trigonometric polynomial but not an algebraic polynomial in z; as a function of z it is entire and transcendental because of the sine terms.
+
+Calendar: May 2019; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=12 ; page title “A Trigonometric Sum”; featured thinker Thomas Hakon Grönwall.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Grönwall, “Über die Gibbssche Erscheinung und die trigonometrischen Summen sin x + 1/2 sin 2x + ...,” Mathematische Annalen 72 (1912), https://doi.org/10.1007/BF01667325 ; Dunham Jackson, “Über eine trigonometrische Summe,” Rendiconti del Circolo Matematico di Palermo 32 (1911), 257–262; Fejér's 1910 conjecture. A stable primary link for Jackson's paper was not verified.
+
+Intellectual lineage: The calendar explicitly joins Fejér's conjecture, Jackson's proof, Grönwall's refinement, and the Gibbs phenomenon. No additional paper-cited thinkers were verified.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. The prose is paraphrased and the short formula transcribed; no item-specific CC mark appears.

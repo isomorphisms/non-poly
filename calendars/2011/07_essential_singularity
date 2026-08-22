@@ -1,0 +1,17 @@
+Title: Exponential essential singularity
+
+Function: f(z) = exp(1/z), with an essential singularity at z = 0.
+
+Construction: For every nonzero z, take its reciprocal and exponentiate. Along rays approaching zero the real part of 1/z can tend to positive or negative infinity, making the modulus explode or collapse, while the imaginary part rotates the phase increasingly fast.
+
+Non-polynomial status: Transcendental with an essential singularity. Its Laurent series sum_{n=0}^infinity z^(-n)/n! has infinitely many negative powers, which no polynomial or rational function can have.
+
+Calendar: July 2011; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=16 ; page title “Growth and singularities”; featured thinker Charles Émile Picard.
+
+Attribution: Elias Wegert and Gunter Semmler.
+
+Sources cited by the calendar: The month invokes Picard’s theorem that near an essential singularity every complex value, with at most one exception, occurs infinitely often, but gives no original-paper citation. General references: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Picard is the explicit source; the text also places the result in the classification of removable singularities, poles, and essential singularities. No citation chain is printed.
+
+License note: Copyright notice only; no calendar-wide license. Paraphrase, with no item-specific CC mark.

@@ -1,0 +1,21 @@
+Title: The Hilbert Operator — reconstructing an analytic function from boundary phase
+
+Function: On the unit circle, the displayed Hilbert operator is
+    H v(e^(i tau)) = (1/(2 pi)) integral from 0 to 2 pi of v(e^(i sigma)) cot((sigma - tau)/2) d sigma.
+Given a continuous real phase angle phi, set on the boundary
+    f = exp(H phi + i phi).
+Under the stated regularity assumptions, these boundary values extend analytically to the disk.
+
+Construction: Supply phi around the unit circle. Apply the singular integral H to obtain the compatible logarithmic magnitude H phi, combine magnitude and phase as exp(H phi+i phi), analytically extend inward, and color by argument. The calendar radially extends the phase outside the disk. Numerically, the cotangent singularity requires a principal-value or equivalent Fourier implementation.
+
+Non-polynomial status: The exponential of a singular integral is transcendental in general.
+
+Calendar: March 2015; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=8 ; page title “The Hilbert Operator”; featured thinker David Hilbert.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Bernhard Riemann’s 1851 thesis, [Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse](https://gdz.sub.uni-goettingen.de/id/DE-611-HS-3206233), and David Hilbert’s 1904 work on linear integral equations; the first communication is catalogued by [EuDML](https://eudml.org/doc/58572).
+
+Intellectual lineage: The calendar frames Hilbert’s formula as a rigorous advance on Riemann’s program of characterizing analytic functions by boundary and transmission data. It also invokes Cauchy’s integral formula for uniqueness from boundary values.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

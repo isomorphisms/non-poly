@@ -1,0 +1,36 @@
+Title
+Derivative of a root-singular Hardy-space function
+
+Function
+Let w_k be the n-th roots of unity. Define
+f(z) = z^m sum_(k=0)^(n-1) (1-w_k z)^(-1/2),
+
+f'(z) = m z^(m-1) sum_(k=0)^(n-1) (1-w_k z)^(-1/2)
+        + (z^m/2) sum_(k=0)^(n-1) w_k (1-w_k z)^(-3/2).
+
+The cover uses n = 4, m = 2, with principal square roots.
+
+Construction
+Place algebraic square-root singularities at the reciprocal roots of unity, sum their principal branches inside the unit disk, multiply by z^m, and differentiate term by term.
+
+Non-polynomial status
+Algebraic and non-polynomial because of the fractional powers.
+
+Calendar
+- Month: April 2023
+- Featured mathematician: Josephine Mitchell
+- Image: Calendar 2023, PDF page 9: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=9
+- Explanation: Calendar 2023, PDF page 10: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=10
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- Kyong T. Hahn and Josephine M. Mitchell, Representation of linear functionals in Hp spaces over bounded symmetric domains in C^N, Journal of Mathematical Analysis and Applications 56 (1976), 379-396: https://www.sciencedirect.com/science/article/pii/0022247X76900512
+
+Intellectual lineage
+The page traces Hardy spaces to Marcel Riesz and G. H. Hardy, and the derivative embedding to Hardy and John Littlewood; Mitchell and Hahn generalized the theory to bounded symmetric domains.
+
+License note
+No calendar-wide reuse license was found. This is a new paraphrase.

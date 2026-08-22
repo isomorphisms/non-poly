@@ -1,0 +1,17 @@
+Title: Luzin-Privalov Boundary Example
+
+Function: The calendar specifies a holomorphic f on D whose nontangential boundary modulus r(φ)=|f(e^(iφ))| is constant on successive subarcs and rises monotonically from 10^-80 to 1 as 0≤φ<2π. It does not print f or the subarc data.
+
+Construction: A standard implementable realization, inferred rather than printed, is the outer function f(z)=C exp[(1/(2π)) integral_0^(2π) ((e^(it)+z)/(e^(it)-z)) log r(t) dt], with r the desired positive step function. The exact step values, endpoints, and C used for the cover are omitted.
+
+Non-polynomial status: A function with the stated nonconstant, discontinuous nontangential boundary modulus cannot be an algebraic polynomial; the outer-function realization is transcendental on D.
+
+Calendar: September 2019; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=20 ; page title “The Luzin-Privalov Uniqueness Theorem”; featured thinkers Nikolai Luzin and Ivan Privalov.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Luzin and Privalov, “Sur l'unicité et la multiplicité des fonctions analytiques,” Annales scientifiques de l'École Normale Supérieure 42 (1925), 143–191, https://doi.org/10.24033/asens.763 and https://www.numdam.org/articles/10.24033/asens.763/ .
+
+Intellectual lineage: The verified primary source is the joint Luzin-Privalov paper. Its full bibliography was not exhaustively inspected, so no additional cited thinkers are asserted.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This file clearly separates the calendar's specification from an inferred standard construction and paraphrases the prose; no item-specific CC mark appears.

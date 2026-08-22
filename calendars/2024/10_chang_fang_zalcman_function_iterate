@@ -1,0 +1,37 @@
+Title
+Twenty-third iterate of the Chang-Fang-Zalcman rational function f2
+
+Function
+F(z) = exp(i*pi/3) f_2^23(z),
+where f_2 is the explicit rational function in the non-normal-family construction of Jianming Chang, Mingliang Fang, and Lawrence Zalcman, and f_2^23 denotes compositional iteration.
+
+Construction
+Take the k = 2 member of the cited rational family, extend it to the Riemann sphere, compose it with itself 23 times, and multiply the values by exp(i*pi/3) to rotate the phase palette.
+
+Non-polynomial status
+Rational and non-polynomial.
+
+Reproduction gap
+The calendar deliberately refers readers to Wegert's article and does not print f_2. The exact base formula must therefore be taken from the linked primary/source exposition before implementation; this file does not invent coefficients absent from the calendar.
+
+Calendar
+- Month: October 2024
+- Featured mathematician: Paul Montel
+- Image: Calendar 2024, PDF page 21: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=21
+- Explanation: Calendar 2024, PDF page 22: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=22
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Source exposition and cover computation: Elias Wegert.
+- Original construction: Jianming Chang, Mingliang Fang, and Lawrence Zalcman.
+
+Sources cited by the calendar
+- Elias Wegert, About the Cover: Non-normal Families and Attracting Fixed Points: https://doi.org/10.1007/s40315-023-00479-3
+- Jianming Chang, Mingliang Fang, and Lawrence Zalcman, Normality and attracting fixed points: https://doi.org/10.1112/blms/bdn056
+- Jianming Chang and Mingliang Fang, Normal families and fixed points: https://doi.org/10.1007/BF02791508
+
+Intellectual lineage
+Paul Montel introduced normal families; Émile Borel supervised Montel. Chang, Fang, and Zalcman used this theory to construct non-normal meromorphic families with attracting fixed points.
+
+License note
+No calendar-wide reuse license was found. The description is paraphrased; no publisher prose is reproduced.

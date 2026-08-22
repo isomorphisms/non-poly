@@ -1,0 +1,36 @@
+Title
+Five-passband Stiefel rational filter
+
+Function
+F(z) = 1/2-G(z),
+where G is the real rational transfer function solving the bounded-degree minimax separation problem on a finite union E = E_plus union E_minus of passbands and stopbands.
+
+Construction
+Choose the real frequency bands, prescribe which are pass and stop bands, and solve the best uniform rational approximation problem using the algebraic-curve extension of Zolotarev theory. The calendar's G has five passbands; subtracting it from 1/2 makes the two desired levels phase-distinct.
+
+Non-polynomial status
+Rational and non-polynomial.
+
+Reproduction gap
+The page does not publish the five interval endpoints, degree, or coefficients of G used for the portrait.
+
+Calendar
+- Month: July 2024
+- Featured mathematician: Eduard Stiefel
+- Image: Calendar 2024, PDF page 15: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=15
+- Explanation: Calendar 2024, PDF page 16: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=16
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Monthly contribution: Andrei Bogatyrev.
+
+Sources cited by the calendar
+- Eduard Stiefel, Le problème d'approximation dans la théorie des filtres électriques, Colloque sur l'Analyse Numérique 18 (1961), 81-87.
+- R. A.-R. Amer and H. R. Schwarz, Contributions to the approximation problem of electrical filters (1964).
+- Andrei Bogatyrev, Chebyshev representation of rational functions: https://doi.org/10.1070/SM2010v201n11ABEH004123
+
+Intellectual lineage
+Yegor Zolotarev solved the two-band problem; Wilhelm Cauer built elliptic filters from it; Stiefel and Schwarz moved to genus-two, three-band geometry; Bogatyrev generalized the algebraic-curve method to many bands.
+
+License note
+No calendar-wide reuse license was found. The description is a new paraphrase.

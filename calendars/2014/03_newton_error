@@ -1,0 +1,17 @@
+Title: Five-step Newton error for z^5=1
+
+Function: For f(z)=z^5-1, define N(z)=z-f(z)/f'(z)=z-(z^5-1)/(5z^4). The plotted error as a function of the initial value is E_5(z)=N(N(N(N(N(z)))))-1.
+
+Construction: Start at z_0=z, apply z_{k+1}=z_k-(z_k^5-1)/(5z_k^4) five times, and subtract the selected root 1. The calendar first illustrates Newton basins with z^3-1, but the monthly portrait explicitly switches to z^5-1. Near z=1 each iteration squares the error, so E_5 has a zero of order 2^5=32 there.
+
+Non-polynomial status: Rational. N has a pole at zero and its iterates retain denominators, so E_5 is not a polynomial even though the equation being solved is polynomial.
+
+Calendar: March 2014; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=8 ; page title "Newton's Method"; featured thinker Thomas Simpson.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The page gives no paper or book citation. It credits Simpson with the general iterative formula, says Newton described only a special equation, and notes that Johannes Kepler gave a simpler precursor of Simpson's integration rule in 1615. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Thomas Simpson, Isaac Newton, and Johannes Kepler are the explicit historical chain on the page. No original edition or paper was specified, so none is silently inferred.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

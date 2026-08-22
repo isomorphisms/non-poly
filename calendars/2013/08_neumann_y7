@@ -1,0 +1,21 @@
+Title: Neumann function Y_7
+
+Function: For positive integer n,
+Y_n(z)=(2/pi)*(gamma+log(z)-log(2))*J_n(z)
+ -(2^n/(pi*z^n))*sum_{k=0}^{n-1} [(n-k-1)!/(4^k*k!)]*z^(2*k)
+ -(1/pi)*sum_{k=0}^{infinity} (-1)^k*(H_k+H_{k+n})*z^(2*k+n)/[2^(2*k+n)*k!*(n+k)!].
+Here gamma is Euler’s constant and H_n=sum_{k=1}^n 1/k. The featured order is n=7, with the principal log branch.
+
+Construction: Evaluate J_7 and the two displayed sums, using principal log(z) with its cut on the negative real axis. Near zero, use a special-function implementation or carefully scaled series because the z^-7 term dominates.
+
+Non-polynomial status: Meromorphic/branch-sensitive transcendental Bessel function of the second kind, with a pole-like singularity at zero and a logarithmic branch cut.
+
+Calendar: August 2013; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/jnhgnlx1oiyr4aufznh5s/cal13.pdf?dl=0&rlkey=57l4r0uq1p5kyyew264k607ud#page=18 ; page title “Neumann Functions”; featured thinker Carl Gottfried Neumann.
+
+Attribution: Elias Wegert and Gunter Semmler; English translation by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: It explicitly refers to Complex Beauties October 2012 for Bessel’s equation and J_n, and May 2011 for the logarithm’s branch cut. No original Neumann publication is cited.
+
+Intellectual lineage: Bessel supplies the differential equation and first solution J_n; Neumann supplies the independent second-kind solution. The biography names Neumann’s work on potential theory, boundary conditions, Neumann series, and Mathematische Annalen.
+
+License note: Copyright notice only; no general reuse license. This is paraphrased and no item-specific CC mark appears.

@@ -1,0 +1,17 @@
+Title: Principal logarithm composed with the exponential
+
+Function: f(z) = Log(exp(z)), where for w = r*exp(i*phi) with -pi < phi <= pi, Log(w) = ln(r) + i*phi.
+
+Construction: Compute exp(z), then take the principal argument in (-pi,pi] and the real logarithm of the modulus. This folds every horizontal strip of height 2*pi back to the principal sheet, so Log(exp(z)) equals z only in the principal strip and jumps across its boundaries.
+
+Non-polynomial status: Transcendental and branch-dependent. The principal logarithm has a branch cut; its composition with exp is piecewise analytic rather than a global polynomial.
+
+Calendar: May 2011; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=12 ; page title “The complex logarithm”; featured thinker Gottfried Wilhelm Leibniz.
+
+Attribution: Elias Wegert and Gunter Semmler.
+
+Sources cited by the calendar: No formal bibliography is given. The explanation identifies the Bernoulli-Leibniz controversy, Euler’s 1749 clarification, and Riemann surfaces. General phase-plot references are https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Johann Bernoulli, Leibniz, Euler, and Riemann are explicitly named. Because no original letters or papers are identified, no more detailed citation lineage is asserted.
+
+License note: Copyright notice only; no general reuse license. The wording here is original paraphrase and no item-specific CC mark appears.

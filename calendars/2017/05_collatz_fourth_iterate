@@ -1,0 +1,22 @@
+Title: Collatz 3n+1 — a complex extension
+
+Function: The integer map is
+    T(n) = n/2                 when n is even,
+           3n+1                when n is odd.
+The displayed analytic extension is
+    F(z) = [2 + 7z - (2 + 5z) cos(pi z)] / 4.
+The cover is a close-up of a phase portrait of the fourth iterate F^4.
+
+Construction: Implement F directly, compose it with itself four times, and phase-plot the result on the cover window. For integer inputs, cos(pi n)=(-1)^n, so F agrees with the two branches of T.
+
+Non-polynomial status: F contains cosine and is an entire transcendental function; F^4 is also non-polynomial.
+
+Calendar: May 2017; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=12 ; page title “Lothar Collatz’s 3n + 1 Problem”; featured thinker Lothar Collatz.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: The page cites the web essay “The Collatz Fractal,” http://yozh.org/2012/01/12/the_collatz_fractal (accessed by the calendar authors in August 2016), but cites no original research paper for this interpolation.
+
+Intellectual lineage: The calendar attributes the 1937 problem to Lothar Collatz and places the complex interpolation in the tradition of holomorphic dynamics. The exact origin of this particular formula was not verified from a primary paper, so none is asserted.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

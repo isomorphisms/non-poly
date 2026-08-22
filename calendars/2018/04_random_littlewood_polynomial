@@ -1,0 +1,19 @@
+Title: Littlewood Polynomials — zeros of a random sign polynomial
+
+Function: A Littlewood polynomial is
+    P(z) = sum_(k=0 to n) a_k z^k,    a_k in {-1,+1}.
+The cover uses degree n=50 with randomly selected signs. The 51 coefficients and random seed are not printed, so the exact cover polynomial is unavailable.
+
+Construction: Draw 51 independent signs, form P, find all of its complex roots, and phase-plot P. To reproduce the broader zero cloud shown in the discussion, enumerate all 2^(n+1) sign strings for a feasible smaller n and overlay their roots.
+
+Non-polynomial status: The featured function is a polynomial. It is included because its coefficient restriction and collective zero geometry are the subject; this month is therefore an explicit polynomial exception rather than a non-polynomial example.
+
+Calendar: April 2018; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=10 ; page title “Littlewood Polynomials”; featured thinker John Edensor Littlewood.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Peter Borwein and Tamás Erdélyi, “On the Zeros of Polynomials with Restricted Coefficients,” Illinois Journal of Mathematics 41 (1997), [DOI](https://doi.org/10.1215/ijm/1256068987); and Guillermo P. Reyna and Steven B. Damelin, “On the Structure of the Littlewood Polynomials and Their Zero Sets,” [arXiv](https://arxiv.org/abs/1504.08058).
+
+Intellectual lineage: The cited literature places restricted-coefficient zero questions in a line that includes André Bloch and George Pólya; the calendar centers Littlewood and also notes his long collaboration with G. H. Hardy.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

@@ -1,0 +1,23 @@
+Title: Bergman Kernel — analytic-element collocation
+
+Function: On the unit disk D with normalized area measure dA,
+    K_w(z)=(1-z conjugate(w))^(-2).
+The Bergman-space Toeplitz equation is
+    T(a)f(z) = integral_D a(w)(1-z conjugate(w))^(-2)f(w)dA(w)=g(z).
+An n-term approximation is
+    f_n(z)=sum_(j=1 to n) x_j K_(z_j)(z),
+with coefficients fixed by (T(a)f_n)(z_j)=g(z_j). The cover is a linear combination of seven kernels, but its seven nodes and coefficients are not printed.
+
+Construction: Select seven nodes in D and complex weights, evaluate each rational kernel on the image grid, sum them, and phase-plot the result. For the solver described on the page, choose z_j as roots of z^n-r for fixed 0<r<1 and solve the stated n-by-n collocation system. The omitted seven-node data prevent exact cover reconstruction.
+
+Non-polynomial status: For nonzero w, K_w is rational with a second-order pole at 1/conjugate(w), outside the unit disk; a nontrivial finite sum is rational, not generally polynomial.
+
+Calendar: October 2018; image PDF page 21; explanation PDF page 22; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=22 ; page title “The Bergman Kernel (by Albrecht Böttcher)”; featured thinker Stefan Bergman.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest text and construction by Albrecht Böttcher, who credits joint convergence work with Hartmut Wolf.
+
+Sources cited by the calendar: Steven G. Krantz, “Mathematical Anecdotes,” The Mathematical Intelligencer 12 (1990), no. 4, 32–38, [DOI](https://doi.org/10.1007/BF03024029). The page mentions Böttcher and Wolf’s convergence result but gives no paper title; that original paper could not be identified reliably from the calendar alone.
+
+Intellectual lineage: Bergman introduced the kernel in 1922 after doctoral work with Richard von Mises. The page contrasts Bergman-space collocation with Hardy-space Toeplitz equations and Wiener–Hopf factorization.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

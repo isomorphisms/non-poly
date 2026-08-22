@@ -1,0 +1,17 @@
+Title: Brouwer Fixed Point in a Blaschke Iterate
+
+Function: B(z)=[(z-.9i)(z+.9i)(z-.9)^2(z-.9e^(2πi/3))(z-.9e^(4πi/3))]/[(1+.9iz)(1-.9iz)(1-.9z)^2(1-.9e^(2πi/3)z)(1-.9e^(4πi/3)z)]. The cover plots B^∘3(z)-z.
+
+Construction: Evaluate the displayed finite Blaschke product, compose it with itself three times, and subtract the starting value z. Zeros of the result are fixed points of the third iterate.
+
+Non-polynomial status: B is rational and B^∘3-z remains rational (its numerator after clearing denominators has high degree); it is not a polynomial as displayed.
+
+Calendar: February 2020; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=6 ; page title “The Brouwer Fixed-Point Theorem”; featured thinker L. E. J. Brouwer.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Complex Beauties March 2012 on finite Blaschke products; Brouwer, “Über Abbildung von Mannigfaltigkeiten,” Mathematische Annalen 71 (1911), https://doi.org/10.1007/BF01456931 ; and the MacTutor biography.
+
+Intellectual lineage: Brouwer's topological degree and fixed-point work are the stated mathematical lineage. The calendar also mentions the later use of fixed points in Nash equilibrium, but cites no Nash paper.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. The prose is paraphrased and the rational formula transcribed; no item-specific CC mark appears.

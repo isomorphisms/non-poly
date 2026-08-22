@@ -1,0 +1,17 @@
+Title: Poisson Distribution Cumulative Function
+
+Function: F_z(10)=exp(-z) sum_{k=0}^{10} z^k/k!.
+
+Construction: Treat the Poisson parameter as complex, evaluate the degree-ten truncated exponential polynomial, and multiply by exp(-z). For positive real z this is the probability P(X≤10) for a Poisson random variable.
+
+Non-polynomial status: The finite sum is polynomial, but its exponential prefactor makes F_z(10) entire transcendental.
+
+Calendar: June 2020; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=14 ; page title “The Poisson Distribution”; featured thinker Siméon Denis Poisson.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Poisson, Recherches sur la probabilité des jugements en matière criminelle et en matière civile (1837), BnF record https://catalogue.bnf.fr/ark:/12148/cb31129269s and scan https://www.hist-math.fr/textes/Poisson1837_ProbabiliteJugements.pdf .
+
+Intellectual lineage: The calendar derives the named distribution from Poisson's probability work and notes its later role in the Poisson process. The cited 1837 book's full reference trail was not inspected.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but gives no calendar-wide reuse license. This file paraphrases the explanation and transcribes the formula; no item-specific CC mark appears.

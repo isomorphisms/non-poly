@@ -1,0 +1,24 @@
+Title: Meijer G-Functions — G(5i,1/2; -5i,-1/2 | z)
+
+Function: The modern definition displayed is
+    G_pq^(m,n)(a_1,...,a_p; b_1,...,b_q | z)
+      = (1/(2 pi i)) integral_L
+        [product_(j=1)^m Gamma(b_j-s) product_(j=1)^n Gamma(1-a_j+s)]
+        /[product_(j=m+1)^q Gamma(1-b_j+s) product_(j=n+1)^p Gamma(a_j-s)]
+        z^s ds.
+The cover plots
+    G_2,2^(1,1)(5i, 1/2; -5i, -1/2 | z).
+
+Construction: Select a Mellin–Barnes contour L separating the relevant gamma-pole families, fix a branch of z^s, and numerically integrate or evaluate by residue expansions. The page warns that parameter-dependent contour changes can introduce jumps, in addition to ordinary branch cuts.
+
+Non-polynomial status: A Mellin–Barnes transcendental function; the family contains many simpler special functions but this example is not a polynomial.
+
+Calendar: July 2016; image PDF page 15; explanation PDF page 16; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=16 ; page title “Meijer G-Functions”; featured thinker Cornelis Simon Meijer.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: R. Beals and J. Szmigielski, “Meijer G-Functions: A Gentle Introduction,” Notices of the AMS 60 (2013), pp. 866–872, [AMS PDF](https://www.ams.org/notices/201307/rnoti-p866.pdf); F. Bornemann, D. Laurie, S. Wagon, and J. Waldvogel, The SIAM 100-Digit Challenge, Chapter 9, [SIAM book page](https://epubs.siam.org/doi/book/10.1137/1.9780898717936). The page identifies Meijer’s originating 1936 series definition.
+
+Intellectual lineage: The integrand is built from Euler gamma functions and Barnes-type contour integrals, while Meijer’s class extends generalized hypergeometric functions and is closed under many transforms.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

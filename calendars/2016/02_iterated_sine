@@ -1,0 +1,20 @@
+Title: Iteration of Functions — twentieth iterated sine
+
+Function: Define
+    f_0(z) = z,
+    f_(n+1)(z) = (1 + 0.2 i) sin(f_n(z)).
+The calendar plots f_20 as a function of the initial point z.
+
+Construction: For every pixel’s complex coordinate, start w=z and repeat w=(1+0.2i)sin(w) twenty times. Color the final value by phase and mark values exceeding the numeric range as black. The first three iterates shown on the explanation page are useful implementation checks.
+
+Non-polynomial status: The seed map contains sine and is entire transcendental; every positive iterate remains transcendental.
+
+Calendar: February 2016; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=6 ; page title “Iteration of Functions”; featured thinker Pierre Fatou.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Gaston Julia, “Mémoire sur l’itération des fonctions rationnelles” (1918), [Numdam scan](https://www.numdam.org/item/JMPA_1918_8_1__47_0/); Pierre Fatou’s 1919–1920 work and “Sur l’itération des fonctions transcendantes entières,” [DOI](https://doi.org/10.1007/BF02559517); John Hubbard in The Mandelbrot Set: Theme and Variations (Cambridge, 2000); Michèle Audin, Fatou, Julia, Montel (Springer, 2011), [publisher page](https://link.springer.com/book/10.1007/978-3-642-17854-2).
+
+Intellectual lineage: Fatou and Julia built on Paul Montel’s normal-family theorem. The calendar also names Schröder, Kœnigs, Böttcher, and Lattès among early iteration theorists and quotes Hubbard on the field’s later revival.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

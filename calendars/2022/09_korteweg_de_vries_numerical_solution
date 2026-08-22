@@ -1,0 +1,37 @@
+Title
+Numerical periodic solution of the Korteweg-de Vries equation
+
+Function
+u_t + 6u u_x + u_xxx = 0.
+
+The calendar phase-colors exp(i u(x,t)) after identifying the plotting coordinates with z = x+i t.
+
+Construction
+Solve the KdV initial-value problem on a periodic spatial interval, evaluate u on an x,t grid, map the real solution through exp(iu), and color the result by phase. The calendar reports a MATLAB/Chebfun computation but does not print the complete initial condition and numerical parameters.
+
+Non-polynomial status
+The visualization function exp(iu) is non-polynomial. It is generally not holomorphic in z because u is a real PDE solution depending separately on x and t.
+
+Reproduction gap
+The governing equation and rendering transform are specified, but the exact initial data and discretization needed to reproduce the calendar image are absent from the page.
+
+Calendar
+- Month: September 2022
+- Featured mathematicians: Diederik Korteweg and Gustav de Vries
+- Image: Calendar 2022, PDF page 19: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=19
+- Explanation: Calendar 2022, PDF page 20: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=20
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- D. J. Korteweg and G. de Vries, On the Change of Form of Long Waves advancing in a Rectangular Canal, and on a New Type of Long Stationary Waves: https://doi.org/10.1080/14786449508620739
+- Clifford Gardner, John Greene, Martin Kruskal, and Robert Miura, Method for Solving the Korteweg-de Vries Equation: https://doi.org/10.1103/PhysRevLett.19.1095
+- A historical account cited by the calendar: https://arxiv.org/abs/0710.5227
+
+Intellectual lineage
+The calendar traces the equation through Boussinesq, Korteweg and de Vries, then the inverse-scattering solution of Gardner, Greene, Kruskal, and Miura.
+
+License note
+No calendar-wide reuse license was found. This is a paraphrase.

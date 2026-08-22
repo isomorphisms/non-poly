@@ -1,0 +1,36 @@
+Title
+Deep iterate near a Misiurewicz parameter
+
+Function
+f_c(z) = z^2+c.
+
+The cover is a phase portrait of the 270th iterate f_c composed with itself 270 times, viewed near a Misiurewicz point.
+
+Construction
+Choose a parameter c for which the critical point 0 is strictly preperiodic, repeatedly apply z -> z^2+c 270 times, then zoom near the corresponding parameter/dynamical feature. The page explains the asymptotic self-similarity but does not print the exact c or viewing window.
+
+Non-polynomial status
+Polynomial-only at every finite iterate. The non-elementary object motivating the image is the limiting Julia/Mandelbrot geometry, not a separate non-polynomial formula.
+
+Reproduction gap
+The exact Misiurewicz parameter, viewport, and coloring normalization are not supplied.
+
+Calendar
+- Month: December 2022
+- Featured mathematician: Tan Lei
+- Image: Calendar 2022, PDF page 25: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=25
+- Explanation: Calendar 2022, PDF page 26: https://www.dropbox.com/scl/fi/a8xmnc45u2zyqakxniqns/calendar2022eng_s.pdf?dl=0&rlkey=st69lljiil71sojz2ftzfwovz#page=26
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- Tan Lei, Similarity between the Mandelbrot set and Julia sets: https://doi.org/10.1007/BF02098448
+- Full text at Project Euclid: https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-134/issue-3/Similarity-between-the-Mandelbrot-set-and-Julia-sets/cmp/1104201823.full
+
+Intellectual lineage
+Tan Lei's theorem builds on Adrien Douady and John Hubbard's theory of polynomial dynamics and the Mandelbrot set.
+
+License note
+No calendar-wide reuse license was found. The explanation here is a new paraphrase.

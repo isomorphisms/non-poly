@@ -1,0 +1,33 @@
+Title
+Arctangent Taylor polynomial
+
+Function
+arctan(z) = sum_(k=0)^infinity (-1)^k z^(2k+1)/(2k+1), for |z| < 1.
+
+The calendar renders the partial sum s_201.
+
+Construction
+Expand 1/(1+z^2) as a geometric series and integrate term by term with zero constant. For the image, retain terms through degree 201 and phase-color the resulting polynomial on the stated square.
+
+Non-polynomial status
+The analytic arctangent is transcendental and branch-valued outside a chosen domain. The pictured Taylor partial sum is polynomial.
+
+Calendar
+- Month: January 2023
+- Featured mathematician: James Gregory
+- Image: Calendar 2023, PDF page 3: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=3
+- Explanation: Calendar 2023, PDF page 4: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=4
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- No separate guest author is named for this month.
+
+Sources cited by the calendar
+- Ranjan Roy, The discovery of the series formula for pi by Leibniz, Gregory and Nilakantha: https://doi.org/10.1080/0025570X.1990.11977541
+- The calendar identifies James Gregory's 1671 letter and Nilakantha Somayaji's Tantrasamgraha as historical sources.
+
+Intellectual lineage
+The page credits Madhava of Sangamagrama and Nilakantha in the Kerala school, then Gregory and Gottfried Wilhelm Leibniz in Europe; Abraham Sharp used a related arctangent identity to compute pi.
+
+License note
+No calendar-wide reuse license was found. This is a paraphrase rather than a copy of the monthly essay.

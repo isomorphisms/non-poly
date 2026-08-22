@@ -1,0 +1,19 @@
+Title: Complex Dynamics — the Douady rabbit
+
+Function: Iterate
+    z_(n+1) = f(z_n),    f(z) = z^2 + c.
+The cover uses c = -0.11 + 0.6557 i and a modified phase portrait of f^9. The insets use c approximately 0.122561 + 0.744861 i for the Douady rabbit and include a portrait based on f^100+s with s = 0.3 - 0.5 i.
+
+Construction: For every starting pixel z, apply the quadratic map nine times for the cover, then color the final value by phase with the calendar’s modified magnitude bands. For the rabbit insets, use the second parameter and the stated iterate and shift.
+
+Non-polynomial status: Each finite iterate f^n is a polynomial, including the cover’s f^9. The non-polynomial object is the limiting dynamical partition/Julia set suggested by the portrait, not the finite formula itself.
+
+Calendar: February 2017; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=6 ; page title “Complex Dynamics (by Walter Bergweiler)”; featured thinker Adrien Douady.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest contribution by Walter Bergweiler.
+
+Sources cited by the calendar: The page points back to Complex Beauties, February 2016 (Fatou) and July 2012 (Julia), rather than citing a research paper. It also cites biographical pages for Douady and the Bourbaki seminar.
+
+Intellectual lineage: The calendar traces iteration theory through Ernst Schröder and Gabriel Kœnigs, then Pierre Fatou and Gaston Julia, with later contributions by Hubert Cremer, Carl Ludwig Siegel, Irvine Baker, Dennis Sullivan, Adrien Douady, and John Hubbard.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

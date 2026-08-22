@@ -1,0 +1,17 @@
+Title: Degree-twelve Lagrange interpolation polynomial
+
+Function: For distinct nodes z_1,...,z_n with prescribed values w_1,...,w_n, p(z) = sum_{j=1}^n w_j * product_{1<=k<=n, k!=j} (z-z_k)/(z_j-z_k). The portrait uses n=13, hence a polynomial of degree at most 12; the calendar does not print its thirteen nodes or data values.
+
+Construction: Form one Lagrange basis polynomial for each node, multiply it by that node's prescribed value, and add the terms. This reproduces every pair p(z_j)=w_j. The displayed degree-twelve portrait cannot be reconstructed exactly from the explanation because its interpolation data are omitted.
+
+Non-polynomial status: The featured function is a polynomial, not a non-polynomial example. It is retained as an auxiliary construction that later entries can contrast with rational and transcendental functions.
+
+Calendar: January 2014; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=4 ; page title "Polynomial Interpolation"; featured thinker Edward Waring.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: Edward Waring, "Problems concerning interpolations" (1779), https://doi.org/10.1098/rstl.1779.0008. The page also names Waring's Miscellanea Analytica, later retitled Meditationes Algebraicae, and says Lagrange published the formula sixteen years after Waring and Euler used it in 1783; it gives no titles for those later works. It links to http://www.lucasianchair.org/ and the calendar-wide book https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: Waring's original paper explicitly credits Henry Briggs for an earlier method of differences for interpolating logarithms. The calendar also names Isaac Newton, Joseph-Louis Lagrange, and Leonhard Euler in the formula's history; no stronger dependence is asserted here.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

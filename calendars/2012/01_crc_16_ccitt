@@ -1,0 +1,17 @@
+Title: CRC-16-CCITT generator polynomial
+
+Function: f(z) = 1 + z^5 + z^12 + z^16, shown for |Re(z)| <= 1.4 and |Im(z)| <= 1.4.
+
+Construction: Evaluate the four-term degree-16 polynomial. For the coding application, interpret binary message blocks as polynomials over the field with two elements and take the remainder on division by this generator; the complex phase portrait instead evaluates the same coefficient pattern over C.
+
+Non-polynomial status: Polynomial, degree 16. It is an auxiliary coding polynomial rather than a non-polynomial special function.
+
+Calendar: January 2012; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=4 ; page title “Powers, Polynomials, and Codes”; featured thinker William Wesley Peterson.
+
+Attribution: Calendar credited to Elias Wegert and Gunter Semmler. Page 2 thanks Pamela Gorkin and Ulrich Daepp for help with the English version.
+
+Sources cited by the calendar: The month dates Peterson’s cyclic redundancy codes to 1961. The corresponding primary paper is Peterson and Brown, “Cyclic Codes for Error Detection,” https://doi.org/10.1109/JRPROC.1961.287814. Calendar-wide sources are Wegert and Semmler, https://arxiv.org/abs/1007.2295, and Wegert, https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: The displayed generator is connected explicitly to Peterson and cyclic redundancy coding. The primary paper is coauthored by Daniel T. Brown; the calendar biography does not mention Brown, so he is added here as original-paper coauthor, not as calendar author.
+
+License note: Copyright is asserted for Wegert and Semmler; no calendar-wide reuse license is stated. This is a paraphrase, with no item-specific CC mark.

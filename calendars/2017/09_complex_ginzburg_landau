@@ -1,0 +1,20 @@
+Title: Ginzburg–Landau Equation — spiral-wave evolution
+
+Function: The complex Ginzburg–Landau equation is
+    partial u/partial t = (1+i alpha) Delta u + lambda u
+                            - (1+i beta)|u|^2 u.
+For the cover alpha=0, beta=1.5, t=100, and |x|,|y|<100. The initial function is described only as arbitrary, and lambda is not specified.
+
+Construction: Select lambda, boundary conditions, and a complex initial field; spatially discretize the square and integrate the PDE to time 100 with alpha and beta as printed. Color the resulting complex field by phase and magnitude. The omitted lambda, initial data, boundary conditions, and solver details mean the exact cover cannot be reconstructed from the calendar alone.
+
+Non-polynomial status: The plotted object is a nonlinear PDE solution rather than a polynomial. The term |u|^2u also depends on conjugate(u).
+
+Calendar: September 2017; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=20 ; page title “The Ginzburg-Landau Equation: Pattern Formation”; featured thinker Vitaly Ginzburg.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. The calendar notes that Chebfun, begun by Zachary Battles and Lloyd N. Trefethen, was used for many computations in the 2017 edition.
+
+Sources cited by the calendar: Igor S. Aranson and Lorenz Kramer, “The World of the Complex Ginzburg–Landau Equation,” Reviews of Modern Physics 74 (2002), 99–143, [arXiv](https://arxiv.org/abs/cond-mat/0106115), [DOI](https://doi.org/10.1103/RevModPhys.74.99). It also cites the Nobel biography of Ginzburg.
+
+Intellectual lineage: The review starts from the phenomenological theory of superconductivity developed by Vitaly Ginzburg and Lev Landau and surveys its later role as an amplitude equation for nonlinear waves and pattern formation.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

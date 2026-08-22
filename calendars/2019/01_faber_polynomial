@@ -1,0 +1,17 @@
+Title: Faber Polynomial for a Square
+
+Function: p_36(z), where for a compact set E with simply connected complement and normalized exterior conformal map Φ: Ĉ \ E -> {w: |w| > 1}, p_n is the polynomial part of the Laurent expansion of Φ(z)^n at infinity.
+
+Construction: Take E to be the square shown standing on a vertex, compute its normalized exterior Riemann map Φ (the calendar used the Schwarz-Christoffel MATLAB Toolbox), expand Φ^36 at infinity, and retain the nonnegative powers of z. The calendar does not print the square's scale, map normalization coefficients, or the coefficients of p_36, so those data must be recomputed rather than inferred from the picture.
+
+Non-polynomial status: This is an explicit exception: p_36 is a degree-36 polynomial. Its construction uses the generally non-polynomial conformal map Φ, but the plotted Faber object itself is polynomial.
+
+Calendar: January 2019; image PDF page 3; explanation PDF page 4; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=4 ; page title “Faber Polynomials”; featured thinker Georg Faber.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named for this month.
+
+Sources cited by the calendar: J. H. Curtiss, “Faber Polynomials and Faber Series,” American Mathematical Monthly 78 (1971), 577–596; Tobin Driscoll's Schwarz-Christoffel Toolbox; and biographical sources on Faber. Faber's original paper is “Über polynomische Entwickelungen,” Mathematische Annalen 57 (1903), 389–408, https://doi.org/10.1007/BF01444293 and https://eudml.org/doc/158104 .
+
+Intellectual lineage: The construction rests on the Riemann mapping theorem and Faber's 1903 polynomial expansion. The original paper's bibliography was not exhaustively verified, so no further cited thinkers are asserted.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but supplies no calendar-wide reuse license. This file paraphrases the explanation and transcribes only the mathematical definition needed to implement it; no item-specific CC mark appears.

@@ -1,0 +1,17 @@
+Title: Hankel's 3×3 Functional Determinant
+
+Function: The structural form is H_3(z)=det([[a(z),b(z),c(z)],[b(z),c(z),d(z)],[c(z),d(z),e(z)]]). The calendar says its cover uses the entry functions chosen in Hankel's thesis, but it does not print those five functions.
+
+Construction: Obtain a,b,c,d,e from the cited thesis, form the symmetric constant-antidiagonal matrix, and evaluate its determinant over |Re z|<1.5, |Im z|<1.5. Without the thesis passage or entry functions, the page alone is insufficient to implement the exact cover.
+
+Non-polynomial status: Undetermined from the calendar: a determinant can be polynomial or non-polynomial depending on its entries. The visual alone is not evidence for a classification.
+
+Calendar: April 2021; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=10 ; page title “Hankel Matrices”; featured thinker Hermann Hankel.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Hermann Hankel, Ueber eine besondere Classe der symmetrischen Determinanten (1861), https://www.google.cat/books?id=vHZaAAAAcAAJ ; biographical entry cited at https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/hankel-hermann .
+
+Intellectual lineage: The calendar names Riemann, Weierstrass, Kronecker, Grassmann, Bessel, and the Hilbert matrix in Hankel's mathematical setting. The thesis's own citations were not inspected, so none are claimed as direct sources of this determinant.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This text paraphrases the explanation and does not invent the missing entries; no item-specific CC mark appears.

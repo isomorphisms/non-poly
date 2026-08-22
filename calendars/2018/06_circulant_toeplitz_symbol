@@ -1,0 +1,23 @@
+Title: Toeplitz and Circulant Matrices — polynomial and Laurent symbols
+
+Function: A circulant matrix with first-row data c_0,...,c_(n-1) has symbol
+    f(z)=c_0+c_1 z+...+c_(n-1)z^(n-1),
+and eigenvalues f(omega) at the n-th roots of unity. For n=100 the page sets c_2=2, c_3=3, c_99=1, all other c_j=0, hence
+    f(z)=2z^2+3z^3+z^99.
+It also uses the adjusted Laurent symbol
+    g(z)=z^(-1)+2z^2+3z^3,
+for which f(omega)=g(omega) whenever omega^100=1.
+
+Construction: Build the 100-by-100 circulant from the stated coefficients. Evaluate f at all hundred roots of unity to obtain its eigenvalues, form the characteristic polynomial det(lambda I-C), and plot its zeros together with the curve g(e^(it)), 0<=t<2pi.
+
+Non-polynomial status: f and the characteristic polynomial are polynomials. The adjusted symbol g is a Laurent polynomial, equivalently a rational function with a pole at zero, and is the non-polynomial function traced by the black curve.
+
+Calendar: June 2018; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/e4rix93dq1db5odrhyez6/cal18.pdf?dl=0&rlkey=d9tcp210qhwohtc9rpi6qyobd#page=14 ; page title “Toeplitz and Circulant Matrices”; featured thinker Otto Toeplitz.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Otto Toeplitz, “Zur Theorie der quadratischen und bilinearen Formen von unendlich vielen Veränderlichen,” Mathematische Annalen 70 (1911), 351–376, [EuDML record](https://eudml.org/doc/158501); and Birgit Bergmann, Moritz Epple, and Ruti Ungar (eds.), Transcending Tradition: Jewish Mathematicians in German Speaking Academic Culture (Springer, 2012), [publisher record](https://link.springer.com/book/10.1007/978-3-642-22464-5). The calendar’s abbreviated bibliography lists Bergmann alone.
+
+Intellectual lineage: The page places Toeplitz at Göttingen among David Hilbert, Felix Klein, Hermann Minkowski, Max Born, Richard Courant, and Ernst Hellinger, and connects his infinite matrices to Hilbert’s developing spectral theory.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

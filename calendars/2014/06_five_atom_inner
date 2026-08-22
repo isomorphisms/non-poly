@@ -1,0 +1,17 @@
+Title: Singular inner function with five boundary atoms
+
+Function: The exact displayed atomic function is S(z)=exp((z+1)/(z-1)). The monthly function is described, but not printed as a formula, as a singular inner function whose five discontinuities are the fifth roots of unity. In general, with omega_j=exp(2*pi*i*j/5) and alpha_j>0, use exp(sum_{j=0}^4 alpha_j*(z+omega_j)/(z-omega_j)). A canonical equal-weight choice alpha_j=1/5 is S_5(z)=S(z^5)=exp((z^5+1)/(z^5-1)); this equality is an inference, not a claim that the omitted calendar formula used those weights.
+
+Construction: For the reproducible equal-weight version, compute z^5, apply the Cayley-type fraction (z^5+1)/(z^5-1), and exponentiate. More generally, choose positive atomic weights alpha_j at omega_j=exp(2*pi*i*j/5) and exponentiate the corresponding sum of five atomic kernels; the calendar does not provide those weights, so its exact portrait cannot be guaranteed from the text alone.
+
+Non-polynomial status: Analytic and zero-free in the unit disk, but transcendental and not polynomial. Its singular boundary behavior at five roots of unity is incompatible with a polynomial.
+
+Calendar: June 2014; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=14 ; page title "Singular Inner Functions"; featured thinker Arne Carl-August Beurling.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: G. H. Hardy, "The Mean Value of the Modulus of an Analytic Function" (1915), https://doi.org/10.1112/plms/s2_14.1.269. The page also names David Kahn's book The Codebreakers and Lars Ahlfors and Lennart Carleson's memorial essay "Arne Beurling in memoriam," but gives no edition or publication data. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: The page says F. Riesz introduced the Hardy spaces and named them for Hardy's 1915 paper; Beurling supplied the inner-outer factorization and invariant-subspace result. It also says Beurling's thesis proved Denjoy's conjecture, while Lars Ahlfors first published a proof. No additional citation chain is inferred from the primary Hardy paper.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

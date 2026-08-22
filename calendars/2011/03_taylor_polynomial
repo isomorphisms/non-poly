@@ -1,0 +1,17 @@
+Title: Degree-60 Taylor section of 1/(1-z)
+
+Function: P_60(z) = sum_{k=0}^{60} z^k = 1 + z + z^2 + ... + z^60. It is the degree-60 Taylor polynomial at z0 = 0 of f(z) = 1/(1-z).
+
+Construction: Sum the first sixty-one terms of the geometric series. Inside |z| < 1 the partial sums approach 1/(1-z); the plotted finite section has sixty zeros accumulating near the unit circle, the boundary of convergence.
+
+Non-polynomial status: The plotted function is a polynomial. Its limiting target 1/(1-z) is rational and non-polynomial. The calendar explicitly uses the polynomial to show how power-series sections behave near a non-polynomial function’s convergence boundary.
+
+Calendar: March 2011; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=8 ; page title “Power series and Taylor polynomials”; featured thinker Sir Brook Taylor.
+
+Attribution: Elias Wegert and Gunter Semmler.
+
+Sources cited by the calendar: The explanation names Taylor’s Methodus Incrementorum Directa et Inversa and Robert Jentzsch’s 1914 theorem about zeros of power-series sections, but gives no bibliographic particulars. General phase-plot references: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Brook Taylor and Robert Jentzsch are the explicit mathematical lineage. No references from their original publications were traced beyond what the calendar itself states.
+
+License note: The calendar is copyrighted with no general reuse license; this is a paraphrase. No item-specific CC mark appears.

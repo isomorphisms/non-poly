@@ -1,0 +1,17 @@
+Title: Exponential used for a saddle-point contour
+
+Function: f(z) = exp(sin(z) + i*z).
+
+Construction: Evaluate sin(z), add i*z, and exponentiate. Saddle points of the analytic landscape |f| occur at zeros of f'(z); solve cos(z) + i = 0. The calendar overlays a contour chosen to pass through such a saddle so an integral depending on a large parameter can be approximated by the nearby behavior.
+
+Non-polynomial status: Entire transcendental; it is an exponential of a transcendental function and cannot be a polynomial.
+
+Calendar: August 2011; image PDF page 17; explanation PDF page 18; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=18 ; page title “Analytic landscape and saddle point method”; featured thinker Pierre-Simon Laplace.
+
+Attribution: Elias Wegert and Gunter Semmler.
+
+Sources cited by the calendar: No month-specific paper is cited. The explanation attributes the large-parameter maximum principle behind the real integral approximation to Laplace. Calendar-wide sources: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Laplace is explicitly credited; the maximum principle and saddle-point method are discussed without named primary publications.
+
+License note: Copyright notice only; no general reuse license. This text is a paraphrase and no item-specific CC mark appears.

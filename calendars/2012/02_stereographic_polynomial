@@ -1,0 +1,17 @@
+Title: Polynomial viewed around infinity on the Riemann sphere
+
+Function: f(z) = (z^18-z)/(z-1) = z + z^2 + ... + z^17. The picture uses stereographic projection centered so z=infinity appears at the center.
+
+Construction: Evaluate the degree-17 quotient polynomial, then map the planar sample points to the Riemann sphere. To inspect infinity, use the opposite stereographic chart, equivalently substitute z=1/w and view near w=0. The pole of order 17 at infinity and the finite zeros on the unit circle become visible.
+
+Non-polynomial status: The featured function itself is polynomial. Its treatment as a meromorphic map on the Riemann sphere introduces the non-finite value at infinity but does not change its algebraic class.
+
+Calendar: February 2012; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=6 ; page title “The Infinite and the Stereographic Projection”; featured thinker Claudius Ptolemy.
+
+Attribution: Elias Wegert and Gunter Semmler; English-version help from Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: Ptolemy’s Planisphaerium is named as an early description of stereographic projection. The page also names Riemann’s nineteenth-century use of the sphere, but provides no paper or edition. General sources: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Ptolemy supplies the projection; Bernhard Riemann supplies its use for the extended complex plane. The biography also names Hipparchus in connection with the geocentric model, not with the function.
+
+License note: Copyright notice only; no calendar-wide reuse license. Paraphrase, with no item-specific CC mark.

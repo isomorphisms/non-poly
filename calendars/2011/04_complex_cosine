@@ -1,0 +1,17 @@
+Title: Complex cosine
+
+Function: f(z) = cos(z) = (exp(i*z) + exp(-i*z))/2, plotted for -6 <= Re(z) <= 6 and -6 <= Im(z) <= 6.
+
+Construction: Evaluate the two rotated complex exponentials exp(i*z) and exp(-i*z), add them, and divide by two. Their relative dominance changes across the real axis; the zeros occur at pi/2 + k*pi.
+
+Non-polynomial status: Entire transcendental. It has an infinite power series and infinitely many zeros, so it is not a polynomial.
+
+Calendar: April 2011; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=10 ; page title “Exponential and trigonometric functions”; featured thinker Leonhard Euler.
+
+Attribution: Elias Wegert and Gunter Semmler.
+
+Sources cited by the calendar: Euler’s 1748 Introductio in Analysin Infinitorum is explicitly named as the publication of exp(i*phi) = cos(phi) + i sin(phi). An institutional scan/catalogue is at https://scholarlycommons.pacific.edu/euler-works/101/. The calendar-wide phase-plot sources are https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Euler is the explicit source for the exponential-trigonometric relation used in the construction. The month gives no further citation chain.
+
+License note: Copyright notice only; no calendar-wide reuse license. Paraphrased here, with no item-specific CC mark.

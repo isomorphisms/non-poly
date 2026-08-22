@@ -1,0 +1,20 @@
+Title: Wiener–Hopf Factorization
+
+Function: Find analytic functions Phi_plus inside the unit circle and Phi_minus outside it whose boundary values obey
+    Phi_plus(t) = G(t) Phi_minus(t) + g(t).
+For the homogeneous problem g = 0 and index(G) = 0, normalize Phi_minus(infinity) = 1 and factor
+    G(t) = Phi_plus(t)/Phi_minus(t).
+
+Construction: Specify a nonvanishing boundary symbol G, compute its winding number, and split its logarithm/Fourier data into inside-analytic and outside-analytic parts. Exponentiating those pieces produces the factors. The calendar chooses G real and negative on the whole circle, so the inside and outside phase portraits meet in complementary colors along the boundary.
+
+Non-polynomial status: The factors are generally analytic/meromorphic functions obtained from Fourier transforms or Cauchy-type integrals, not polynomials.
+
+Calendar: May 2015; image PDF page 11; explanation PDF page 12; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=12 ; page title “Wiener-Hopf Factorization”; featured thinker Norbert Wiener.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Norbert Wiener and Eberhard Hopf, “Über eine Klasse singulärer Integralgleichungen,” Sitzungsberichte der Preußischen Akademie der Wissenschaften (1931/1932), a paper introduced to solve a stellar radiative-equilibrium integral equation; [bibliographic record](https://ui.adsabs.harvard.edu/abs/1932ubek.book.....H/abstract). The page also refers to the March and April 2015 entries and Riemann’s 1851 thesis.
+
+Intellectual lineage: Riemann posed the transmission-data program; Hilbert developed boundary integral methods; Fritz Noether supplied the index obstruction; Wiener and Hopf combined factorization with the Fourier transform for the stellar-atmosphere problem.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

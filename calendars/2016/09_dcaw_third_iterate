@@ -1,0 +1,21 @@
+Title: The Whittaker Method — third DCAW iterate for z^5-1
+
+Function: For f(z)=z^5-1, define
+    g(z) = f(z) f''(z)/(2 f'(z)^2),
+    z_(k+1) = z_k - f(z_k)/(2 f'(z_k))
+      [1-g(z_k) + (1+g(z_k))/(1-g(z_k)(1-g(z_k)))].
+The plotted function sends starting point z_0 to the third iterate z_3.
+
+Construction: Apply the displayed double-convex acceleration of Whittaker’s method three times at every initial complex coordinate, treating derivative zeros and vanishing denominators as singular. Color z_3 by phase. For comparison, the page also plots the error z_3-1 for constant-step Whittaker (lambda=0.15), Newton, and DCAW.
+
+Non-polynomial status: Although f is polynomial, the update and its iterates are rational functions of the starting point because they divide by derivatives and correction denominators.
+
+Calendar: September 2016; image PDF page 19; explanation PDF page 20; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=20 ; page title “The Whittaker Method”; featured thinker Edmund Taylor Whittaker.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: M. A. Hernández, “An Acceleration Procedure of the Whittaker Method by Means of Convexity,” Zbornik radova Prirodno-matematičkog fakulteta, Series Mathematics 20 (1990), pp. 27–38; [journal abstract record](https://elib.mi.sanu.ac.rs/files/journals/nsjom/26/4_eng.html). Complex Beauties, March 2014, is cited for Newton’s method.
+
+Intellectual lineage: The construction begins with Newton’s derivative-based iteration, passes to Whittaker’s fixed reciprocal derivative, and then uses Hernández’s convexity acceleration to recover cubic convergence.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

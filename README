@@ -1,5 +1,48 @@
 # non-poly
 
-A source catalog of non-polynomial complex functions, beginning with the functions featured in the 2011-2024 Complex Beauties calendars created by Elias Wegert and collaborators.
+A source catalog of all 168 monthly functions in the fourteen Complex Beauties calendars, 2011-2024.
 
-Calendar explanations are paraphrased unless a source explicitly grants a reuse license. Each function entry is intended to record its construction, calendar month and PDF page, contributors, and underlying sources.
+The official archive is https://blogs.hrz.tu-freiberg.de/mathekalender/english/. The 2024 introduction identifies that edition as the fourteenth and final calendar.
+
+Scope
+
+There are twelve extensionless text files under each calendars/YYYY directory. Every file records:
+
+- the displayed function or numerical construction;
+- enough construction detail to implement it when the calendar supplies enough data;
+- whether it is genuinely non-polynomial, a non-holomorphic polynomial in x and y, or polynomial-only;
+- the month and the PDF image/explanation page numbers;
+- Elias Wegert and the relevant calendar collaborators, guest authors, and computation contributors;
+- original or underlying papers/books cited by the calendar, with a stable link where one was verified;
+- the named intellectual lineage, without silently promoting a biographical connection into a mathematical citation; and
+- an explicit reproduction gap when the calendar omits coefficients, parameters, initial data, a viewing window, or another necessary implementation detail.
+
+The catalog is intentionally complete rather than pre-filtered. Polynomial-only months remain in place and are labeled, so later code can select the non-polynomial entries without losing the source record.
+
+Attribution
+
+- 2011 credits the calendar and artwork to Elias Wegert and Gunter Semmler.
+- 2012 credits Wegert and Semmler and thanks Pamela Gorkin and Ulrich Daepp for help with the English version.
+- 2013 credits Wegert and Semmler and credits Gorkin and Daepp for the English translation.
+- The 2014 calendar adds Gorkin and Daepp to the calendar team and carries copyright notices for both pairs.
+- The 2015-2024 calendars carry a joint copyright line naming Wegert, Semmler, Gorkin, and Daepp.
+- Month-specific guest authors, suggestions, translations, software, and image computations are credited in the individual files whenever the calendar names them.
+
+License and quotation policy
+
+No calendar-wide open-content license was found on the official archive page or in the fourteen English PDFs. The PDFs instead carry copyright notices; for example, see the 2024 credits on PDF page 2: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=2. Consequently, the explanatory text in this repository is newly written paraphrase, not copied calendar prose. Mathematical formulas, parameter values, page metadata, and bibliographic facts are recorded as facts.
+
+One narrow exception does not change that result: the January 2017 image page (PDF page 3) labels a Hans Peters/Nationaal Archief portrait photograph of M. C. Escher CC BY-SA 3.0: https://www.dropbox.com/scl/fi/9wf2odnoca7ptrgmqk8kx/cal17.pdf?dl=0&rlkey=i2aviyjqinqenszys6rt8r8g9#page=3. That item-specific image license does not license the calendar essays, phase portraits, or the rest of the PDF. This repository does not reproduce that photograph.
+
+Page convention
+
+Each PDF has 26 pages. Page 2 contains the calendar introduction and credits. For month m from 1 through 12, the phase portrait is on PDF page 2m+1 and its explanatory essay is on PDF page 2m+2. Links use a #page=N fragment to open the cited PDF page in a viewer that supports page fragments.
+
+General sources
+
+- Elias Wegert and Gunter Semmler, Phase Plots of Complex Functions: A Journey in Illustration: https://arxiv.org/abs/1007.2295
+- Elias Wegert, Visual Complex Functions: An Introduction with Phase Portraits, Springer, 2012: https://link.springer.com/book/10.1007/978-3-0348-0180-5
+
+Verification boundary
+
+Source links were checked against the calendar citation and, where available, publisher, DOI, archive, or author records. Intellectual-lineage sections are concise trails of people explicitly named by the calendar or verified source; they are not exhaustive recursive bibliographies of every reference in every original paper. A missing primary-source URL is stated rather than replaced by a guessed link.

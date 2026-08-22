@@ -1,0 +1,17 @@
+Title: An elementary function with no elementary antiderivative
+
+Function: f(z) = exp(-z^6)-1. The page's comparison example is exp(-z^2). Liouville's displayed criterion is f = b' + sum_j c_j*g_j'/g_j, with elementary b and g_j and constants c_j; then an elementary antiderivative is b + sum_j c_j*log(g_j).
+
+Construction: Evaluate z^6, negate it, exponentiate, and subtract one. An antiderivative exists, for example F(z)=integral from z_0 to z of f(ζ)dζ, but Liouville's criterion shows that it cannot be expressed using a finite combination of elementary operations, powers, exponentials, logarithms, and compositions.
+
+Non-polynomial status: Entire transcendental. Its Taylor series has infinitely many nonzero powers, so it is not a polynomial; the point of the page is the further fact that its antiderivative is non-elementary.
+
+Calendar: February 2014; image PDF page 5; explanation PDF page 6; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=6 ; page title "Antiderivatives"; featured thinker Joseph Liouville.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: The page attributes the elementary-antiderivative theorem and the first counterexamples to Liouville but supplies no paper title or bibliography, so an original paper cannot be identified from the calendar without guessing. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: The biographical text explicitly names Andre-Marie Ampere as one of Liouville's lecturers and Guglielmo Libri and Augustin-Louis Cauchy in the history of his appointments. These are biographical links, not claimed sources for the displayed criterion.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

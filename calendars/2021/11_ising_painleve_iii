@@ -1,0 +1,17 @@
+Title: Ising Correlation and a Painlevé III Function
+
+Function: The cover is an analytic continuation, onto another Riemann sheet, of a particular Painlevé III solution occurring in the scaling limit of the two-dimensional Ising spin-spin correlation. The calendar prints neither the PIII differential equation, its parameters, nor its boundary/initial conditions.
+
+Construction: Exact implementation requires taking the specific correlation-function PIII equation and normalization from Wu, McCoy, Tracy, and Barouch, solving it with those asymptotics, locating poles, and numerically continuing around branch structure. The calendar page alone is not sufficient to identify the solution uniquely.
+
+Non-polynomial status: Painlevé transcendents are nonlinear special functions; this solution is meromorphic/transcendental on its continued Riemann surface, not polynomial.
+
+Calendar: November 2021; image PDF page 23; explanation PDF page 24; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=24 ; page title “The Ising Model and Painlevé Functions”; featured thinker Ernst Ising.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp; guest author Marco Fasondini wrote this month.
+
+Sources cited by the calendar: Complex Beauties November 2014; Ising, “Beitrag zur Theorie des Ferromagnetismus,” https://doi.org/10.1007/BF02980577 ; Onsager, “Crystal Statistics. I,” https://doi.org/10.1103/PhysRev.65.117 ; C. N. Yang, “The Spontaneous Magnetization of a Two-Dimensional Ising Model,” https://doi.org/10.1103/PhysRev.85.808 ; T. T. Wu, B. M. McCoy, C. A. Tracy, and E. Barouch, “Spin-spin correlation functions for the two-dimensional Ising model,” https://doi.org/10.1103/PhysRevB.13.316 .
+
+Intellectual lineage: The page explicitly proceeds from Wilhelm Lenz and Ising through Onsager and Bruria Kaufman, Yang, then Barouch, McCoy, Tracy, and Wu. Wolfgang Pauli appears in the historical account, not as a source of the function.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. Marco Fasondini's explanation is paraphrased, and the absent PIII parameters are not invented; no item-specific CC mark appears.

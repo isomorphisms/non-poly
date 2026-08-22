@@ -1,0 +1,17 @@
+Title: Frostman shift of an atomic singular inner function
+
+Function: S(z)=exp((-1+i*z)/(1+i*z)); phi_a(w)=(a-w)/(1-conj(a)*w); a=0.727 (real). The featured function is B(z)=phi_0.727(S(z))=(0.727-S(z))/(1-0.727*S(z)).
+
+Construction: Evaluate the exponential singular inner function S, then apply the disk automorphism phi_a. Its zeros are the infinitely many solutions of S(z)=0.727. The page notes that for this S every a!=0 gives a Blaschke product, while a=0 leaves a zero-free singular inner function.
+
+Non-polynomial status: Analytic transcendental in the unit disk and representable as an infinite Blaschke product. It has infinitely many zeros and an essential boundary singularity, so it is not polynomial.
+
+Calendar: October 2014; image PDF page 21; explanation PDF page 22; https://www.dropbox.com/scl/fi/m6b4p95tzwbduv616qq36/cal14.pdf?dl=0&rlkey=g7dh347shtsigiw2u8fxb5qu6#page=22 ; page title "Frostman's Theorem"; featured thinker Otto Frostman.
+
+Attribution: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: Otto Frostman, "Sur les produits de Blaschke," Kungliga Fysiografiska Sallskapets i Lund Forhandlingar 12, no. 15 (1942), 169-182. Its bibliography is verifiable, but no DOI or stable primary full-text link was found, so none is guessed. The page also names Frostman's 1935 thesis Potentiel d'equilibre et capacite des ensembles avec quelques applications a la theorie des fonctions and refers back to June 2014. Calendar-wide source: https://doi.org/10.1007/978-3-0348-0180-5.
+
+Intellectual lineage: The page says Frostman studied with Marcel Riesz and extended Gauss's potential-theory ideas in his thesis. Its theorem builds on Blaschke products; no further people from the 1942 paper's own references were verified from a primary copy.
+
+License note: The archive supplies copyright notices but no calendar-wide reuse license. This explanation is paraphrased; no item-specific CC mark appears.

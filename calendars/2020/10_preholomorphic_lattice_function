@@ -1,0 +1,17 @@
+Title: Preholomorphic Lattice Approximation
+
+Function: On a square lattice of mesh h, F(z+h+ih)-F(z)=i[F(z+h)-F(z+ih)]. The calendar adapts the continuum function f(z)=e^(4πi/3)[cos(z^4)-1.1] on |Re z|,|Im z|≤1.5 to a 50×50 lattice.
+
+Construction: Choose lattice boundary/initial values sampled or adapted from f, propagate values with the discrete Cauchy-Riemann relation, and color each cell constantly. The page omits the precise boundary prescription and adaptation rule, so the exact discrete field is underdetermined.
+
+Non-polynomial status: The sampled continuum model contains cos(z^4), so it is transcendental. F is a discrete preholomorphic function rather than an ordinary polynomial or holomorphic function.
+
+Calendar: October 2020; image PDF page 21; explanation PDF page 22; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=22 ; page title “Preholomorphic Functions”; featured thinker Jacqueline Ferrand.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Jacqueline Ferrand, “Fonctions préharmoniques et fonctions préholomorphes,” Bulletin des Sciences Mathématiques 68 (1944), 152–180; Pierre Pansu's official AMS biographical article, https://www.ams.org/journals/notices/201802/rnoti-p201.pdf . A stable primary scan of Ferrand's 1944 paper was not verified.
+
+Intellectual lineage: Ferrand introduced the discrete notions in the cited paper. The calendar's biography discusses her broader geometric work but does not cite another construction source.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This paraphrase preserves the discrete equation and explicitly flags missing boundary data; no item-specific CC mark appears.

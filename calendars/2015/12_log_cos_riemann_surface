@@ -1,0 +1,19 @@
+Title: Riemann Surfaces — log(cos(z^5-z^-5))
+
+Function:
+    f(z) = Log(cos(z^5 - z^(-5))),
+where Log is the principal complex logarithm, -pi < Im(Log w) <= pi, in the numerical picture. The inner function is g(z)=cos(z^5-z^(-5)).
+
+Construction: Evaluate g away from z=0, then apply the principal logarithm. The visible jump curves are precisely preimages under g of the negative real axis; they end at zeros of g. Critical crossings occur where g'(z)=0 and g(z) is negative real. A complete implementation should also permit analytic continuation between logarithm sheets rather than fixing the principal cut.
+
+Non-polynomial status: The function combines a pole, cosine, and logarithm. It is transcendental and multivalued, living naturally on an infinite-sheeted Riemann surface with infinitely many branch points.
+
+Calendar: December 2015; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/i6b417bdqvnz37uq9du89/cal15.pdf?dl=0&rlkey=llt20vyjqiazl7zk130ogorfj#page=26 ; page title “Riemann Surfaces”; featured thinker Hermann Weyl.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: Complex Beauties, May 2011, for branches of the logarithm; Bernhard Riemann’s 1851 thesis; Hermann Weyl, Die Idee der Riemannschen Fläche (1913), [digitized first edition](https://archive.org/details/dieideederrieman00weyluoft).
+
+Intellectual lineage: Riemann introduced Riemann surfaces in his thesis. The calendar credits Weyl’s 1913 axiomatic/topological treatment with making the concept broadly accepted; Weyl’s project explicitly sought Hilbert-level rigor for Riemann’s ideas.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

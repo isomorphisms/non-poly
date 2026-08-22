@@ -1,0 +1,40 @@
+Title
+Degree-eight Zolotarev fraction
+
+Function
+Let x_tau conformally map a rectangle of width 2 and height tau to the upper half-plane while fixing -1, 0, and 1. Define the degree-n rational map f implicitly by
+f(x_(n*tau)(z)) = x_tau(z),
+then normalize it for best approximation of sign(x) on two symmetric intervals.
+
+The calendar uses n = 8 and intervals [-2,-1] union [1,2].
+
+Construction
+Tile a height-n*tau rectangle by n copies of the basic rectangle. Schwarz reflection extends the relation between their conformal maps to a rational function. Normalize that function so its error alternates at 2n+2 extremal points.
+
+Non-polynomial status
+Rational and non-polynomial.
+
+Reproduction gap
+The page gives the conformal construction and target intervals but not the numerical coefficients or elliptic modulus used by the plotted implementation.
+
+Calendar
+- Month: June 2023
+- Featured mathematician: Yegor Zolotarev
+- Image: Calendar 2023, PDF page 13: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=13
+- Explanation: Calendar 2023, PDF page 14: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=14
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Monthly contribution: Andrei Bogatyrev.
+- Computation: Rational Krylov Toolbox by Mario Berljafa, Steven Elsworth, and Stefan Güttel.
+
+Sources cited by the calendar
+- Yegor Zolotarev's 1877 paper solving four approximation problems: https://www.math.technion.ac.il/hat/fpapers/zolo1.pdf
+- Andrei Bogatyrev, Rational functions admitting double decompositions, Transactions of the Moscow Mathematical Society (2012).
+- Andrei Bogatyrev, Chebyshev representation for rational functions: https://doi.org/10.1070/SM2010v201n11ABEH004123
+
+Intellectual lineage
+Pafnuty Chebyshev's alternation principle is the polynomial predecessor; Nikolai Akhiezer supplied the geometric construction; Wilhelm Cauer adapted Zolotarev fractions to filters.
+
+License note
+No calendar-wide reuse license was found. This is a paraphrase.

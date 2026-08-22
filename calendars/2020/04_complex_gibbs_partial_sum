@@ -1,0 +1,17 @@
+Title: Complex Gibbs Phenomenon
+
+Function: The real model is s_n(x)=sum_{k=1}^{n}(-1)^(k+1)sin(kx)/k. The complex analogue discussed is log((1+z)/(1-z))=2 sum_{k=0}^{∞} z^(2k+1)/(2k+1); the cover is a finite Maclaurin partial sum, but its truncation order is not printed.
+
+Construction: Choose N, compute P_N(z)=2 sum_{k=0}^{N}z^(2k+1)/(2k+1), and inspect its behavior near |z|=1 and the singular boundary points ±1. Exact reproduction needs the omitted N.
+
+Non-polynomial status: Every displayed finite partial sum P_N is polynomial, an explicit auxiliary exception. Its limit is the non-polynomial logarithmic function, and the month concerns the boundary behavior of these polynomial approximants.
+
+Calendar: April 2020; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/ns18our42an7izt4a7emo/cal20.pdf?dl=0&rlkey=jx45rnwfd8ljxxgxj7xneprft#page=10 ; page title “The Gibbs Phenomenon”; featured thinker J. Willard Gibbs.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Edwin and Robert Hewitt, “The Gibbs-Wilbraham phenomenon: an episode in Fourier analysis,” Archive for History of Exact Sciences 21 (1979), https://doi.org/10.1007/BF00330404 ; work by Henry Wilbraham (1848), Gibbs (Nature, 1898–1899), and Maxime Bôcher (1906). Stable primary links for those three historical items were not verified.
+
+Intellectual lineage: The calendar explicitly credits Wilbraham before Gibbs and Bôcher for the first rigorous analysis. The complex example transfers the same overshoot idea from Fourier sums to Taylor partial sums.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This is a paraphrase and records the missing truncation parameter; no item-specific CC mark appears.

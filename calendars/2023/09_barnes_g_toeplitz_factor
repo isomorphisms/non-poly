@@ -1,0 +1,35 @@
+Title
+Barnes-G factor in a Fisher-Hartwig Toeplitz determinant
+
+Function
+F(beta) = G(1+beta) G(1-beta),
+where G is the Barnes G-function.
+
+For the symbol a(e^(i theta)) = e^(i beta(theta-pi)),
+D_n(a) = G(1+beta)G(1-beta) G(n+1)^2 / (G(n+1+beta)G(n+1-beta)).
+
+Construction
+Form the Toeplitz matrix from the Fourier coefficients a_k = sin(pi beta)/(pi(beta-k)), evaluate its determinant, and factor the closed form through Barnes G. The calendar portrays the n-independent factor F(beta).
+
+Non-polynomial status
+Transcendental meromorphic, since Barnes G is not a polynomial.
+
+Calendar
+- Month: September 2023
+- Featured mathematician: Harold Widom
+- Image: Calendar 2023, PDF page 19: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=19
+- Explanation: Calendar 2023, PDF page 20: https://www.dropbox.com/scl/fi/b3p2006f3jlaila4n08v6/calendar2023_eng_compressed.pdf?dl=0&rlkey=sy3gjdbye5u4j26unkv4t0r3k#page=20
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Monthly contribution: Albrecht Böttcher.
+
+Sources cited by the calendar
+- Harold Widom's foundational Toeplitz work: https://doi.org/10.2307/2373789
+- Michael Fisher and Robert Hartwig's 1968 conjecture on singular Toeplitz symbols is identified as the original asymptotic source.
+
+Intellectual lineage
+Otto Toeplitz supplied the matrix structure, Gábor Szegő the smooth-symbol asymptotic theorem, Fisher and Hartwig the singular-symbol conjecture, and Widom major proofs and generalizations.
+
+License note
+No calendar-wide reuse license was found. The prose here is paraphrased.

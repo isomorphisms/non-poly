@@ -1,0 +1,17 @@
+Title: A Product of BMO Logarithms
+
+Function: f(z) = prod_{k=1}^{n} Log((a_k-z)/(b_k-z)), with |a_k|=|b_k|=1 and principal logarithms on the unit disk.
+
+Construction: Select paired boundary points a_k,b_k, evaluate each analytic logarithm inside D, and multiply the results. The calendar omits n and its actual boundary-point parameters, so those cannot be recovered exactly from the portrait.
+
+Non-polynomial status: The logarithmic factors make f transcendental and non-polynomial; their boundary behavior is studied in BMO.
+
+Calendar: October 2019; image PDF page 21; explanation PDF page 22; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=22 ; page title “Bounded Mean Oscillation”; featured thinker Cora Sadosky.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Charles Fefferman, “Characterizations of bounded mean oscillation,” Bulletin of the AMS 77 (1971), https://doi.org/10.1090/S0002-9904-1971-12763-5 ; biographical entry https://mathwomen.agnesscott.org/women/corasadosky.htm ; and “Remembering Cora Sadosky,” https://doi.org/10.1007/978-3-319-30961-3_3 .
+
+Intellectual lineage: The calendar connects Sadosky's work to Alberto Calderón and Mischa Cotlar, while Fefferman's cited paper supplies the BMO/H^1 duality context. No further source-cited names were verified.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This explanation is paraphrased and the formula is transcribed; no item-specific CC mark appears.

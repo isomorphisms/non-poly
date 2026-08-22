@@ -1,0 +1,20 @@
+Title: Klein modular invariant
+
+Function: j(z) = 12^3 * g2(z)^3/[g2(z)^3-27*g3(z)^2], where
+g2(z)=60*sum_{(m,n)!=(0,0)} (m+n*z)^(-4),
+g3(z)=140*sum_{(m,n)!=(0,0)} (m+n*z)^(-6),
+for Im(z)>0.
+
+Construction: Sum g2 and g3 over symmetric expanding boxes in the integer lattice, combine them in the quotient, and refine until stable. The result is invariant under z -> z+1 and z -> -1/z; the calendar also displays reflection across the imaginary axis.
+
+Non-polynomial status: Meromorphic modular function, not polynomial. It is built from infinite lattice sums and has modular symmetries and poles.
+
+Calendar: December 2012; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=26 ; page title “Klein’s Invariant”; featured thinker Christian Felix Klein.
+
+Attribution: Elias Wegert and Gunter Semmler; English help by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: Klein’s 1872 Erlangen Program is explicitly named. The page refers back to March 2012 for Blaschke-product inversion symmetry. No edition of the Erlangen Program or primary source for the normalization of j is given.
+
+Intellectual lineage: Julius Plücker, Leopold Kronecker, Ernst Kummer, and Karl Weierstrass are named as Klein’s teachers or lecturers; Henri Poincaré as his competitor in automorphic functions.
+
+License note: Copyright notice only; no calendar-wide reuse license. Paraphrase, with no item-specific CC mark.

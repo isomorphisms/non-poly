@@ -1,0 +1,32 @@
+Title
+Pearcey integral viewed on the parameter plane
+
+Function
+Psi_2(x,y) = integral_(-infinity)^infinity exp(i(t^4+y t^2+x t)) dt.
+
+The calendar treats the pair (x,y) as the point z = x+i y.
+
+Construction
+For each real parameter pair x,y, evaluate the oscillatory integral by deforming the real integration path to steepest-descent contours in the complex t-plane. Phase-color the resulting complex value on the x,y grid and optionally encode its modulus in gray tones.
+
+Non-polynomial status
+Non-polynomial and non-holomorphic as a function of z=x+iy because x and y enter independently.
+
+Calendar
+- Month: April 2024
+- Featured mathematician: Trevor Pearcey
+- Image: Calendar 2024, PDF page 9: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=9
+- Explanation: Calendar 2024, PDF page 10: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=10
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Numerical evaluation: Tom Trogdon.
+
+Sources cited by the calendar
+- Trevor Pearcey, The structure of an electromagnetic field in the neighbourhood of a cusp of a caustic: https://doi.org/10.1080/14786444608561335
+
+Intellectual lineage
+The integral refines geometric-optics caustics with wave interference; the calendar connects it to the singularity and catastrophe theories of Hassler Whitney and René Thom.
+
+License note
+No calendar-wide reuse license was found. The construction is independently reworded.

@@ -1,0 +1,17 @@
+Title: Natural Branch Cuts Revealed by Padé Approximation
+
+Function: Let a=e^(iπ/5), z1=a, z2=-overline{a}, z3=-a, z4=overline{a} (equivalently z1=-overline{z2}=-z3=overline{z4}=a). Then f(z)=sqrt(prod_{j=1}^{4}(1-z_j/z)). Also g(z)=sqrt(-i(1-z1/z)) sqrt(i(1-z2/z)) sqrt(i(1-z3/z)) sqrt(-i(1-z4/z)), each square root principal. The cover is a Padé approximant p/q at infinity with deg p=66 and deg q=64.
+
+Construction: Expand the germ of f (equivalently the matching germ represented by g) at infinity, solve the Padé coefficient equations for numerator degree 66 and denominator degree 64 with a fixed denominator normalization, and render p/q. Increasing degrees makes poles and zeros accumulate on the two minimal-capacity arcs joining z1 to z4 and z2 to z3. Coefficient lists and numerical normalization are not printed.
+
+Non-polynomial status: f and g are algebraic multivalued non-polynomial functions; the displayed Padé approximant p/q is rational and non-polynomial.
+
+Calendar: December 2021; image PDF page 25; explanation PDF page 26; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=26 ; page title “Natural Branch Cuts”; featured thinker Herbert Stahl.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Complex Beauties January 2011 (powers), May 2011 (logarithm), December 2015 (Riemann surfaces), March 2018 (branch cuts), and March 2017 (Padé approximation); Alexander Aptekarev, Paul Nevai, and Vilmos Totik, “In memoriam: Herbert Stahl,” Journal of Approximation Theory 183 (2014), A1–A26, https://doi.org/10.1016/j.jat.2014.04.001 . The page refers to a sequence of Stahl papers but does not identify them individually.
+
+Intellectual lineage: Stahl proved John Nuttall's conjecture on convergence/minimal-capacity cuts and studied under Christian Pommerenke. These links are explicit; unidentified “fundamental papers” are not guessed.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This file paraphrases the page and transcribes the branch formulas needed for implementation; no item-specific CC mark appears.

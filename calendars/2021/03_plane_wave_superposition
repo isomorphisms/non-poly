@@ -1,0 +1,17 @@
+Title: Superposition of Plane Waves
+
+Function: u_tt=c^2(u_xx+u_yy). A plane wave may be written u_j(t,x,y)=A_j cos(k_j·(x,y)-c|k_j|t+θ_j); the cover is a fixed-time field u_1+1.5u_2.
+
+Construction: Choose two wave vectors k_j, amplitudes/phases, speed c, and a time t_0; evaluate the two cosines over the plane and add the second with weight 1.5. The calendar omits k_j, θ_j, t_0, and the window, so its particular pattern cannot be recreated exactly.
+
+Non-polynomial status: Plane waves are trigonometric and therefore non-polynomial. The fixed-time two-dimensional field is not a holomorphic function of x+iy in general.
+
+Calendar: March 2021; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/vhkgg68getv1luwh7zwzf/cal21.pdf?dl=0&rlkey=x8v4ftusdfbrndual3l0cc40m#page=8 ; page title “Plane Waves”; featured thinker Daniel Bernoulli.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: Léon Brillouin, Wave Propagation in Periodic Structures, Dover reprint (2003); MacTutor biography of Daniel Bernoulli. No original Bernoulli paper is specified by the calendar.
+
+Intellectual lineage: The calendar explicitly follows the vibrating-string debate from d'Alembert and Euler to Daniel Bernoulli's 1753 superposition claim, then to Lagrange and Fourier. These are historical links stated on the page.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This file paraphrases the page and gives a standard plane-wave parameterization while flagging omitted parameters; no item-specific CC mark appears.

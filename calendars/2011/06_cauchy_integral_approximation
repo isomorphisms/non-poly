@@ -1,0 +1,17 @@
+Title: Cauchy integral along a self-intersecting curve
+
+Function: For a closed curve K and density g, F(z) = (1/(2*pi*i)) * integral_K g(t)/(t-z) dt. The featured picture uses constant density. The calendar says the numerical picture is simulated by a rational quadrature approximation whose zeros and poles lie along the black curve; it does not print the curve parametrization or quadrature nodes.
+
+Construction: Parametrize the curve, sample it, and approximate the Cauchy integral by a finite weighted sum sum_j w_j/(t_j-z). This is rational. With exact constant-density integration, each component is determined by the curve’s winding number and would have constant phase; coarse sampling adds the visible fine structure.
+
+Non-polynomial status: The exact Cauchy integral is analytic off the curve and piecewise constant in this special case. The displayed numerical surrogate is rational, with poles at quadrature nodes; neither construction is a polynomial in the intended global sense.
+
+Calendar: June 2011; image PDF page 13; explanation PDF page 14; https://www.dropbox.com/scl/fi/8y5gvg9xqwdwpmg7boq2k/cal11.pdf?dl=0&rlkey=z9w3xcqmjkiwodbnqg9spy0ci#page=14 ; page title “Complex integrals and Cauchy’s formula”; featured thinker Augustin-Louis Cauchy.
+
+Attribution: Elias Wegert and Gunter Semmler.
+
+Sources cited by the calendar: The explanation dates Cauchy’s integral formula to 1831 but does not identify the memoir. It refers back to February 2011 for zero-pole cancellation. General references: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Cauchy is the named originator. No unverified original-paper title is supplied here.
+
+License note: Copyright notice only and no reuse license. This is a paraphrase; no item-specific CC mark appears.

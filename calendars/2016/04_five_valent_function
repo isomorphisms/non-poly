@@ -1,0 +1,19 @@
+Title: p-valent Functions — z^5/(1-z)^10
+
+Function:
+    f(z) = z^5 (1-z)^(-10) = z^5/(1-z)^10.
+The function is 5-valent on the open unit disk. The calendar rotates the displayed portrait but does not state the rotation angle.
+
+Construction: Evaluate the rational expression, keeping z=1 as a pole, and render a domain larger than the unit disk. Near z=0 the fivefold zero repeats every phase five times; the higher-order meeting at z=1 is outside the disk and therefore does not contradict 5-valence on the disk.
+
+Non-polynomial status: Rational, with a pole of order ten at z=1.
+
+Calendar: April 2016; image PDF page 9; explanation PDF page 10; https://www.dropbox.com/scl/fi/jdgr8trlqkpkzq0my2nrw/cal16.pdf?dl=0&rlkey=7akq35o99sqejrj76ufz40dyd#page=10 ; page title “p-valent Functions”; featured thinker Mary Lucy Cartwright.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp.
+
+Sources cited by the calendar: W. K. Hayman, “Mary Lucy Cartwright (1900–1998),” Bulletin of the London Mathematical Society 34 (2002), pp. 91–107, [DOI](https://doi.org/10.1112/S0024609301008698); Shawnee McMurran and James Tattersall, “Mary Cartwright (1900–1998),” Notices of the AMS 46 (1999), pp. 214–220; Agnes Scott’s biographical page.
+
+Intellectual lineage: Cartwright’s growth theorem generalizes univalent-function estimates; the page situates her training among Hardy, Titchmarsh, and Littlewood and her nonlinear-oscillation work in response to a Radio Research Board engineering problem.
+
+License note: The calendar states copyright ownership but supplies no calendar-wide reuse license. This explanation is a paraphrase.

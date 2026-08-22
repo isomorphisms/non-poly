@@ -1,0 +1,36 @@
+Title
+Rational contour filter for a nonlinear eigenvalue problem
+
+Function
+b(z) = sum_(j=1)^N u_j/(t_j-z).
+
+The calendar's t_j and u_j are optimized quadrature nodes and weights for the unit-square contour, so b approximates 1 inside the square and 0 outside.
+
+Construction
+Discretize contour integrals of f(z)T(z)^(-1)V around the desired eigenvalue region. Each quadrature node becomes a pole and each weight its residue. Optimize the quadrature so the scalar filter sharply separates the inside and outside of the square.
+
+Non-polynomial status
+Rational and non-polynomial.
+
+Reproduction gap
+The calendar gives the rational-filter form and target contour, but not the numerical node and weight table for the plotted optimized filter.
+
+Calendar
+- Month: March 2024
+- Featured mathematician: Édouard Goursat
+- Image: Calendar 2024, PDF page 7: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=7
+- Explanation: Calendar 2024, PDF page 8: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=8
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Monthly contribution: Marc Van Barel.
+
+Sources cited by the calendar
+- Marc Van Barel, Designing rational filter functions for solving eigenvalue problems by contour integration: https://doi.org/10.1016/j.laa.2015.05.029
+- Marc Van Barel and Peter Kravanja, Nonlinear eigenvalue problems and contour integrals: https://doi.org/10.1016/j.cam.2015.07.012
+
+Intellectual lineage
+The method rests on Augustin-Louis Cauchy's contour integral, with Goursat's removal of an unnecessary continuity hypothesis, and on modern quadrature-based eigensolvers.
+
+License note
+No calendar-wide reuse license was found. This file paraphrases the calendar account.

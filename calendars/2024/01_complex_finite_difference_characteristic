@@ -1,0 +1,38 @@
+Title
+Characteristic function of a complex finite-difference stencil
+
+Function
+For the 3-by-3 grid of offsets s in {-1,0,1}+i{-1,0,1}, use the weight matrix
+
+        [  i  -8  -i ]
+(1/20) [  8   0   8 ]
+        [ -i  -8   i ]
+
+for h = 1. If w_s is the weight at node s, the characteristic function is
+chi(zeta) = sum_s w_s/(zeta-s).
+
+Construction
+Associate a simple pole with each stencil node and make the corresponding finite-difference weight its residue. The underlying stencil approximates f''(z) with error O(h^8), after restoring the factor 1/h^2.
+
+Non-polynomial status
+Rational and non-polynomial.
+
+Calendar
+- Month: January 2024
+- Featured mathematician: Jost Bürgi
+- Image: Calendar 2024, PDF page 3: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=3
+- Explanation: Calendar 2024, PDF page 4: https://www.dropbox.com/scl/fi/w1mi4oqfgcaxztgaheoex/calendar2024Eng_no_margins.pdf?dl=0&rlkey=eifi7vh63t2lgqpxn0e1adfv0#page=4
+
+Attribution
+- Calendar credits: Elias Wegert and Gunter Semmler; Pamela Gorkin and Ulrich Daepp.
+- Monthly contribution: Bengt Fornberg.
+
+Sources cited by the calendar
+- Bengt Fornberg, Finite difference methods for linear and nonlinear elliptic PDEs in the complex plane: https://doi.org/10.1007/s11075-021-01231-5
+- Author manuscript: https://www.colorado.edu/amath/sites/default/files/attached-files/paper_v2.pdf
+
+Intellectual lineage
+Fornberg relates finite differences to Jost Bürgi's interpolation tables, predating the differential calculus of Isaac Newton and Gottfried Wilhelm Leibniz.
+
+License note
+No calendar-wide reuse license was found. This construction is paraphrased, and the stencil was checked against the rendered calendar page.

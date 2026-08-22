@@ -1,0 +1,17 @@
+Title: Lagrange Remainder for sin z
+
+Function: R_9(z) = sin z - p_9(z), where p_9(z) = sum_{j=0}^{4} (-1)^j z^(2j+1)/(2j+1)! = z - z^3/3! + z^5/5! - z^7/7! + z^9/9!.
+
+Construction: Evaluate sin z and subtract its Maclaurin polynomial through degree nine. The result has a zero of order eleven at z=0; phase-color the remainder on the calendar's displayed window.
+
+Non-polynomial status: R_9 is an entire transcendental function. Subtracting a polynomial cannot turn sin z into a polynomial.
+
+Calendar: March 2019; image PDF page 7; explanation PDF page 8; https://www.dropbox.com/scl/fi/y6wv3hcecalf06c7z1zea/cal19.pdf?dl=0&rlkey=2lw22zu1oseukb7myhrn07gae#page=8 ; page title “Lagrange's Remainder”; featured thinker Joseph-Louis Lagrange.
+
+Attribution: Calendar by Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp. No guest author is named.
+
+Sources cited by the calendar: The March 2011 Complex Beauties entry on Taylor series; Taylor's theorem and Lagrange's remainder. A primary scan of Lagrange, Théorie des fonctions analytiques (1797), is at https://archive.org/details/theoriedesfoncti00lagr . The calendar gives no separate formal bibliography for the month.
+
+Intellectual lineage: The named line is Brook Taylor's series followed by Lagrange's remainder formulation. The calendar does not identify a particular original Taylor paper or a reference list to extend further.
+
+License note: The archive carries © Elias Wegert, Gunter Semmler, Pamela Gorkin, and Ulrich Daepp but no calendar-wide reuse license. This file is a paraphrase with the required formula; no item-specific CC mark appears.

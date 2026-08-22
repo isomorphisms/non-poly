@@ -1,0 +1,17 @@
+Title: Bessel function J_1
+
+Function: J_n(z) = sum_{k=0}^infinity (-1)^k*(z/2)^(2*k+n)/(k!*(n+k)!). The featured function is J_1(z), shown on |Re(z)| <= 15 and |Im(z)| <= 15.
+
+Construction: Sum the power series until the remaining terms are below the requested tolerance, with scaling or a library implementation for large |z|. J_1 is the regular-at-zero solution of z^2 u'' + z u' + (z^2-1)u=0.
+
+Non-polynomial status: Entire transcendental. Its power series has infinitely many nonzero coefficients and it has infinitely many zeros.
+
+Calendar: October 2012; image PDF page 21; explanation PDF page 22; https://www.dropbox.com/scl/fi/sdwrddb9iii9z09guqplr/cal12.pdf?dl=0&rlkey=gak31764paul4rj5vq8nybme1#page=22 ; page title “Bessel Functions”; featured thinker Friedrich Wilhelm Bessel.
+
+Attribution: Elias Wegert and Gunter Semmler; English help by Pamela Gorkin and Ulrich Daepp.
+
+Sources cited by the calendar: No original Bessel paper or book is cited. The wave equation and circular-membrane separation are presented as the route to Bessel’s equation. General references: https://arxiv.org/abs/1007.2295 and https://doi.org/10.1007/BF03321784.
+
+Intellectual lineage: Bessel is the explicit namesake. The page does not identify the earlier Bernoulli/Euler lineage often associated with the equation, so it is not added here.
+
+License note: Copyright notice only; no calendar-wide reuse license. Paraphrase; no item-specific CC mark.
